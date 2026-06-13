@@ -1,0 +1,1754 @@
+name,team,tm_url,pos_label,pos_code,is_primary,side
+Matěj Kovář,Czech Republic,https://www.transfermarkt.com/matej-kovar/profil/spieler/550829,Goalkeeper,GK,True,
+David Zima,Czech Republic,https://www.transfermarkt.com/david-zima/profil/spieler/544149,Centre-Back,CB,True,
+Tomáš Holeš,Czech Republic,https://www.transfermarkt.com/tomas-holes/profil/spieler/216278,Centre-Back,CB,True,Centre
+Tomáš Holeš,Czech Republic,https://www.transfermarkt.com/tomas-holes/profil/spieler/216278,Right-Back,RB,False,Right
+Tomáš Holeš,Czech Republic,https://www.transfermarkt.com/tomas-holes/profil/spieler/216278,Defensive Midfield,DM,False,
+Tomáš Holeš,Czech Republic,https://www.transfermarkt.com/tomas-holes/profil/spieler/216278,Central Midfield,CM,False,
+Robin Hranáč,Czech Republic,https://www.transfermarkt.com/robin-hranac/profil/spieler/620217,Centre-Back,CB,True,
+Vladimír Coufal,Czech Republic,https://www.transfermarkt.com/vladimir-coufal/profil/spieler/157672,Right-Back,RB,True,Right
+Štěpán Chaloupek,Czech Republic,https://www.transfermarkt.com/stepan-chaloupek/profil/spieler/944827,Centre-Back,CB,True,
+Ladislav Krejčí,Czech Republic,https://www.transfermarkt.com/ladislav-krejci/profil/spieler/345911,Centre-Back,CB,True,
+Vladimír Darida,Czech Republic,https://www.transfermarkt.com/vladimir-darida/profil/spieler/179643,Central Midfield,CM,True,Centre
+Adam Hložek,Czech Republic,https://www.transfermarkt.com/adam-hlozek/profil/spieler/552057,Centre-Forward,CF,True,
+Patrik Schick,Czech Republic,https://www.transfermarkt.com/patrik-schick/profil/spieler/242086,Centre-Forward,CF,True,
+Jan Kuchta,Czech Republic,https://www.transfermarkt.com/jan-kuchta/profil/spieler/334802,Centre-Forward,CF,True,
+Lukáš Červ,Czech Republic,https://www.transfermarkt.com/lukas-cerv/profil/spieler/611049,Central Midfield,CM,True,Centre
+Mojmír Chytil,Czech Republic,https://www.transfermarkt.com/mojmir-chytil/profil/spieler/405855,Centre-Forward,CF,True,
+David Jurásek,Czech Republic,https://www.transfermarkt.com/david-jurasek/profil/spieler/500054,Left-Back,LB,True,Left
+Pavel Šul,Czech Republic,https://www.transfermarkt.com/pavel-sulc/profil/spieler/500053,Attacking Midfield,AM,True,
+Jindřich Staněk,Czech Republic,https://www.transfermarkt.com/jindrich-stanek/profil/spieler/242089,Goalkeeper,GK,True,
+Lukáš Provod,Czech Republic,https://www.transfermarkt.com/lukas-provod/profil/spieler/292779,Left Winger,LW,True,Left
+Michal Sadílek,Czech Republic,https://www.transfermarkt.com/michal-sadilek/profil/spieler/321204,Central Midfield,CM,True,
+Tomáš Chorý,Czech Republic,https://www.transfermarkt.com/tomas-chory/profil/spieler/198614,Centre-Forward,CF,True,
+Jaroslav Zelený,Czech Republic,https://www.transfermarkt.com/jaroslav-zeleny/profil/spieler/142219,Left-Back,LB,True,Left
+Jaroslav Zelený,Czech Republic,https://www.transfermarkt.com/jaroslav-zeleny/profil/spieler/142219,Centre-Back,CB,False,Centre
+David Douděra,Czech Republic,https://www.transfermarkt.com/david-doudera/profil/spieler/493758,Right Midfield,RM,True,Right
+David Douděra,Czech Republic,https://www.transfermarkt.com/david-doudera/profil/spieler/493758,Central Midfield,CM,False,
+Tomáš Souček,Czech Republic,https://www.transfermarkt.com/tomas-soucek/profil/spieler/283628,Central Midfield,CM,True,
+Lukáš Horníček,Czech Republic,https://www.transfermarkt.com/lukas-hornicek/profil/spieler/629773,Goalkeeper,GK,True,
+Alexandr Sojka,Czech Republic,https://www.transfermarkt.com/alexandr-sojka/profil/spieler/826103,Central Midfield,CM,True,
+Hugo Sochůrek,Czech Republic,https://www.transfermarkt.com/hugo-sochurek/profil/spieler/1206877,Central Midfield,CM,True,
+Denis Višinský,Czech Republic,https://www.transfermarkt.com/denis-visinsky/profil/spieler/652060,Left Winger,LW,True,
+Raúl Rangel,Mexico,https://www.transfermarkt.com/raul-rangel/profil/spieler/802855,Goalkeeper,GK,True,
+Jorge Sánchez,Mexico,https://www.transfermarkt.com/jorge-sanchez/profil/spieler/356044,Right-Back,RB,True,
+César Montes,Mexico,https://www.transfermarkt.com/cesar-montes/profil/spieler/387687,Centre-Back,CB,True,Centre
+Edson Álvarez,Mexico,https://www.transfermarkt.com/edson-alvarez/profil/spieler/401356,Defensive Midfield,DM,True,
+Edson Álvarez,Mexico,https://www.transfermarkt.com/edson-alvarez/profil/spieler/401356,Central Midfield,CM,False,
+Edson Álvarez,Mexico,https://www.transfermarkt.com/edson-alvarez/profil/spieler/401356,Centre-Back,CB,False,Centre
+Johan Vásquez,Mexico,https://www.transfermarkt.com/johan-vasquez/profil/spieler/532937,Centre-Back,CB,True,
+Érik Lira,Mexico,https://www.transfermarkt.com/erik-lira/profil/spieler/602324,Defensive Midfield,DM,True,
+Érik Lira,Mexico,https://www.transfermarkt.com/erik-lira/profil/spieler/602324,Central Midfield,CM,False,
+Luis Romo,Mexico,https://www.transfermarkt.com/luis-romo/profil/spieler/532938,Defensive Midfield,DM,True,
+Luis Romo,Mexico,https://www.transfermarkt.com/luis-romo/profil/spieler/532938,Central Midfield,CM,False,
+Luis Romo,Mexico,https://www.transfermarkt.com/luis-romo/profil/spieler/532938,Centre-Back,CB,False,Centre
+Álvaro Fidalgo,Mexico,https://www.transfermarkt.com/alvaro-fidalgo/profil/spieler/261503,Central Midfield,CM,True,
+Raúl Jiménez,Mexico,https://www.transfermarkt.com/raul-jimenez/profil/spieler/206040,Centre-Forward,CF,True,
+Alexis Vega,Mexico,https://www.transfermarkt.com/alexis-vega/profil/spieler/424689,Central Midfield,CM,True,
+Alexis Vega,Mexico,https://www.transfermarkt.com/alexis-vega/profil/spieler/424689,Centre-Forward,CF,False,
+Santiago Giménez,Mexico,https://www.transfermarkt.com/santiago-gimenez/profil/spieler/552955,Centre-Forward,CF,True,
+Carlos Acevedo,Mexico,https://www.transfermarkt.com/carlos-acevedo/profil/spieler/356042,Goalkeeper,GK,True,
+Guillermo Ochoa,Mexico,https://www.transfermarkt.com/guillermo-ochoa/profil/spieler/29559,Goalkeeper,GK,True,
+Armando González,Mexico,https://www.transfermarkt.com/armando-gonzalez/profil/spieler/837619,Central Midfield,CM,True,
+Armando González,Mexico,https://www.transfermarkt.com/armando-gonzalez/profil/spieler/837619,Centre-Forward,CF,False,
+Armando González,Mexico,https://www.transfermarkt.com/armando-gonzalez/profil/spieler/837619,Left Winger,LW,False,
+Israel Reyes,Mexico,https://www.transfermarkt.com/israel-reyes/profil/spieler/687558,Centre-Back,CB,True,Centre
+Israel Reyes,Mexico,https://www.transfermarkt.com/israel-reyes/profil/spieler/687558,Right-Back,RB,False,Right
+Israel Reyes,Mexico,https://www.transfermarkt.com/israel-reyes/profil/spieler/687558,Defensive Midfield,DM,False,
+Israel Reyes,Mexico,https://www.transfermarkt.com/israel-reyes/profil/spieler/687558,Central Midfield,CM,False,
+Julián Quiñones,Mexico,https://www.transfermarkt.com/julian-quinones/profil/spieler/416090,Centre-Forward,CF,True,
+Julián Quiñones,Mexico,https://www.transfermarkt.com/julian-quinones/profil/spieler/416090,Left Winger,LW,False,
+Orbelín Pineda,Mexico,https://www.transfermarkt.com/orbelin-pineda/profil/spieler/334042,Central Midfield,CM,True,
+Obed Vargas,Mexico,https://www.transfermarkt.com/obed-vargas/profil/spieler/889435,Central Midfield,CM,True,Centre
+Gilberto Mora,Mexico,https://www.transfermarkt.com/gilberto-mora/profil/spieler/1155723,Central Midfield,CM,True,
+Gilberto Mora,Mexico,https://www.transfermarkt.com/gilberto-mora/profil/spieler/1155723,Attacking Midfield,AM,False,
+Mateo Chávez,Mexico,https://www.transfermarkt.com/mateo-chavez/profil/spieler/1066953,Left-Back,LB,True,Left
+César Huerta,Mexico,https://www.transfermarkt.com/cesar-huerta/profil/spieler/540315,Left Winger,LW,True,
+Guillermo Martínez,Mexico,https://www.transfermarkt.com/guillermo-martinez/profil/spieler/347932,Centre-Forward,CF,True,
+Jesús Gallardo,Mexico,https://www.transfermarkt.com/jesus-gallardo/profil/spieler/344854,Left-Back,LB,True,Left
+Jesús Gallardo,Mexico,https://www.transfermarkt.com/jesus-gallardo/profil/spieler/344854,Left Winger,LW,False,
+Luis Chávez,Mexico,https://www.transfermarkt.com/luis-chavez/profil/spieler/331059,Defensive Midfield,DM,True,
+Roberto Alvarado,Mexico,https://www.transfermarkt.com/roberto-alvarado/profil/spieler/353583,Left Winger,LW,True,
+Brian Gutiérrez,Mexico,https://www.transfermarkt.com/brian-gutierrez/profil/spieler/724443,Attacking Midfield,AM,True,
+Brian Gutiérrez,Mexico,https://www.transfermarkt.com/brian-gutierrez/profil/spieler/724443,Central Midfield,CM,False,
+Ronwen Williams,South Africa,https://www.transfermarkt.com/ronwen-williams/profil/spieler/175577,Goalkeeper,GK,True,
+Thabang Matuludi,South Africa,https://www.transfermarkt.com/thabang-matuludi/profil/spieler/1109254,Right-Back,RB,True,Right
+Khulumani Ndamane,South Africa,https://www.transfermarkt.com/khulumani-ndamane/profil/spieler/1283140,Centre-Back,CB,True,
+Teboho Mokoena,South Africa,https://www.transfermarkt.com/teboho-mokoena/profil/spieler/436372,Defensive Midfield,DM,True,
+Thalente Mbatha,South Africa,https://www.transfermarkt.com/thalente-mbatha/profil/spieler/735697,Defensive Midfield,DM,True,
+Thalente Mbatha,South Africa,https://www.transfermarkt.com/thalente-mbatha/profil/spieler/735697,Central Midfield,CM,False,
+Aubrey Modiba,South Africa,https://www.transfermarkt.com/aubrey-modiba/profil/spieler/353432,Central Midfield,CM,True,
+Aubrey Modiba,South Africa,https://www.transfermarkt.com/aubrey-modiba/profil/spieler/353432,Left-Back,LB,False,Left
+Oswin Appollis,South Africa,https://www.transfermarkt.com/oswin-appollis/profil/spieler/673381,Left Winger,LW,True,
+Oswin Appollis,South Africa,https://www.transfermarkt.com/oswin-appollis/profil/spieler/673381,Attacking Midfield,AM,False,
+Oswin Appollis,South Africa,https://www.transfermarkt.com/oswin-appollis/profil/spieler/673381,Central Midfield,CM,False,
+Tshepang Moremi,South Africa,https://www.transfermarkt.com/tshepang-moremi/profil/spieler/844485,Left Winger,LW,True,
+Lyle Foster,South Africa,https://www.transfermarkt.com/lyle-foster/profil/spieler/467623,Centre-Forward,CF,True,
+Relebohile Mofokeng,South Africa,https://www.transfermarkt.com/relebohile-mofokeng/profil/spieler/1125037,Attacking Midfield,AM,True,
+Relebohile Mofokeng,South Africa,https://www.transfermarkt.com/relebohile-mofokeng/profil/spieler/1125037,Central Midfield,CM,False,
+Relebohile Mofokeng,South Africa,https://www.transfermarkt.com/relebohile-mofokeng/profil/spieler/1125037,Left Winger,LW,False,
+Themba Zwane,South Africa,https://www.transfermarkt.com/themba-zwane/profil/spieler/176578,Attacking Midfield,AM,True,
+Themba Zwane,South Africa,https://www.transfermarkt.com/themba-zwane/profil/spieler/176578,Central Midfield,CM,False,
+Thapelo Maseko,South Africa,https://www.transfermarkt.com/thapelo-maseko/profil/spieler/983330,Centre-Forward,CF,True,
+Sphephelo Sithole,South Africa,https://www.transfermarkt.com/yaya-sithole/profil/spieler/401736,Central Midfield,CM,True,
+Mbekezeli Mbokazi,South Africa,https://www.transfermarkt.com/mbekezeli-mbokazi/profil/spieler/1378320,Centre-Back,CB,True,
+Iqraam Rayners,South Africa,https://www.transfermarkt.com/iqraam-rayners/profil/spieler/337884,Centre-Forward,CF,True,
+Sipho Chaine,South Africa,https://www.transfermarkt.com/sipho-chaine/profil/spieler/453370,Goalkeeper,GK,True,
+Evidence Makgopa,South Africa,https://www.transfermarkt.com/evidence-makgopa/profil/spieler/746781,Centre-Forward,CF,True,
+Samukele Kabini,South Africa,https://www.transfermarkt.com/samukele-kabini/profil/spieler/1175086,Left-Back,LB,True,
+Nkosinathi Sibisi,South Africa,https://www.transfermarkt.com/nkosinathi-sibisi/profil/spieler/399068,Centre-Back,CB,True,
+Khuliso Mudau,South Africa,https://www.transfermarkt.com/khuliso-mudau/profil/spieler/450806,Right-Back,RB,True,Right
+Ime Okon,South Africa,https://www.transfermarkt.com/ime-okon/profil/spieler/1107265,Centre-Back,CB,True,
+Ricardo Goss,South Africa,https://www.transfermarkt.com/ricardo-goss/profil/spieler/258304,Goalkeeper,GK,True,
+Jayden Adams,South Africa,https://www.transfermarkt.com/jayden-adams/profil/spieler/804472,Central Midfield,CM,True,
+Olwethu Makhanya,South Africa,https://www.transfermarkt.com/olwethu-makhanya/profil/spieler/1069801,Centre-Back,CB,True,
+Kamogelo Sebelebele,South Africa,https://www.transfermarkt.com/kamogelo-sebelebele/profil/spieler/994370,Left Winger,LW,True,
+Bradley Cross,South Africa,https://www.transfermarkt.com/bradley-cross/profil/spieler/555209,Left-Back,LB,True,
+Kim Seung-gyu,South Korea,nan,Goalkeeper,GK,True,
+Lee Han-beom,South Korea,nan,Centre-Back,CB,True,Centre
+Lee Gi-hyuk,South Korea,nan,Centre-Back,CB,True,Centre
+Lee Gi-hyuk,South Korea,nan,Left-Back,LB,False,Left
+Lee Gi-hyuk,South Korea,nan,Defensive Midfield,DM,False,
+Lee Gi-hyuk,South Korea,nan,Central Midfield,CM,False,
+Kim Min-jae,South Korea,https://www.transfermarkt.com/min-jae-kim/profil/spieler/503482,Centre-Back,CB,True,
+Kim Tae-hyeon,South Korea,nan,Centre-Back,CB,True,Centre
+Hwang In-beom,South Korea,nan,Central Midfield,CM,True,
+Son Heung-min,South Korea,nan,Left Winger,LW,True,Left
+Paik Seung-ho,South Korea,nan,Central Midfield,CM,True,Centre
+Cho Gue-sung,South Korea,nan,Centre-Forward,CF,True,
+Lee Jae-sung,South Korea,nan,Attacking Midfield,AM,True,
+Lee Jae-sung,South Korea,nan,Central Midfield,CM,False,
+Lee Jae-sung,South Korea,nan,Left Winger,LW,False,
+Hwang Hee-chan,South Korea,nan,Centre-Forward,CF,True,
+Song Bum-keun,South Korea,nan,Goalkeeper,GK,True,
+Lee Tae-seok,South Korea,nan,Left-Back,LB,True,Left
+Lee Tae-seok,South Korea,nan,Left Winger,LW,False,Left
+Cho Wi-je,South Korea,nan,Centre-Back,CB,True,Centre
+Kim Moon-hwan,South Korea,nan,Right-Back,RB,True,Right
+Park Jin-seob,South Korea,nan,Defensive Midfield,DM,True,
+Park Jin-seob,South Korea,nan,Central Midfield,CM,False,
+Park Jin-seob,South Korea,nan,Centre-Back,CB,False,Centre
+Bae Jun-ho,South Korea,nan,Attacking Midfield,AM,True,
+Bae Jun-ho,South Korea,nan,Central Midfield,CM,False,
+Bae Jun-ho,South Korea,nan,Left Winger,LW,False,Left
+Oh Hyeon-gyu,South Korea,nan,Centre-Forward,CF,True,
+Lee Kang-in,South Korea,nan,Attacking Midfield,AM,True,
+Lee Kang-in,South Korea,nan,Central Midfield,CM,False,
+Lee Kang-in,South Korea,nan,Left Winger,LW,False,
+Yang Hyun-jun,South Korea,nan,Left Winger,LW,True,
+Jo Hyeon-woo,South Korea,nan,Goalkeeper,GK,True,
+Seol Young-woo,South Korea,nan,nan,nan,True,
+Jens Castrop,South Korea,https://www.transfermarkt.com/jens-castrop/profil/spieler/613192,Central Midfield,CM,True,
+Jens Castrop,South Korea,https://www.transfermarkt.com/jens-castrop/profil/spieler/613192,Left Wing-Back,LWB,False,
+Jens Castrop,South Korea,https://www.transfermarkt.com/jens-castrop/profil/spieler/613192,Left Winger,LW,False,
+Kim Jin-gyu,South Korea,nan,nan,nan,True,
+Eom Ji-sung,South Korea,nan,Left Winger,LW,True,
+Lee Dong-gyeong,South Korea,nan,Attacking Midfield,AM,True,
+Lee Dong-gyeong,South Korea,nan,Central Midfield,CM,False,
+Nikola Vasilj,Bosnia and Herzegovina,https://www.transfermarkt.com/nikola-vasilj/profil/spieler/248454,Goalkeeper,GK,True,
+Nihad Mujakić,Bosnia and Herzegovina,https://www.transfermarkt.com/nihad-mujakic/profil/spieler/380919,Centre-Back,CB,True,Centre
+Dennis Hadžikadunić,Bosnia and Herzegovina,https://www.transfermarkt.com/dennis-hadzikadunic/profil/spieler/322065,Centre-Back,CB,True,Centre
+Tarik Muharemović,Bosnia and Herzegovina,https://www.transfermarkt.com/tarik-muharemovic/profil/spieler/679423,Centre-Back,CB,True,Centre
+Sead Kolašina,Bosnia and Herzegovina,https://www.transfermarkt.com/sead-kolasinac/profil/spieler/94005,Centre-Back,CB,True,
+Benjamin Tahirović,Bosnia and Herzegovina,https://www.transfermarkt.com/benjamin-tahirovic/profil/spieler/787907,Defensive Midfield,DM,True,
+Benjamin Tahirović,Bosnia and Herzegovina,https://www.transfermarkt.com/benjamin-tahirovic/profil/spieler/787907,Central Midfield,CM,False,
+Amar Dedić,Bosnia and Herzegovina,https://www.transfermarkt.com/amar-dedic/profil/spieler/519184,Right-Back,RB,True,Right
+Armin Gigović,Bosnia and Herzegovina,https://www.transfermarkt.com/armin-gigovic/profil/spieler/651269,Central Midfield,CM,True,
+Samed Baždar,Bosnia and Herzegovina,https://www.transfermarkt.com/samed-bazdar/profil/spieler/710969,Centre-Forward,CF,True,
+Ermedin Demirović,Bosnia and Herzegovina,https://www.transfermarkt.com/ermedin-demirovic/profil/spieler/335457,Centre-Forward,CF,True,
+Edin Džeko,Bosnia and Herzegovina,https://www.transfermarkt.com/edin-dzeko/profil/spieler/28396,Centre-Forward,CF,True,
+Mladen Jurkas,Bosnia and Herzegovina,https://www.transfermarkt.com/mladen-jurkas/profil/spieler/952692,Goalkeeper,GK,True,
+Ivan Bašić,Bosnia and Herzegovina,https://www.transfermarkt.com/ivan-basic/profil/spieler/620560,Central Midfield,CM,True,
+Ivan Šunjić,Bosnia and Herzegovina,https://www.transfermarkt.com/ivan-sunjic/profil/spieler/226097,Defensive Midfield,DM,True,
+Ivan Šunjić,Bosnia and Herzegovina,https://www.transfermarkt.com/ivan-sunjic/profil/spieler/226097,Central Midfield,CM,False,
+Amar Memić,Bosnia and Herzegovina,https://www.transfermarkt.com/amar-memic/profil/spieler/638990,Left Winger,LW,True,
+Amir Hadžiahmetović,Bosnia and Herzegovina,https://www.transfermarkt.com/amir-hadziahmetovic/profil/spieler/293213,Defensive Midfield,DM,True,
+Amir Hadžiahmetović,Bosnia and Herzegovina,https://www.transfermarkt.com/amir-hadziahmetovic/profil/spieler/293213,Central Midfield,CM,False,
+Dženis Burnić,Bosnia and Herzegovina,https://www.transfermarkt.com/dzenis-burnic/profil/spieler/251295,Central Midfield,CM,True,
+Nikola Katić,Bosnia and Herzegovina,https://www.transfermarkt.com/nikola-katic/profil/spieler/422051,Centre-Back,CB,True,Centre
+Kerim Alajbegović,Bosnia and Herzegovina,https://www.transfermarkt.com/kerim-alajbegovic/profil/spieler/929994,Left Winger,LW,True,
+Esmir Bajraktarević,Bosnia and Herzegovina,https://www.transfermarkt.com/esmir-bajraktarevic/profil/spieler/925862,Left Winger,LW,True,
+Stjepan Radeljić,Bosnia and Herzegovina,https://www.transfermarkt.com/stjepan-radeljic/profil/spieler/384568,Centre-Back,CB,True,Centre
+Martin Zlomislić,Bosnia and Herzegovina,https://www.transfermarkt.com/martin-zlomislic/profil/spieler/495320,Goalkeeper,GK,True,
+Haris Tabaković,Bosnia and Herzegovina,https://www.transfermarkt.com/haris-tabakovic/profil/spieler/203123,Centre-Forward,CF,True,
+Nidal Čelik,Bosnia and Herzegovina,https://www.transfermarkt.com/nidal-celik/profil/spieler/819566,Centre-Back,CB,True,Centre
+Jovo Lukić,Bosnia and Herzegovina,https://www.transfermarkt.com/jovo-lukic/profil/spieler/457738,Centre-Forward,CF,True,
+Ermin Mahmić,Bosnia and Herzegovina,https://www.transfermarkt.com/ermin-mahmic/profil/spieler/803049,Attacking Midfield,AM,True,
+Ermin Mahmić,Bosnia and Herzegovina,https://www.transfermarkt.com/ermin-mahmic/profil/spieler/803049,Central Midfield,CM,False,
+Dayne St. Clair,Canada,https://www.transfermarkt.com/dayne-st-clair/profil/spieler/439750,Goalkeeper,GK,True,
+Alistair Johnston,Canada,https://www.transfermarkt.com/alistair-johnston/profil/spieler/637446,Right-Back,RB,True,Right
+Alfie Jones,Canada,https://www.transfermarkt.com/alfie-jones/profil/spieler/340990,Central Midfield,CM,True,
+Luc de Fougerolles,Canada,https://www.transfermarkt.com/luc-de-fougerolles/profil/spieler/921995,Centre-Back,CB,True,
+Joel Waterman,Canada,https://www.transfermarkt.com/joel-waterman/profil/spieler/441738,Centre-Back,CB,True,Centre
+Joel Waterman,Canada,https://www.transfermarkt.com/joel-waterman/profil/spieler/441738,Right-Back,RB,False,Right
+Joel Waterman,Canada,https://www.transfermarkt.com/joel-waterman/profil/spieler/441738,Defensive Midfield,DM,False,
+Joel Waterman,Canada,https://www.transfermarkt.com/joel-waterman/profil/spieler/441738,Central Midfield,CM,False,
+Mathieu Choinière,Canada,https://www.transfermarkt.com/mathieu-choiniere/profil/spieler/589006,Central Midfield,CM,True,Centre
+Mathieu Choinière,Canada,https://www.transfermarkt.com/mathieu-choiniere/profil/spieler/589006,Defensive Midfield,DM,False,
+Mathieu Choinière,Canada,https://www.transfermarkt.com/mathieu-choiniere/profil/spieler/589006,Right Winger,RW,False,Right
+Mathieu Choinière,Canada,https://www.transfermarkt.com/mathieu-choiniere/profil/spieler/589006,Left Winger,LW,False,
+Stephen Eustáquio,Canada,https://www.transfermarkt.com/stephen-eustaquio/profil/spieler/512913,Central Midfield,CM,True,
+Ismaël Koné,Canada,https://www.transfermarkt.com/ismael-kone/profil/spieler/921655,Central Midfield,CM,True,
+Cyle Larin,Canada,https://www.transfermarkt.com/cyle-larin/profil/spieler/343463,Centre-Forward,CF,True,
+Cyle Larin,Canada,https://www.transfermarkt.com/cyle-larin/profil/spieler/343463,Left Winger,LW,False,Left
+Jonathan David,Canada,https://www.transfermarkt.com/jonathan-david/profil/spieler/533738,Centre-Forward,CF,True,
+Liam Millar,Canada,https://www.transfermarkt.com/liam-millar/profil/spieler/487417,Attacking Midfield,AM,True,
+Liam Millar,Canada,https://www.transfermarkt.com/liam-millar/profil/spieler/487417,Central Midfield,CM,False,
+Liam Millar,Canada,https://www.transfermarkt.com/liam-millar/profil/spieler/487417,Left Winger,LW,False,Left
+Tani Oluwaseyi,Canada,https://www.transfermarkt.com/tani-oluwaseyi/profil/spieler/972465,Centre-Forward,CF,True,
+Derek Cornelius,Canada,https://www.transfermarkt.com/derek-cornelius/profil/spieler/328609,Centre-Back,CB,True,Centre
+Jacob Shaffelburg,Canada,https://www.transfermarkt.com/jacob-shaffelburg/profil/spieler/637632,Left Winger,LW,True,
+Moïse Bombito,Canada,https://www.transfermarkt.com/moise-bombito/profil/spieler/1089202,Centre-Back,CB,True,Centre
+Maxime Crépeau,Canada,https://www.transfermarkt.com/maxime-crepeau/profil/spieler/189014,Goalkeeper,GK,True,
+Tajon Buchanan,Canada,https://www.transfermarkt.com/tajon-buchanan/profil/spieler/638793,Central Midfield,CM,True,
+Owen Goodman,Canada,https://www.transfermarkt.com/owen-goodman/profil/spieler/814848,Goalkeeper,GK,True,
+Alphonso Davies,Canada,https://www.transfermarkt.com/alphonso-davies/profil/spieler/424204,Left-Back,LB,True,Left
+Alphonso Davies,Canada,https://www.transfermarkt.com/alphonso-davies/profil/spieler/424204,Left Winger,LW,False,
+Alphonso Davies,Canada,https://www.transfermarkt.com/alphonso-davies/profil/spieler/424204,Left Wing-Back,LWB,False,
+Ali Ahmed,Canada,https://www.transfermarkt.com/ali-ahmed/profil/spieler/995642,Left Midfield,LM,True,
+Jonathan Osorio,Canada,https://www.transfermarkt.com/jonathan-osorio/profil/spieler/260807,Central Midfield,CM,True,
+Richie Laryea,Canada,https://www.transfermarkt.com/richie-laryea/profil/spieler/417348,Right-Back,RB,True,Right
+Richie Laryea,Canada,https://www.transfermarkt.com/richie-laryea/profil/spieler/417348,Central Midfield,CM,False,
+Niko Sigur,Canada,https://www.transfermarkt.com/niko-sigur/profil/spieler/1045375,Defensive Midfield,DM,True,
+Niko Sigur,Canada,https://www.transfermarkt.com/niko-sigur/profil/spieler/1045375,Central Midfield,CM,False,
+Niko Sigur,Canada,https://www.transfermarkt.com/niko-sigur/profil/spieler/1045375,Right-Back,RB,False,Right
+Promise David,Canada,https://www.transfermarkt.com/promise-david/profil/spieler/888785,Centre-Forward,CF,True,
+Nathan Saliba,Canada,https://www.transfermarkt.com/nathan-dylan-saliba/profil/spieler/842420,Central Midfield,CM,True,
+Mahmud Abunada,Qatar,https://www.transfermarkt.com/mahmoud-abunada/profil/spieler/669629,Goalkeeper,GK,True,
+Pedro Miguel,Qatar,https://www.transfermarkt.com/pedro-mendes/profil/spieler/9811,Central Midfield,CM,True,
+Lucas Mendes,Qatar,https://www.transfermarkt.com/lucas-mendes/profil/spieler/83983,Centre-Back,CB,True,
+Issa Laye,Qatar,https://www.transfermarkt.com/issa-laye/profil/spieler/1264176,Centre-Back,CB,True,
+Jassem Gaber,Qatar,https://www.transfermarkt.com/jassem-gaber/profil/spieler/735813,Centre-Back,CB,True,Centre
+Jassem Gaber,Qatar,https://www.transfermarkt.com/jassem-gaber/profil/spieler/735813,Defensive Midfield,DM,False,
+Jassem Gaber,Qatar,https://www.transfermarkt.com/jassem-gaber/profil/spieler/735813,Central Midfield,CM,False,
+Abdulaziz Hatem,Qatar,https://www.transfermarkt.com/abdulaziz-hatim/profil/spieler/113915,Central Midfield,CM,True,
+Ahmed Alaaeldin,Qatar,https://www.transfermarkt.com/ahmed-alaaeldin/profil/spieler/187987,Centre-Forward,CF,True,
+Edmilson Junior,Qatar,https://www.transfermarkt.com/edmilson-junior/profil/spieler/237846,Left Winger,LW,True,
+Mohammed Muntari,Qatar,https://www.transfermarkt.com/mohammed-muntari/profil/spieler/266935,Centre-Forward,CF,True,
+Hassan Al-Haydos,Qatar,nan,Centre-Forward,CF,True,
+Akram Afif,Qatar,https://www.transfermarkt.com/akram-afif/profil/spieler/336646,Left Winger,LW,True,Left
+Karim Boudiaf,Qatar,https://www.transfermarkt.com/karim-boudiaf/profil/spieler/222385,Defensive Midfield,DM,True,
+Karim Boudiaf,Qatar,https://www.transfermarkt.com/karim-boudiaf/profil/spieler/222385,Central Midfield,CM,False,
+Ayoub Al-Oui,Qatar,https://www.transfermarkt.com/ayoub-al-oui/profil/spieler/1054631,Right-Back,RB,True,Right
+Homam Ahmed,Qatar,https://www.transfermarkt.com/homam-al-amin/profil/spieler/556713,Left-Back,LB,True,Left
+Yusuf Abdurisag,Qatar,https://www.transfermarkt.com/yusuf-abdurisag/profil/spieler/589099,Left Winger,LW,True,
+Boualem Khoukhi,Qatar,https://www.transfermarkt.com/boualem-khoukhi/profil/spieler/222669,Centre-Back,CB,True,Centre
+Ahmed Al-Ganehi,Qatar,https://www.transfermarkt.com/ahmed-al-ganehi/profil/spieler/670659,Left Winger,LW,True,
+Sultan Al-Brake,Qatar,https://www.transfermarkt.com/sultan-al-brake/profil/spieler/336665,Left-Back,LB,True,Left
+Almoez Ali,Qatar,https://www.transfermarkt.com/almoez-ali/profil/spieler/345095,Centre-Forward,CF,True,
+Ahmed Fathy,Qatar,https://www.transfermarkt.com/ahmed-wael/profil/spieler/1544688,DEF,DEF,True,
+Salah Zakaria,Qatar,https://www.transfermarkt.com/salah-zakaria/profil/spieler/632912,Goalkeeper,GK,True,
+Meshaal Barsham,Qatar,https://www.transfermarkt.com/meshaal-barsham/profil/spieler/560423,Goalkeeper,GK,True,
+Assim Madibo,Qatar,https://www.transfermarkt.com/assim-madibo/profil/spieler/336667,Defensive Midfield,DM,True,
+Tahsin Jamshid,Qatar,nan,Left Winger,LW,True,
+Al-Hashmi Al-Hussain,Qatar,https://www.transfermarkt.com/al-hashmi-al-hussain/profil/spieler/943150,Centre-Back,CB,True,
+Mohamed Manai,Qatar,https://www.transfermarkt.com/mohamed-manai/profil/spieler/432210,Defensive Midfield,DM,True,
+Mohamed Manai,Qatar,https://www.transfermarkt.com/mohamed-manai/profil/spieler/432210,Central Midfield,CM,False,
+Gregor Kobel,Switzerland,https://www.transfermarkt.com/gregor-kobel/profil/spieler/257814,Goalkeeper,GK,True,
+Miro Muheim,Switzerland,https://www.transfermarkt.com/miro-muheim/profil/spieler/298603,Central Midfield,CM,True,
+Silvan Widmer,Switzerland,https://www.transfermarkt.com/silvan-widmer/profil/spieler/168989,Right-Back,RB,True,Right
+Nico Elvedi,Switzerland,https://www.transfermarkt.com/nico-elvedi/profil/spieler/192635,Centre-Back,CB,True,Centre
+Manuel Akanji,Switzerland,https://www.transfermarkt.com/manuel-akanji/profil/spieler/284730,Centre-Back,CB,True,
+Denis Zakaria,Switzerland,https://www.transfermarkt.com/denis-zakaria/profil/spieler/334526,Defensive Midfield,DM,True,
+Denis Zakaria,Switzerland,https://www.transfermarkt.com/denis-zakaria/profil/spieler/334526,Central Midfield,CM,False,
+Breel Embolo,Switzerland,https://www.transfermarkt.com/breel-embolo/profil/spieler/237662,Centre-Forward,CF,True,
+Remo Freuler,Switzerland,https://www.transfermarkt.com/remo-freuler/profil/spieler/148252,Central Midfield,CM,True,
+Johan Manzambi,Switzerland,https://www.transfermarkt.com/johan-manzambi/profil/spieler/927353,Central Midfield,CM,True,
+Granit Xhaka,Switzerland,https://www.transfermarkt.com/granit-xhaka/profil/spieler/111455,Defensive Midfield,DM,True,
+Granit Xhaka,Switzerland,https://www.transfermarkt.com/granit-xhaka/profil/spieler/111455,Central Midfield,CM,False,
+Dan Ndoye,Switzerland,https://www.transfermarkt.com/dan-ndoye/profil/spieler/365108,Left Winger,LW,True,
+Yvon Mvogo,Switzerland,https://www.transfermarkt.com/yvon-mvogo/profil/spieler/147051,Goalkeeper,GK,True,
+Ricardo Rodriguez,Switzerland,https://www.transfermarkt.com/ricardo-rodriguez/profil/spieler/86784,Left-Back,LB,True,Left
+Ardon Jashari,Switzerland,https://www.transfermarkt.com/ardon-jashari/profil/spieler/608172,Central Midfield,CM,True,Centre
+Djibril Sow,Switzerland,https://www.transfermarkt.com/djibril-sow/profil/spieler/212723,Defensive Midfield,DM,True,
+Djibril Sow,Switzerland,https://www.transfermarkt.com/djibril-sow/profil/spieler/212723,Central Midfield,CM,False,
+Christian Fassnacht,Switzerland,https://www.transfermarkt.com/christian-fassnacht/profil/spieler/250490,Right Winger,RW,True,Right
+Christian Fassnacht,Switzerland,https://www.transfermarkt.com/christian-fassnacht/profil/spieler/250490,Left Winger,LW,False,
+Rubén Vargas,Switzerland,https://www.transfermarkt.com/ruben-vargas/profil/spieler/345886,Left Winger,LW,True,
+Rubén Vargas,Switzerland,https://www.transfermarkt.com/ruben-vargas/profil/spieler/345886,Attacking Midfield,AM,False,
+Rubén Vargas,Switzerland,https://www.transfermarkt.com/ruben-vargas/profil/spieler/345886,Central Midfield,CM,False,
+Eray Cömert,Switzerland,https://www.transfermarkt.com/eray-comert/profil/spieler/298583,Centre-Back,CB,True,Centre
+Noah Okafor,Switzerland,https://www.transfermarkt.com/noah-okafor/profil/spieler/346890,Centre-Forward,CF,True,
+Michel Aebischer,Switzerland,https://www.transfermarkt.com/michel-aebischer/profil/spieler/237658,Defensive Midfield,DM,True,
+Michel Aebischer,Switzerland,https://www.transfermarkt.com/michel-aebischer/profil/spieler/237658,Central Midfield,CM,False,
+Marvin Keller,Switzerland,https://www.transfermarkt.com/marvin-keller/profil/spieler/500763,Goalkeeper,GK,True,
+Fabian Rieder,Switzerland,https://www.transfermarkt.com/fabian-rieder/profil/spieler/507341,Attacking Midfield,AM,True,
+Fabian Rieder,Switzerland,https://www.transfermarkt.com/fabian-rieder/profil/spieler/507341,Central Midfield,CM,False,
+Zeki Amdouni,Switzerland,https://www.transfermarkt.com/zeki-amdouni/profil/spieler/548729,Attacking Midfield,AM,True,
+Zeki Amdouni,Switzerland,https://www.transfermarkt.com/zeki-amdouni/profil/spieler/548729,Central Midfield,CM,False,
+Zeki Amdouni,Switzerland,https://www.transfermarkt.com/zeki-amdouni/profil/spieler/548729,Centre-Forward,CF,False,
+Aurèle Amenda,Switzerland,https://www.transfermarkt.com/aurele-amenda/profil/spieler/635645,Centre-Back,CB,True,Centre
+Luca Jaquez,Switzerland,https://www.transfermarkt.com/luca-jaquez/profil/spieler/539798,Centre-Back,CB,True,Centre
+Cedric Itten,Switzerland,https://www.transfermarkt.com/cedric-itten/profil/spieler/243856,Centre-Forward,CF,True,Centre
+Alisson,Brazil,https://www.transfermarkt.com/alisson/profil/spieler/105470,Goalkeeper,GK,True,
+Wesley,Brazil,https://www.transfermarkt.com/wesley/profil/spieler/964580,Right-Back,RB,True,Right
+Wesley,Brazil,https://www.transfermarkt.com/wesley/profil/spieler/964580,Left-Back,LB,False,Left
+Gabriel Magalhães,Brazil,https://www.transfermarkt.com/gabriel/profil/spieler/435338,Centre-Back,CB,True,Centre
+Marquinhos,Brazil,https://www.transfermarkt.com/marquinhos/profil/spieler/181767,Centre-Back,CB,True,Centre
+Casemiro,Brazil,https://www.transfermarkt.com/casemiro/profil/spieler/16306,Defensive Midfield,DM,True,
+Casemiro,Brazil,https://www.transfermarkt.com/casemiro/profil/spieler/16306,Central Midfield,CM,False,
+Alex Sandro,Brazil,https://www.transfermarkt.com/alex-sandro/profil/spieler/79960,Left-Back,LB,True,Left
+Vinícius Júnior,Brazil,https://www.transfermarkt.com/vinicius-junior/profil/spieler/371998,Centre-Forward,CF,True,
+Bruno Guimarães,Brazil,https://www.transfermarkt.com/bruno-guimaraes/profil/spieler/520624,Central Midfield,CM,True,
+Matheus Cunha,Brazil,https://www.transfermarkt.com/matheus-cunha/profil/spieler/517894,Centre-Forward,CF,True,
+Matheus Cunha,Brazil,https://www.transfermarkt.com/matheus-cunha/profil/spieler/517894,Attacking Midfield,AM,False,
+Matheus Cunha,Brazil,https://www.transfermarkt.com/matheus-cunha/profil/spieler/517894,Central Midfield,CM,False,
+Matheus Cunha,Brazil,https://www.transfermarkt.com/matheus-cunha/profil/spieler/517894,Left Winger,LW,False,
+Neymar,Brazil,https://www.transfermarkt.com/neymar/profil/spieler/68290,Attacking Midfield,AM,True,
+Neymar,Brazil,https://www.transfermarkt.com/neymar/profil/spieler/68290,Central Midfield,CM,False,
+Neymar,Brazil,https://www.transfermarkt.com/neymar/profil/spieler/68290,Centre-Forward,CF,False,
+Raphinha,Brazil,https://www.transfermarkt.com/raphinha/profil/spieler/411295,Left Winger,LW,True,
+Raphinha,Brazil,https://www.transfermarkt.com/raphinha/profil/spieler/411295,Centre-Forward,CF,False,
+Weverton,Brazil,https://www.transfermarkt.com/weverton/profil/spieler/69400,Goalkeeper,GK,True,
+Danilo Luiz,Brazil,https://www.transfermarkt.com/danilo/profil/spieler/145707,Centre-Back,CB,True,Centre
+Danilo Luiz,Brazil,https://www.transfermarkt.com/danilo/profil/spieler/145707,Right-Back,RB,False,Right
+Bremer,Brazil,https://www.transfermarkt.com/bremer/profil/spieler/516716,Centre-Back,CB,True,Centre
+Léo Pereira,Brazil,https://www.transfermarkt.com/leo-pereira/profil/spieler/288431,Centre-Back,CB,True,Centre
+Léo Pereira,Brazil,https://www.transfermarkt.com/leo-pereira/profil/spieler/288431,Left Winger,LW,False,
+Douglas Santos,Brazil,https://www.transfermarkt.com/douglas-santos/profil/spieler/220793,Left-Back,LB,True,
+Fabinho,Brazil,https://www.transfermarkt.com/fabinho/profil/spieler/225693,Defensive Midfield,DM,True,
+Fabinho,Brazil,https://www.transfermarkt.com/fabinho/profil/spieler/225693,Central Midfield,CM,False,
+Fabinho,Brazil,https://www.transfermarkt.com/fabinho/profil/spieler/225693,Centre-Back,CB,False,Centre
+Danilo Santos,Brazil,https://www.transfermarkt.com/danilo/profil/spieler/808509,Central Midfield,CM,True,
+Endrick,Brazil,https://www.transfermarkt.com/endrick/profil/spieler/971570,Central Midfield,CM,True,
+Endrick,Brazil,https://www.transfermarkt.com/endrick/profil/spieler/971570,Centre-Forward,CF,False,
+Lucas Paquetá,Brazil,https://www.transfermarkt.com/lucas-paqueta/profil/spieler/444523,Attacking Midfield,AM,True,
+Lucas Paquetá,Brazil,https://www.transfermarkt.com/lucas-paqueta/profil/spieler/444523,Central Midfield,CM,False,
+Luiz Henrique,Brazil,https://www.transfermarkt.com/luiz-henrique/profil/spieler/800175,Right Winger,RW,True,Right
+Luiz Henrique,Brazil,https://www.transfermarkt.com/luiz-henrique/profil/spieler/800175,Left Winger,LW,False,
+Gabriel Martinelli,Brazil,https://www.transfermarkt.com/gabriel-martinelli/profil/spieler/655488,Centre-Forward,CF,True,
+Gabriel Martinelli,Brazil,https://www.transfermarkt.com/gabriel-martinelli/profil/spieler/655488,Left Winger,LW,False,Left
+Ederson,Brazil,https://www.transfermarkt.com/ederson/profil/spieler/238223,Central Midfield,CM,True,
+Ederson,Brazil,https://www.transfermarkt.com/ederson/profil/spieler/238223,Defensive Midfield,DM,False,
+Ederson,Brazil,https://www.transfermarkt.com/ederson/profil/spieler/238223,Centre-Forward,CF,False,
+Ederson,Brazil,https://www.transfermarkt.com/ederson/profil/spieler/238223,Goalkeeper,GK,False,
+Ederson,Brazil,https://www.transfermarkt.com/ederson/profil/spieler/238223,Left Winger,LW,False,
+Roger Ibañez,Brazil,https://www.transfermarkt.com/roger-ibanez/profil/spieler/524481,Centre-Back,CB,True,Centre
+Roger Ibañez,Brazil,https://www.transfermarkt.com/roger-ibanez/profil/spieler/524481,Defensive Midfield,DM,False,
+Roger Ibañez,Brazil,https://www.transfermarkt.com/roger-ibanez/profil/spieler/524481,Central Midfield,CM,False,
+Igor Thiago,Brazil,https://www.transfermarkt.com/igor-thiago/profil/spieler/739443,Centre-Forward,CF,True,
+Rayan,Brazil,https://www.transfermarkt.com/rayan/profil/spieler/1012564,Right Winger,RW,True,Right
+Rayan,Brazil,https://www.transfermarkt.com/rayan/profil/spieler/1012564,Left Winger,LW,False,
+Rayan,Brazil,https://www.transfermarkt.com/rayan/profil/spieler/1012564,Centre-Forward,CF,False,
+Johny Placide,Haiti,https://www.transfermarkt.com/johny-placide/profil/spieler/51035,Goalkeeper,GK,True,
+Carlens Arcus,Haiti,https://www.transfermarkt.com/carlens-arcus/profil/spieler/371686,Right-Back,RB,True,Right
+Keeto Thermoncy,Haiti,https://www.transfermarkt.com/keeto-thermoncy/profil/spieler/1061046,Centre-Back,CB,True,Centre
+Ricardo Adé,Haiti,https://www.transfermarkt.com/ricardo-ade/profil/spieler/278145,Centre-Back,CB,True,
+Hannes Delcroix,Haiti,https://www.transfermarkt.com/hannes-delcroix/profil/spieler/338635,Centre-Back,CB,True,Centre
+Hannes Delcroix,Haiti,https://www.transfermarkt.com/hannes-delcroix/profil/spieler/338635,Left-Back,LB,False,Left
+Carl Sainté,Haiti,https://www.transfermarkt.com/carl-sainte/profil/spieler/718244,Central Midfield,CM,True,
+Derrick Etienne Jr.,Haiti,https://www.transfermarkt.com/derrick-etienne-jr-/profil/spieler/354763,Left Winger,LW,True,
+Martin Expérience,Haiti,https://www.transfermarkt.com/martin-experience/profil/spieler/804885,Left-Back,LB,True,Left
+Duckens Nazon,Haiti,https://www.transfermarkt.com/duckens-nazon/profil/spieler/345763,Centre-Forward,CF,True,
+Jean-Ricner Bellegarde,Haiti,https://www.transfermarkt.com/jean-ricner-bellegarde/profil/spieler/450050,Central Midfield,CM,True,
+Louicius Deedson,Haiti,https://www.transfermarkt.com/louicius-deedson/profil/spieler/646108,Right Winger,RW,True,Right
+Louicius Deedson,Haiti,https://www.transfermarkt.com/louicius-deedson/profil/spieler/646108,Left Winger,LW,False,
+Alexandre Pierre,Haiti,https://www.transfermarkt.com/alexandre-pierre/profil/spieler/838947,Goalkeeper,GK,True,
+Duke Lacroix,Haiti,https://www.transfermarkt.com/duke-lacroix/profil/spieler/375472,Left-Back,LB,True,
+Leverton Pierre,Haiti,https://www.transfermarkt.com/leverton-pierre/profil/spieler/552467,Central Midfield,CM,True,
+Ruben Providence,Haiti,https://www.transfermarkt.com/ruben-providence/profil/spieler/536520,Left Winger,LW,True,
+Ruben Providence,Haiti,https://www.transfermarkt.com/ruben-providence/profil/spieler/536520,Centre-Forward,CF,False,
+Lenny Joseph,Haiti,https://www.transfermarkt.com/lenny-joseph/profil/spieler/815359,Centre-Forward,CF,True,
+Danley Jean Jacques,Haiti,https://www.transfermarkt.com/danley-jean-jacques/profil/spieler/628834,Central Midfield,CM,True,Centre
+Danley Jean Jacques,Haiti,https://www.transfermarkt.com/danley-jean-jacques/profil/spieler/628834,Defensive Midfield,DM,False,
+Wilson Isidor,Haiti,https://www.transfermarkt.com/wilson-isidor/profil/spieler/494237,Centre-Forward,CF,True,
+Yassin Fortuné,Haiti,https://www.transfermarkt.com/yassin-fortune/profil/spieler/342878,Attacking Midfield,AM,True,
+Yassin Fortuné,Haiti,https://www.transfermarkt.com/yassin-fortune/profil/spieler/342878,Central Midfield,CM,False,
+Frantzdy Pierrot,Haiti,https://www.transfermarkt.com/frantzdy-pierrot/profil/spieler/492955,Centre-Forward,CF,True,
+Josué Casimir,Haiti,https://www.transfermarkt.com/josue-casimir/profil/spieler/763182,Right-Back,RB,True,Right
+Josué Casimir,Haiti,https://www.transfermarkt.com/josue-casimir/profil/spieler/763182,Right Wing-Back,RWB,False,Right
+Josué Casimir,Haiti,https://www.transfermarkt.com/josue-casimir/profil/spieler/763182,Right Winger,RW,False,Right
+Josué Casimir,Haiti,https://www.transfermarkt.com/josue-casimir/profil/spieler/763182,Left Wing-Back,LWB,False,
+Josué Casimir,Haiti,https://www.transfermarkt.com/josue-casimir/profil/spieler/763182,Left Winger,LW,False,
+Josué Casimir,Haiti,https://www.transfermarkt.com/josue-casimir/profil/spieler/763182,Centre-Forward,CF,False,
+Jean-Kévin Duverne,Haiti,https://www.transfermarkt.com/jean-kevin-duverne/profil/spieler/344864,Right-Back,RB,True,Right
+Josué Duverger,Haiti,https://www.transfermarkt.com/josue-duverger/profil/spieler/490369,Goalkeeper,GK,True,
+Wilguens Paugain,Haiti,https://www.transfermarkt.com/wilguens-paugain/profil/spieler/609691,Right-Back,RB,True,Right
+Dominique Simon,Haiti,https://www.transfermarkt.com/dominique-simon/profil/spieler/988188,Defensive Midfield,DM,True,
+Dominique Simon,Haiti,https://www.transfermarkt.com/dominique-simon/profil/spieler/988188,Central Midfield,CM,False,
+Woodensky Pierre,Haiti,https://www.transfermarkt.com/woodensky-pierre/profil/spieler/1017735,Defensive Midfield,DM,True,
+Woodensky Pierre,Haiti,https://www.transfermarkt.com/woodensky-pierre/profil/spieler/1017735,Central Midfield,CM,False,
+Yassine Bounou,Morocco,https://www.transfermarkt.com/yassine-bounou/profil/spieler/207834,Goalkeeper,GK,True,
+Achraf Hakimi,Morocco,https://www.transfermarkt.com/achraf-hakimi/profil/spieler/398073,Right-Back,RB,True,Right
+Noussair Mazraoui,Morocco,https://www.transfermarkt.com/noussair-mazraoui/profil/spieler/340456,Right-Back,RB,True,Right
+Noussair Mazraoui,Morocco,https://www.transfermarkt.com/noussair-mazraoui/profil/spieler/340456,Centre-Back,CB,False,Centre
+Sofyan Amrabat,Morocco,https://www.transfermarkt.com/sofyan-amrabat/profil/spieler/287579,Defensive Midfield,DM,True,
+Sofyan Amrabat,Morocco,https://www.transfermarkt.com/sofyan-amrabat/profil/spieler/287579,Central Midfield,CM,False,
+Nayef Aguerd,Morocco,https://www.transfermarkt.com/nayef-aguerd/profil/spieler/361914,Centre-Back,CB,True,Centre
+Ayyoub Bouaddi,Morocco,https://www.transfermarkt.com/ayyoub-bouaddi/profil/spieler/1097139,Central Midfield,CM,True,
+Chemsdine Talbi,Morocco,https://www.transfermarkt.com/chemsdine-talbi/profil/spieler/743384,Left Winger,LW,True,
+Azzedine Ounahi,Morocco,https://www.transfermarkt.com/azzedine-ounahi/profil/spieler/593482,Central Midfield,CM,True,
+Soufiane Rahimi,Morocco,https://www.transfermarkt.com/soufiane-rahimi/profil/spieler/598506,Centre-Forward,CF,True,
+Brahim Díaz,Morocco,https://www.transfermarkt.com/brahim-diaz/profil/spieler/314678,Attacking Midfield,AM,True,
+Brahim Díaz,Morocco,https://www.transfermarkt.com/brahim-diaz/profil/spieler/314678,Central Midfield,CM,False,
+Brahim Díaz,Morocco,https://www.transfermarkt.com/brahim-diaz/profil/spieler/314678,Left Winger,LW,False,
+Ismael Saibari,Morocco,https://www.transfermarkt.com/ismael-saibari/profil/spieler/702869,Attacking Midfield,AM,True,
+Ismael Saibari,Morocco,https://www.transfermarkt.com/ismael-saibari/profil/spieler/702869,Central Midfield,CM,False,
+Ismael Saibari,Morocco,https://www.transfermarkt.com/ismael-saibari/profil/spieler/702869,Centre-Forward,CF,False,
+Munir Mohamedi,Morocco,nan,Goalkeeper,GK,True,
+Zakaria El Ouahdi,Morocco,https://www.transfermarkt.com/zakaria-el-ouahdi/profil/spieler/820474,Right Winger,RW,True,Right
+Zakaria El Ouahdi,Morocco,https://www.transfermarkt.com/zakaria-el-ouahdi/profil/spieler/820474,Left Winger,LW,False,
+Zakaria El Ouahdi,Morocco,https://www.transfermarkt.com/zakaria-el-ouahdi/profil/spieler/820474,Right-Back,RB,False,Right
+Issa Diop,Morocco,https://www.transfermarkt.com/issa-diop/profil/spieler/272622,Centre-Back,CB,True,
+Samir El Mourabet,Morocco,https://www.transfermarkt.com/samir-el-mourabet/profil/spieler/1130514,Central Midfield,CM,True,
+Gessime Yassine,Morocco,https://www.transfermarkt.com/gessime-yassine/profil/spieler/1151929,Left Winger,LW,True,
+Abde Ezzalzouli,Morocco,https://www.transfermarkt.com/abde-ezzalzouli/profil/spieler/724520,Left Winger,LW,True,Left
+Chadi Riad,Morocco,https://www.transfermarkt.com/chadi-riad/profil/spieler/689637,Centre-Back,CB,True,Centre
+Youssef Belammari,Morocco,https://www.transfermarkt.com/youssef-belammari/profil/spieler/518804,Left-Back,LB,True,Left
+Ayoub El Kaabi,Morocco,https://www.transfermarkt.com/ayoub-el-kaabi/profil/spieler/521127,Centre-Forward,CF,True,
+Ayoube Amaimouni,Morocco,https://www.transfermarkt.com/ayoube-amaimouni-echghouyab/profil/spieler/799993,Left Winger,LW,True,
+Ahmed Reda Tagnaouti,Morocco,https://www.transfermarkt.com/ahmed-reda-tagnaouti/profil/spieler/238997,Goalkeeper,GK,True,
+Bilal El Khannouss,Morocco,https://www.transfermarkt.com/bilal-el-khannouss/profil/spieler/654982,Attacking Midfield,AM,True,
+Bilal El Khannouss,Morocco,https://www.transfermarkt.com/bilal-el-khannouss/profil/spieler/654982,Central Midfield,CM,False,
+Neil El Aynaoui,Morocco,https://www.transfermarkt.com/neil-el-aynaoui/profil/spieler/901019,Central Midfield,CM,True,
+Redouane Halhal,Morocco,https://www.transfermarkt.com/redouane-halhal/profil/spieler/913660,Centre-Back,CB,True,
+Anass Salah-Eddine,Morocco,https://www.transfermarkt.com/anass-salah-eddine/profil/spieler/485584,Left-Back,LB,True,Left
+Anass Salah-Eddine,Morocco,https://www.transfermarkt.com/anass-salah-eddine/profil/spieler/485584,Left Wing-Back,LWB,False,Left
+Anass Salah-Eddine,Morocco,https://www.transfermarkt.com/anass-salah-eddine/profil/spieler/485584,Left Winger,LW,False,Left
+Angus Gunn,Scotland,https://www.transfermarkt.com/angus-gunn/profil/spieler/201574,Goalkeeper,GK,True,
+Aaron Hickey,Scotland,https://www.transfermarkt.com/aaron-hickey/profil/spieler/591949,Right-Back,RB,True,
+Andy Robertson,Scotland,https://www.transfermarkt.com/andrew-robertson/profil/spieler/234803,Left-Back,LB,True,Left
+Scott McTominay,Scotland,https://www.transfermarkt.com/scott-mctominay/profil/spieler/315969,Central Midfield,CM,True,
+Grant Hanley,Scotland,https://www.transfermarkt.com/grant-hanley/profil/spieler/121385,Centre-Back,CB,True,Centre
+Kieran Tierney,Scotland,https://www.transfermarkt.com/kieran-tierney/profil/spieler/300716,Left-Back,LB,True,Left
+John McGinn,Scotland,https://www.transfermarkt.com/john-mcginn/profil/spieler/193116,Central Midfield,CM,True,
+Tyler Fletcher,Scotland,https://www.transfermarkt.com/tyler-fletcher/profil/spieler/1049911,Central Midfield,CM,True,
+Lyndon Dykes,Scotland,https://www.transfermarkt.com/lyndon-dykes/profil/spieler/347138,Centre-Forward,CF,True,
+Ché Adams,Scotland,https://www.transfermarkt.com/che-adams/profil/spieler/346779,Centre-Forward,CF,True,
+Ryan Christie,Scotland,https://www.transfermarkt.com/ryan-christie/profil/spieler/188077,Central Midfield,CM,True,
+Ryan Christie,Scotland,https://www.transfermarkt.com/ryan-christie/profil/spieler/188077,Left Winger,LW,False,
+Liam Kelly,Scotland,https://www.transfermarkt.com/liam-kelly/profil/spieler/208772,Goalkeeper,GK,True,
+Jack Hendry,Scotland,https://www.transfermarkt.com/jack-hendry/profil/spieler/363223,Centre-Back,CB,True,Centre
+Ross Stewart,Scotland,https://www.transfermarkt.com/ross-stewart/profil/spieler/447995,Goalkeeper,GK,True,
+Ross Stewart,Scotland,https://www.transfermarkt.com/ross-stewart/profil/spieler/447995,Centre-Forward,CF,False,
+John Souttar,Scotland,https://www.transfermarkt.com/john-souttar/profil/spieler/235767,Centre-Back,CB,True,
+Dominic Hyam,Scotland,https://www.transfermarkt.com/dominic-hyam/profil/spieler/263268,Centre-Back,CB,True,Centre
+Ben Gannon-Doak,Scotland,https://www.transfermarkt.com/ben-gannon-doak/profil/spieler/719673,Right Winger,RW,True,Right
+Ben Gannon-Doak,Scotland,https://www.transfermarkt.com/ben-gannon-doak/profil/spieler/719673,Left Winger,LW,False,
+Ben Gannon-Doak,Scotland,https://www.transfermarkt.com/ben-gannon-doak/profil/spieler/719673,Attacking Midfield,AM,False,
+Ben Gannon-Doak,Scotland,https://www.transfermarkt.com/ben-gannon-doak/profil/spieler/719673,Central Midfield,CM,False,
+George Hirst,Scotland,https://www.transfermarkt.com/george-hirst/profil/spieler/420808,Centre-Forward,CF,True,
+Lewis Ferguson,Scotland,https://www.transfermarkt.com/lewis-ferguson/profil/spieler/428563,Attacking Midfield,AM,True,
+Lewis Ferguson,Scotland,https://www.transfermarkt.com/lewis-ferguson/profil/spieler/428563,Central Midfield,CM,False,
+Lawrence Shankland,Scotland,https://www.transfermarkt.com/lawrence-shankland/profil/spieler/225744,Centre-Forward,CF,True,
+Craig Gordon,Scotland,https://www.transfermarkt.com/craig-gordon/profil/spieler/12589,Goalkeeper,GK,True,
+Nathan Patterson,Scotland,https://www.transfermarkt.com/nathan-patterson/profil/spieler/424015,Right-Back,RB,True,
+Kenny McLean,Scotland,https://www.transfermarkt.com/kenny-mclean/profil/spieler/126600,Central Midfield,CM,True,Centre
+Kenny McLean,Scotland,https://www.transfermarkt.com/kenny-mclean/profil/spieler/126600,Left Midfield,LM,False,Left
+Anthony Ralston,Scotland,https://www.transfermarkt.com/anthony-ralston/profil/spieler/388171,Right-Back,RB,True,Right
+Findlay Curtis,Scotland,https://www.transfermarkt.com/findlay-curtis/profil/spieler/1082993,Central Midfield,CM,True,
+Scott McKenna,Scotland,https://www.transfermarkt.com/scott-mckenna/profil/spieler/255906,Centre-Back,CB,True,Centre
+Mathew Ryan,Australia,https://www.transfermarkt.com/mathew-ryan/profil/spieler/128969,Goalkeeper,GK,True,
+Miloš Degenek,Australia,https://www.transfermarkt.com/milos-degenek/profil/spieler/187353,Centre-Back,CB,True,Centre
+Alessandro Circati,Australia,https://www.transfermarkt.com/alessandro-circati/profil/spieler/867137,Centre-Back,CB,True,
+Jacob Italiano,Australia,https://www.transfermarkt.com/jacob-italiano/profil/spieler/545810,Right-Back,RB,True,Right
+Jordan Bos,Australia,https://www.transfermarkt.com/jordan-bos/profil/spieler/855731,Left-Back,LB,True,Left
+Jason Geria,Australia,https://www.transfermarkt.com/jason-geria/profil/spieler/185175,Right-Back,RB,True,
+Mathew Leckie,Australia,https://www.transfermarkt.com/mathew-leckie/profil/spieler/126214,Left Winger,LW,True,
+Mathew Leckie,Australia,https://www.transfermarkt.com/mathew-leckie/profil/spieler/126214,Central Midfield,CM,False,
+Mathew Leckie,Australia,https://www.transfermarkt.com/mathew-leckie/profil/spieler/126214,Centre-Forward,CF,False,
+Mathew Leckie,Australia,https://www.transfermarkt.com/mathew-leckie/profil/spieler/126214,Second Striker,SS,False,
+Mathew Leckie,Australia,https://www.transfermarkt.com/mathew-leckie/profil/spieler/126214,Left Wing-Back,LWB,False,
+Connor Metcalfe,Australia,https://www.transfermarkt.com/connor-metcalfe/profil/spieler/522223,Central Midfield,CM,True,Centre
+Mohamed Touré,Australia,https://www.transfermarkt.com/mohamed-toure/profil/spieler/742770,Left Winger,LW,True,
+Mohamed Touré,Australia,https://www.transfermarkt.com/mohamed-toure/profil/spieler/742770,Centre-Forward,CF,False,
+Ajdin Hrusti,Australia,https://www.transfermarkt.com/ajdin-hrustic/profil/spieler/265625,Central Midfield,CM,True,
+Awer Mabil,Australia,https://www.transfermarkt.com/awer-mabil/profil/spieler/255729,Left Winger,LW,True,
+Paul Izzo,Australia,https://www.transfermarkt.com/paul-izzo/profil/spieler/181921,Goalkeeper,GK,True,
+Aiden O'Neill,Australia,https://www.transfermarkt.com/aiden-oneill/profil/spieler/385918,Defensive Midfield,DM,True,
+Aiden O'Neill,Australia,https://www.transfermarkt.com/aiden-oneill/profil/spieler/385918,Central Midfield,CM,False,
+Cammy Devlin,Australia,https://www.transfermarkt.com/cammy-devlin/profil/spieler/399162,Defensive Midfield,DM,True,
+Cammy Devlin,Australia,https://www.transfermarkt.com/cammy-devlin/profil/spieler/399162,Central Midfield,CM,False,
+Kai Trewin,Australia,https://www.transfermarkt.com/kai-trewin/profil/spieler/691326,Defensive Midfield,DM,True,
+Aziz Behich,Australia,https://www.transfermarkt.com/aziz-behich/profil/spieler/136834,Left-Back,LB,True,Left
+Nestory Irankunda,Australia,https://www.transfermarkt.com/nestory-irankunda/profil/spieler/956920,Left Winger,LW,True,
+Patrick Beach,Australia,https://www.transfermarkt.com/patrick-beach/profil/spieler/983578,Goalkeeper,GK,True,
+Harry Souttar,Australia,https://www.transfermarkt.com/harry-souttar/profil/spieler/298091,Centre-Back,CB,True,Centre
+Cristian Volpato,Australia,https://www.transfermarkt.com/cristian-volpato/profil/spieler/746891,Attacking Midfield,AM,True,
+Cristian Volpato,Australia,https://www.transfermarkt.com/cristian-volpato/profil/spieler/746891,Central Midfield,CM,False,
+Cristian Volpato,Australia,https://www.transfermarkt.com/cristian-volpato/profil/spieler/746891,Left Winger,LW,False,
+Cameron Burgess,Australia,https://www.transfermarkt.com/cameron-burgess/profil/spieler/255788,Centre-Back,CB,True,Centre
+Jackson Irvine,Australia,https://www.transfermarkt.com/jackson-irvine/profil/spieler/192557,Central Midfield,CM,True,Centre
+Nishan Velupillay,Australia,https://www.transfermarkt.com/nishan-velupillay/profil/spieler/888140,Left Winger,LW,True,
+Paul Okon-Engstler,Australia,https://www.transfermarkt.com/paul-okon-engstler/profil/spieler/1064377,Defensive Midfield,DM,True,
+Paul Okon-Engstler,Australia,https://www.transfermarkt.com/paul-okon-engstler/profil/spieler/1064377,Central Midfield,CM,False,
+Lucas Herrington,Australia,https://www.transfermarkt.com/lucas-herrington/profil/spieler/1279984,Centre-Back,CB,True,
+Tete Yengi,Australia,https://www.transfermarkt.com/tete-yengi/profil/spieler/849429,Centre-Forward,CF,True,
+Gatito Fernández,Paraguay,https://www.transfermarkt.com/roberto-fernandez/profil/spieler/107318,Goalkeeper,GK,True,
+Gustavo Velázquez,Paraguay,https://www.transfermarkt.com/gustavo-velazquez/profil/spieler/389399,Centre-Back,CB,True,Centre
+Omar Alderete,Paraguay,https://www.transfermarkt.com/omar-alderete/profil/spieler/353032,Centre-Back,CB,True,Centre
+Omar Alderete,Paraguay,https://www.transfermarkt.com/omar-alderete/profil/spieler/353032,Left-Back,LB,False,Left
+Juan José Cáceres,Paraguay,https://www.transfermarkt.com/juan-jose-caceres/profil/spieler/756494,Right-Back,RB,True,Right
+Fabián Balbuena,Paraguay,https://www.transfermarkt.com/fabian-balbuena/profil/spieler/285548,Centre-Back,CB,True,Centre
+Júnior Alonso,Paraguay,https://www.transfermarkt.com/junior-alonso/profil/spieler/273000,Left-Back,LB,True,Left
+Ramón Sosa,Paraguay,https://www.transfermarkt.com/ramon-sosa/profil/spieler/745191,Left Winger,LW,True,
+Diego Gómez,Paraguay,https://www.transfermarkt.com/diego-gomez/profil/spieler/996897,Defensive Midfield,DM,True,
+Diego Gómez,Paraguay,https://www.transfermarkt.com/diego-gomez/profil/spieler/996897,Central Midfield,CM,False,Centre
+Diego Gómez,Paraguay,https://www.transfermarkt.com/diego-gomez/profil/spieler/996897,Attacking Midfield,AM,False,
+Diego Gómez,Paraguay,https://www.transfermarkt.com/diego-gomez/profil/spieler/996897,Left Winger,LW,False,
+Antonio Sanabria,Paraguay,https://www.transfermarkt.com/antonio-sanabria/profil/spieler/234523,Centre-Forward,CF,True,
+Miguel Almirón,Paraguay,https://www.transfermarkt.com/miguel-almiron/profil/spieler/272999,Attacking Midfield,AM,True,
+Miguel Almirón,Paraguay,https://www.transfermarkt.com/miguel-almiron/profil/spieler/272999,Central Midfield,CM,False,
+Miguel Almirón,Paraguay,https://www.transfermarkt.com/miguel-almiron/profil/spieler/272999,Right Winger,RW,False,Right
+Miguel Almirón,Paraguay,https://www.transfermarkt.com/miguel-almiron/profil/spieler/272999,Left Winger,LW,False,
+Maurício,Paraguay,https://www.transfermarkt.com/mauricio/profil/spieler/678439,Centre-Back,CB,True,Centre
+Orlando Gill,Paraguay,https://www.transfermarkt.com/orlando-gill/profil/spieler/643259,Goalkeeper,GK,True,
+José Canale,Paraguay,https://www.transfermarkt.com/jose-canale/profil/spieler/402627,Centre-Back,CB,True,Centre
+Andrés Cubas,Paraguay,https://www.transfermarkt.com/andres-cubas/profil/spieler/323872,Central Midfield,CM,True,
+Gustavo Gómez,Paraguay,https://www.transfermarkt.com/gustavo-gomez/profil/spieler/215390,Centre-Back,CB,True,Centre
+Damián Bobadilla,Paraguay,https://www.transfermarkt.com/damian-bobadilla/profil/spieler/861852,Central Midfield,CM,True,
+Kaku,Paraguay,https://www.transfermarkt.com/romelu-lukaku/profil/spieler/96341,Centre-Forward,CF,True,
+Álex Arce,Paraguay,https://www.transfermarkt.com/alex-arce/profil/spieler/970518,Centre-Forward,CF,True,
+Julio Enciso,Paraguay,https://www.transfermarkt.com/julio-enciso/profil/spieler/660867,Attacking Midfield,AM,True,
+Braian Ojeda,Paraguay,https://www.transfermarkt.com/braian-ojeda/profil/spieler/491596,Central Midfield,CM,True,Centre
+Gabriel Ávalos,Paraguay,https://www.transfermarkt.com/gabriel-avalos/profil/spieler/358418,Centre-Forward,CF,True,
+Gastón Olveira,Paraguay,https://www.transfermarkt.com/gaston-olveira/profil/spieler/301722,Goalkeeper,GK,True,
+Matías Galarza,Paraguay,https://www.transfermarkt.com/matias-galarza/profil/spieler/661269,Central Midfield,CM,True,
+Gustavo Caballero,Paraguay,https://www.transfermarkt.com/gustavo-caballero/profil/spieler/891672,Left Winger,LW,True,
+Gustavo Caballero,Paraguay,https://www.transfermarkt.com/gustavo-caballero/profil/spieler/891672,Centre-Forward,CF,False,
+Isidro Pitta,Paraguay,https://www.transfermarkt.com/isidro-pitta/profil/spieler/675178,Centre-Forward,CF,True,
+Alexandro Maidana,Paraguay,https://www.transfermarkt.com/alexandro-maidana/profil/spieler/1371519,Left-Back,LB,True,Left
+Mert Günok,Turkey,https://www.transfermarkt.com/mert-gunok/profil/spieler/51894,Goalkeeper,GK,True,
+Zeki Çelik,Turkey,https://www.transfermarkt.com/zeki-celik/profil/spieler/251075,Right-Back,RB,True,Right
+Zeki Çelik,Turkey,https://www.transfermarkt.com/zeki-celik/profil/spieler/251075,Centre-Back,CB,False,Centre
+Merih Demiral,Turkey,https://www.transfermarkt.com/merih-demiral/profil/spieler/340879,Centre-Back,CB,True,Centre
+Çağlar Söyüncü,Turkey,https://www.transfermarkt.com/caglar-soyuncu/profil/spieler/320141,Centre-Back,CB,True,Centre
+Salih Özcan,Turkey,https://www.transfermarkt.com/salih-ozcan/profil/spieler/244940,Defensive Midfield,DM,True,
+Salih Özcan,Turkey,https://www.transfermarkt.com/salih-ozcan/profil/spieler/244940,Central Midfield,CM,False,
+Orkun Kökçü,Turkey,https://www.transfermarkt.com/orkun-kokcu/profil/spieler/454567,Central Midfield,CM,True,
+Kerem Aktürkoğlu,Turkey,https://www.transfermarkt.com/kerem-akturkoglu/profil/spieler/382528,Left Winger,LW,True,
+Kerem Aktürkoğlu,Turkey,https://www.transfermarkt.com/kerem-akturkoglu/profil/spieler/382528,Central Midfield,CM,False,
+Arda Güler,Turkey,https://www.transfermarkt.com/arda-guler/profil/spieler/861410,Attacking Midfield,AM,True,
+Arda Güler,Turkey,https://www.transfermarkt.com/arda-guler/profil/spieler/861410,Central Midfield,CM,False,
+Arda Güler,Turkey,https://www.transfermarkt.com/arda-guler/profil/spieler/861410,Left Winger,LW,False,
+Deniz Gül,Turkey,https://www.transfermarkt.com/deniz-gul/profil/spieler/1063292,Centre-Forward,CF,True,
+Hakan Çalhanoğlu,Turkey,https://www.transfermarkt.com/hakan-calhanoglu/profil/spieler/126414,Defensive Midfield,DM,True,
+Hakan Çalhanoğlu,Turkey,https://www.transfermarkt.com/hakan-calhanoglu/profil/spieler/126414,Central Midfield,CM,False,
+Kenan Yıldız,Turkey,https://www.transfermarkt.com/kenan-yildiz/profil/spieler/845654,Attacking Midfield,AM,True,
+Kenan Yıldız,Turkey,https://www.transfermarkt.com/kenan-yildiz/profil/spieler/845654,Central Midfield,CM,False,
+Kenan Yıldız,Turkey,https://www.transfermarkt.com/kenan-yildiz/profil/spieler/845654,Left Winger,LW,False,
+Altay Bayındır,Turkey,https://www.transfermarkt.com/altay-bayindir/profil/spieler/336077,Goalkeeper,GK,True,
+Eren Elmalı,Turkey,https://www.transfermarkt.com/eren-elmali/profil/spieler/616894,Left-Back,LB,True,Left
+Abdülkerim Bardakcı,Turkey,https://www.transfermarkt.com/abdulkerim-bardakci/profil/spieler/199316,Centre-Back,CB,True,Centre
+Ozan Kabak,Turkey,https://www.transfermarkt.com/ozan-kabak/profil/spieler/361260,Centre-Back,CB,True,Centre
+İsmail Yüksek,Turkey,https://www.transfermarkt.com/ismail-yuksek/profil/spieler/613725,Central Midfield,CM,True,
+İrfan Can Kahveci,Turkey,https://www.transfermarkt.com/irfan-can-kahveci/profil/spieler/216603,Attacking Midfield,AM,True,
+İrfan Can Kahveci,Turkey,https://www.transfermarkt.com/irfan-can-kahveci/profil/spieler/216603,Central Midfield,CM,False,
+İrfan Can Kahveci,Turkey,https://www.transfermarkt.com/irfan-can-kahveci/profil/spieler/216603,Left Winger,LW,False,
+Mert Müldür,Turkey,https://www.transfermarkt.com/mert-muldur/profil/spieler/353922,Right-Back,RB,True,Right
+Mert Müldür,Turkey,https://www.transfermarkt.com/mert-muldur/profil/spieler/353922,Centre-Back,CB,False,Centre
+Yunus Akgün,Turkey,https://www.transfermarkt.com/yunus-akgun/profil/spieler/396908,Attacking Midfield,AM,True,
+Yunus Akgün,Turkey,https://www.transfermarkt.com/yunus-akgun/profil/spieler/396908,Central Midfield,CM,False,
+Yunus Akgün,Turkey,https://www.transfermarkt.com/yunus-akgun/profil/spieler/396908,Right Winger,RW,False,Right
+Yunus Akgün,Turkey,https://www.transfermarkt.com/yunus-akgun/profil/spieler/396908,Left Winger,LW,False,
+Ferdi Kadıoğlu,Turkey,https://www.transfermarkt.com/ferdi-kadioglu/profil/spieler/369316,Central Midfield,CM,True,
+Ferdi Kadıoğlu,Turkey,https://www.transfermarkt.com/ferdi-kadioglu/profil/spieler/369316,Left Winger,LW,False,
+Barış Alper Yılmaz,Turkey,https://www.transfermarkt.com/baris-alper-yilmaz/profil/spieler/541537,Left Winger,LW,True,
+Kaan Ayhan,Turkey,https://www.transfermarkt.com/kaan-ayhan/profil/spieler/119031,Defensive Midfield,DM,True,
+Uğurcan Çakır,Turkey,https://www.transfermarkt.com/ugurcan-cakir/profil/spieler/292199,Goalkeeper,GK,True,
+Oğuz Aydın,Turkey,https://www.transfermarkt.com/oguz-aydin/profil/spieler/563749,Left Winger,LW,True,
+Samet Akaydin,Turkey,https://www.transfermarkt.com/samet-akaydin/profil/spieler/295024,Centre-Back,CB,True,Centre
+Can Uzun,Turkey,https://www.transfermarkt.com/can-uzun/profil/spieler/816585,Attacking Midfield,AM,True,
+Can Uzun,Turkey,https://www.transfermarkt.com/can-uzun/profil/spieler/816585,Central Midfield,CM,False,
+Matt Turner,United States,https://www.transfermarkt.com/matt-turner/profil/spieler/425306,Goalkeeper,GK,True,
+Sergiño Dest,United States,https://www.transfermarkt.com/sergino-dest/profil/spieler/361104,Right-Back,RB,True,
+Chris Richards,United States,https://www.transfermarkt.com/chris-richards/profil/spieler/578539,Centre-Back,CB,True,
+Tyler Adams,United States,https://www.transfermarkt.com/tyler-adams/profil/spieler/332705,Central Midfield,CM,True,
+Antonee Robinson,United States,https://www.transfermarkt.com/antonee-robinson/profil/spieler/349701,Left-Back,LB,True,Left
+Auston Trusty,United States,https://www.transfermarkt.com/auston-trusty/profil/spieler/389253,Centre-Back,CB,True,
+Giovanni Reyna,United States,https://www.transfermarkt.com/giovanni-reyna/profil/spieler/504215,Attacking Midfield,AM,True,
+Weston McKennie,United States,https://www.transfermarkt.com/weston-mckennie/profil/spieler/332697,Central Midfield,CM,True,
+Ricardo Pepi,United States,https://www.transfermarkt.com/ricardo-pepi/profil/spieler/627207,Centre-Forward,CF,True,
+Christian Pulisi,United States,https://www.transfermarkt.com/christian-pulisic/profil/spieler/315779,Right Winger,RW,True,
+Brenden Aaronson,United States,https://www.transfermarkt.com/brenden-aaronson/profil/spieler/393323,Attacking Midfield,AM,True,
+Brenden Aaronson,United States,https://www.transfermarkt.com/brenden-aaronson/profil/spieler/393323,Central Midfield,CM,False,
+Brenden Aaronson,United States,https://www.transfermarkt.com/brenden-aaronson/profil/spieler/393323,Left Winger,LW,False,
+Miles Robinson,United States,https://www.transfermarkt.com/miles-robinson/profil/spieler/468022,Centre-Back,CB,True,
+Tim Ream,United States,https://www.transfermarkt.com/tim-ream/profil/spieler/145466,Left-Back,LB,True,Left
+Sebastian Berhalter,United States,https://www.transfermarkt.com/sebastian-berhalter/profil/spieler/734761,Central Midfield,CM,True,
+Cristian Roldan,United States,https://www.transfermarkt.com/cristian-roldan/profil/spieler/354792,Central Midfield,CM,True,
+Alex Freeman,United States,https://www.transfermarkt.com/alex-freeman/profil/spieler/985806,Right-Back,RB,True,Right
+Alex Freeman,United States,https://www.transfermarkt.com/alex-freeman/profil/spieler/985806,Right Winger,RW,False,Right
+Alex Freeman,United States,https://www.transfermarkt.com/alex-freeman/profil/spieler/985806,Left Winger,LW,False,
+Malik Tillman,United States,https://www.transfermarkt.com/malik-tillman/profil/spieler/467437,Attacking Midfield,AM,True,
+Malik Tillman,United States,https://www.transfermarkt.com/malik-tillman/profil/spieler/467437,Central Midfield,CM,False,
+Maximilian Arfsten,United States,https://www.transfermarkt.com/max-arfsten/profil/spieler/993063,Left Winger,LW,True,
+Haji Wright,United States,https://www.transfermarkt.com/haji-wright/profil/spieler/315291,Centre-Forward,CF,True,
+Haji Wright,United States,https://www.transfermarkt.com/haji-wright/profil/spieler/315291,Left Winger,LW,False,
+Folarin Balogun,United States,https://www.transfermarkt.com/folarin-balogun/profil/spieler/503770,Centre-Forward,CF,True,
+Timothy Weah,United States,https://www.transfermarkt.com/timothy-weah/profil/spieler/370846,Left Winger,LW,True,
+Timothy Weah,United States,https://www.transfermarkt.com/timothy-weah/profil/spieler/370846,Right-Back,RB,False,Right
+Mark McKenzie,United States,https://www.transfermarkt.com/mark-mckenzie/profil/spieler/429259,Centre-Back,CB,True,
+Joe Scally,United States,https://www.transfermarkt.com/joe-scally/profil/spieler/504153,Right-Back,RB,True,
+Matt Freese,United States,https://www.transfermarkt.com/matt-freese/profil/spieler/500309,Goalkeeper,GK,True,
+Chris Brady,United States,https://www.transfermarkt.com/chris-brady/profil/spieler/765504,Goalkeeper,GK,True,
+Alejandro Zendejas,United States,https://www.transfermarkt.com/alex-zendejas/profil/spieler/351505,Left Winger,LW,True,
+Eloy Room,Curaçao,https://www.transfermarkt.com/eloy-room/profil/spieler/79294,Goalkeeper,GK,True,
+Shurandy Sambo,Curaçao,https://www.transfermarkt.com/shurandy-sambo/profil/spieler/412937,Right-Back,RB,True,Right
+Juriën Gaari,Curaçao,https://www.transfermarkt.com/jurien-gaari/profil/spieler/328455,Centre-Back,CB,True,
+Roshon van Eijma,Curaçao,https://www.transfermarkt.com/roshon-van-eijma/profil/spieler/401029,Centre-Back,CB,True,Centre
+Sherel Floranus,Curaçao,https://www.transfermarkt.com/sherel-floranus/profil/spieler/315211,Right-Back,RB,True,Right
+Godfried Roemeratoe,Curaçao,https://www.transfermarkt.com/godfried-roemeratoe/profil/spieler/393241,Defensive Midfield,DM,True,
+Godfried Roemeratoe,Curaçao,https://www.transfermarkt.com/godfried-roemeratoe/profil/spieler/393241,Central Midfield,CM,False,
+Godfried Roemeratoe,Curaçao,https://www.transfermarkt.com/godfried-roemeratoe/profil/spieler/393241,Right-Back,RB,False,Right
+Juninho Bacuna,Curaçao,https://www.transfermarkt.com/juninho-bacuna/profil/spieler/348863,Central Midfield,CM,True,Centre
+Livano Comenencia,Curaçao,https://www.transfermarkt.com/livano-comenencia/profil/spieler/626764,Right-Back,RB,True,Right
+Jürgen Locadia,Curaçao,https://www.transfermarkt.com/jurgen-locadia/profil/spieler/166240,Centre-Forward,CF,True,
+Leandro Bacuna,Curaçao,https://www.transfermarkt.com/leandro-bacuna/profil/spieler/126014,Central Midfield,CM,True,
+Leandro Bacuna,Curaçao,https://www.transfermarkt.com/leandro-bacuna/profil/spieler/126014,Right-Back,RB,False,Right
+Jeremy Antonisse,Curaçao,https://www.transfermarkt.com/jeremy-antonisse/profil/spieler/594273,Left Winger,LW,True,Left
+Sontje Hansen,Curaçao,https://www.transfermarkt.com/sontje-hansen/profil/spieler/485582,Left Winger,LW,True,
+Tyrese Noslin,Curaçao,https://www.transfermarkt.com/tyrese-noslin/profil/spieler/708005,Right-Back,RB,True,Right
+Tyrese Noslin,Curaçao,https://www.transfermarkt.com/tyrese-noslin/profil/spieler/708005,Right Midfield,RM,False,Right
+Tyrese Noslin,Curaçao,https://www.transfermarkt.com/tyrese-noslin/profil/spieler/708005,Central Midfield,CM,False,
+Kenji Gorré,Curaçao,https://www.transfermarkt.com/kenji-gorre/profil/spieler/374889,Left Winger,LW,True,
+Ar'jany Martha,Curaçao,https://www.transfermarkt.com/arjany-martha/profil/spieler/572519,Right Winger,RW,True,
+Jearl Margaritha,Curaçao,https://www.transfermarkt.com/jearl-margaritha/profil/spieler/538958,Centre-Forward,CF,True,
+Brandley Kuwas,Curaçao,https://www.transfermarkt.com/brandley-kuwas/profil/spieler/232219,Left Winger,LW,True,
+Armando Obispo,Curaçao,https://www.transfermarkt.com/armando-obispo/profil/spieler/339337,Centre-Back,CB,True,Centre
+Gervane Kastaneer,Curaçao,https://www.transfermarkt.com/gervane-kastaneer/profil/spieler/240752,Centre-Forward,CF,True,
+Joshua Brenet,Curaçao,https://www.transfermarkt.com/joshua-brenet/profil/spieler/207006,Right-Back,RB,True,
+Tahith Chong,Curaçao,https://www.transfermarkt.com/tahith-chong/profil/spieler/344830,Central Midfield,CM,True,
+Tahith Chong,Curaçao,https://www.transfermarkt.com/tahith-chong/profil/spieler/344830,Attacking Midfield,AM,False,
+Kevin Felida,Curaçao,https://www.transfermarkt.com/kevin-felida/profil/spieler/433933,Defensive Midfield,DM,True,
+Kevin Felida,Curaçao,https://www.transfermarkt.com/kevin-felida/profil/spieler/433933,Central Midfield,CM,False,
+Riechedly Bazoer,Curaçao,https://www.transfermarkt.com/riechedly-bazoer/profil/spieler/216443,Centre-Back,CB,True,Centre
+Riechedly Bazoer,Curaçao,https://www.transfermarkt.com/riechedly-bazoer/profil/spieler/216443,Defensive Midfield,DM,False,
+Riechedly Bazoer,Curaçao,https://www.transfermarkt.com/riechedly-bazoer/profil/spieler/216443,Central Midfield,CM,False,
+Deveron Fonville,Curaçao,https://www.transfermarkt.com/deveron-fonville/profil/spieler/708989,Centre-Back,CB,True,
+Tyrick Bodak,Curaçao,https://www.transfermarkt.com/tyrick-bodak/profil/spieler/663961,Goalkeeper,GK,True,
+Trevor Doornbusch,Curaçao,https://www.transfermarkt.com/trevor-doornbusch/profil/spieler/390814,Goalkeeper,GK,True,
+Hernán Galíndez,Ecuador,https://www.transfermarkt.com/hernan-galindez/profil/spieler/77127,Goalkeeper,GK,True,
+Félix Torres,Ecuador,https://www.transfermarkt.com/felix-torres/profil/spieler/468174,Centre-Forward,CF,True,
+Piero Hincapié,Ecuador,https://www.transfermarkt.com/piero-hincapie/profil/spieler/659813,Centre-Back,CB,True,Centre
+Piero Hincapié,Ecuador,https://www.transfermarkt.com/piero-hincapie/profil/spieler/659813,Left-Back,LB,False,Left
+Joel Ordóñez,Ecuador,https://www.transfermarkt.com/joel-ordonez/profil/spieler/893661,Centre-Back,CB,True,Centre
+Jordy Alcívar,Ecuador,https://www.transfermarkt.com/jordy-alcivar/profil/spieler/598145,Central Midfield,CM,True,
+Willian Pacho,Ecuador,https://www.transfermarkt.com/willian-pacho/profil/spieler/661171,Centre-Back,CB,True,Centre
+Pervis Estupiñán,Ecuador,https://www.transfermarkt.com/pervis-estupinan/profil/spieler/349599,Left-Back,LB,True,Left
+Pervis Estupiñán,Ecuador,https://www.transfermarkt.com/pervis-estupinan/profil/spieler/349599,Left Wing-Back,LWB,False,Left
+Pervis Estupiñán,Ecuador,https://www.transfermarkt.com/pervis-estupinan/profil/spieler/349599,Left Winger,LW,False,Left
+Anthony Valencia,Ecuador,https://www.transfermarkt.com/anthony-valencia/profil/spieler/974374,Central Midfield,CM,True,
+John Yeboah,Ecuador,https://www.transfermarkt.com/john-yeboah/profil/spieler/439914,Left Winger,LW,True,
+Kendry Páez,Ecuador,https://www.transfermarkt.com/kendry-paez/profil/spieler/1052439,Attacking Midfield,AM,True,
+Kendry Páez,Ecuador,https://www.transfermarkt.com/kendry-paez/profil/spieler/1052439,Central Midfield,CM,False,
+Kendry Páez,Ecuador,https://www.transfermarkt.com/kendry-paez/profil/spieler/1052439,Right Winger,RW,False,Right
+Kendry Páez,Ecuador,https://www.transfermarkt.com/kendry-paez/profil/spieler/1052439,Left Winger,LW,False,
+Kevin Rodríguez,Ecuador,https://www.transfermarkt.com/kevin-rodriguez/profil/spieler/684159,Left Winger,LW,True,
+Kevin Rodríguez,Ecuador,https://www.transfermarkt.com/kevin-rodriguez/profil/spieler/684159,Centre-Forward,CF,False,
+Moisés Ramírez,Ecuador,https://www.transfermarkt.com/moises-ramirez/profil/spieler/450233,Goalkeeper,GK,True,
+Enner Valencia,Ecuador,https://www.transfermarkt.com/enner-valencia/profil/spieler/139503,Centre-Forward,CF,True,
+Alan Minda,Ecuador,https://www.transfermarkt.com/alan-minda/profil/spieler/897051,Left Winger,LW,True,
+Pedro Vite,Ecuador,https://www.transfermarkt.com/pedro-vite/profil/spieler/659806,Attacking Midfield,AM,True,
+Pedro Vite,Ecuador,https://www.transfermarkt.com/pedro-vite/profil/spieler/659806,Central Midfield,CM,False,
+Jordy Caicedo,Ecuador,https://www.transfermarkt.com/jordy-caicedo/profil/spieler/360412,Centre-Forward,CF,True,
+Ángelo Preciado,Ecuador,https://www.transfermarkt.com/angelo-preciado/profil/spieler/450241,Right-Back,RB,True,Right
+Ángelo Preciado,Ecuador,https://www.transfermarkt.com/angelo-preciado/profil/spieler/450241,Left Winger,LW,False,
+Denil Castillo,Ecuador,https://www.transfermarkt.com/denil-castillo/profil/spieler/941418,Central Midfield,CM,True,
+Gonzalo Plata,Ecuador,https://www.transfermarkt.com/gonzalo-plata/profil/spieler/592735,Right Winger,RW,True,Right
+Gonzalo Plata,Ecuador,https://www.transfermarkt.com/gonzalo-plata/profil/spieler/592735,Left Winger,LW,False,
+Nilson Angulo,Ecuador,https://www.transfermarkt.com/nilson-angulo/profil/spieler/903611,Left Winger,LW,True,
+Nilson Angulo,Ecuador,https://www.transfermarkt.com/nilson-angulo/profil/spieler/903611,Central Midfield,CM,False,
+Alan Franco,Ecuador,https://www.transfermarkt.com/alan-franco/profil/spieler/400960,Centre-Back,CB,True,Centre
+Alan Franco,Ecuador,https://www.transfermarkt.com/alan-franco/profil/spieler/400960,Central Midfield,CM,False,
+Gonzalo Valle,Ecuador,https://www.transfermarkt.com/gonzalo-valle/profil/spieler/351941,Goalkeeper,GK,True,
+Moisés Caicedo,Ecuador,https://www.transfermarkt.com/moises-caicedo/profil/spieler/687626,Central Midfield,CM,True,
+Jeremy Arévalo,Ecuador,https://www.transfermarkt.com/jeremy-arevalo/profil/spieler/971663,Centre-Forward,CF,True,
+Jackson Porozo,Ecuador,https://www.transfermarkt.com/jackson-porozo/profil/spieler/491616,Centre-Back,CB,True,Centre
+Yaimar Medina,Ecuador,https://www.transfermarkt.com/yaimar-medina/profil/spieler/893659,Central Midfield,CM,True,
+Manuel Neuer,Germany,https://www.transfermarkt.com/manuel-neuer/profil/spieler/17259,Goalkeeper,GK,True,
+Manuel Neuer,Germany,https://www.transfermarkt.com/manuel-neuer/profil/spieler/17259,Centre-Back,CB,False,Centre
+Antonio Rüdiger,Germany,https://www.transfermarkt.com/antonio-rudiger/profil/spieler/86202,Centre-Back,CB,True,Centre
+Waldemar Anton,Germany,https://www.transfermarkt.com/waldemar-anton/profil/spieler/193004,Centre-Back,CB,True,Centre
+Jonathan Tah,Germany,https://www.transfermarkt.com/jonathan-tah/profil/spieler/196357,Centre-Back,CB,True,Centre
+Aleksandar Pavlović,Germany,https://www.transfermarkt.com/aleksandar-pavlovic/profil/spieler/792380,Defensive Midfield,DM,True,
+Joshua Kimmich,Germany,https://www.transfermarkt.com/joshua-kimmich/profil/spieler/161056,Defensive Midfield,DM,True,
+Joshua Kimmich,Germany,https://www.transfermarkt.com/joshua-kimmich/profil/spieler/161056,Central Midfield,CM,False,
+Joshua Kimmich,Germany,https://www.transfermarkt.com/joshua-kimmich/profil/spieler/161056,Right-Back,RB,False,Right
+Kai Havertz,Germany,https://www.transfermarkt.com/kai-havertz/profil/spieler/309400,Centre-Forward,CF,True,
+Kai Havertz,Germany,https://www.transfermarkt.com/kai-havertz/profil/spieler/309400,Attacking Midfield,AM,False,
+Kai Havertz,Germany,https://www.transfermarkt.com/kai-havertz/profil/spieler/309400,Central Midfield,CM,False,
+Leon Goretzka,Germany,https://www.transfermarkt.com/leon-goretzka/profil/spieler/153084,Central Midfield,CM,True,
+Jamie Leweling,Germany,https://www.transfermarkt.com/jamie-leweling/profil/spieler/518505,Attacking Midfield,AM,True,
+Jamie Leweling,Germany,https://www.transfermarkt.com/jamie-leweling/profil/spieler/518505,Central Midfield,CM,False,
+Jamie Leweling,Germany,https://www.transfermarkt.com/jamie-leweling/profil/spieler/518505,Right Winger,RW,False,Right
+Jamie Leweling,Germany,https://www.transfermarkt.com/jamie-leweling/profil/spieler/518505,Left Winger,LW,False,
+Jamie Leweling,Germany,https://www.transfermarkt.com/jamie-leweling/profil/spieler/518505,Centre-Forward,CF,False,
+Jamal Musiala,Germany,https://www.transfermarkt.com/jamal-musiala/profil/spieler/580195,Attacking Midfield,AM,True,
+Jamal Musiala,Germany,https://www.transfermarkt.com/jamal-musiala/profil/spieler/580195,Central Midfield,CM,False,
+Nick Woltemade,Germany,https://www.transfermarkt.com/nick-woltemade/profil/spieler/455661,Centre-Forward,CF,True,
+Nick Woltemade,Germany,https://www.transfermarkt.com/nick-woltemade/profil/spieler/455661,Attacking Midfield,AM,False,
+Nick Woltemade,Germany,https://www.transfermarkt.com/nick-woltemade/profil/spieler/455661,Central Midfield,CM,False,
+Oliver Baumann,Germany,https://www.transfermarkt.com/oliver-baumann/profil/spieler/55089,Goalkeeper,GK,True,
+Pascal Groß,Germany,https://www.transfermarkt.com/pascal-gross/profil/spieler/82873,Central Midfield,CM,True,
+Maximilian Beier,Germany,https://www.transfermarkt.com/maximilian-beier/profil/spieler/578392,Centre-Forward,CF,True,
+Maximilian Beier,Germany,https://www.transfermarkt.com/maximilian-beier/profil/spieler/578392,Left Winger,LW,False,
+Nico Schlotterbeck,Germany,https://www.transfermarkt.com/nico-schlotterbeck/profil/spieler/388198,Centre-Back,CB,True,Centre
+Angelo Stiller,Germany,https://www.transfermarkt.com/angelo-stiller/profil/spieler/443710,Defensive Midfield,DM,True,
+Angelo Stiller,Germany,https://www.transfermarkt.com/angelo-stiller/profil/spieler/443710,Central Midfield,CM,False,
+Florian Wirtz,Germany,https://www.transfermarkt.com/florian-wirtz/profil/spieler/598577,Attacking Midfield,AM,True,
+Florian Wirtz,Germany,https://www.transfermarkt.com/florian-wirtz/profil/spieler/598577,Central Midfield,CM,False,
+Florian Wirtz,Germany,https://www.transfermarkt.com/florian-wirtz/profil/spieler/598577,Left Midfield,LM,False,Left
+Nathaniel Brown,Germany,https://www.transfermarkt.com/nathaniel-brown/profil/spieler/691892,Left-Back,LB,True,
+Leroy Sané,Germany,https://www.transfermarkt.com/leroy-sane/profil/spieler/192565,Left Winger,LW,True,
+Nadiem Amiri,Germany,https://www.transfermarkt.com/nadiem-amiri/profil/spieler/232454,Attacking Midfield,AM,True,
+Nadiem Amiri,Germany,https://www.transfermarkt.com/nadiem-amiri/profil/spieler/232454,Central Midfield,CM,False,
+Alexander Nübel,Germany,https://www.transfermarkt.com/alexander-nubel/profil/spieler/195778,Goalkeeper,GK,True,
+David Raum,Germany,https://www.transfermarkt.com/david-raum/profil/spieler/318204,Left Midfield,LM,True,Left
+David Raum,Germany,https://www.transfermarkt.com/david-raum/profil/spieler/318204,Central Midfield,CM,False,
+David Raum,Germany,https://www.transfermarkt.com/david-raum/profil/spieler/318204,Left-Back,LB,False,Left
+Felix Nmecha,Germany,https://www.transfermarkt.com/felix-nmecha/profil/spieler/406640,Central Midfield,CM,True,
+Malick Thiaw,Germany,https://www.transfermarkt.com/malick-thiaw/profil/spieler/521964,Centre-Back,CB,True,Centre
+Malick Thiaw,Germany,https://www.transfermarkt.com/malick-thiaw/profil/spieler/521964,Right-Back,RB,False,Right
+Malick Thiaw,Germany,https://www.transfermarkt.com/malick-thiaw/profil/spieler/521964,Defensive Midfield,DM,False,
+Malick Thiaw,Germany,https://www.transfermarkt.com/malick-thiaw/profil/spieler/521964,Central Midfield,CM,False,
+Assan Ouédraogo,Germany,https://www.transfermarkt.com/assan-ouedraogo/profil/spieler/897424,Central Midfield,CM,True,
+Deniz Undav,Germany,https://www.transfermarkt.com/deniz-undav/profil/spieler/339314,Centre-Forward,CF,True,
+Yahia Fofana,Ivory Coast,https://www.transfermarkt.com/yahia-fofana/profil/spieler/418651,Goalkeeper,GK,True,
+Ousmane Diomande,Ivory Coast,https://www.transfermarkt.com/ousmane-diomande/profil/spieler/974982,Centre-Back,CB,True,Centre
+Ghislain Konan,Ivory Coast,https://www.transfermarkt.com/ghislain-konan/profil/spieler/422850,Left-Back,LB,True,Left
+Jean Michaël Seri,Ivory Coast,https://www.transfermarkt.com/jean-michael-seri/profil/spieler/178614,Central Midfield,CM,True,Centre
+Wilfried Singo,Ivory Coast,https://www.transfermarkt.com/wilfried-singo/profil/spieler/648779,Centre-Back,CB,True,
+Seko Fofana,Ivory Coast,https://www.transfermarkt.com/seko-fofana/profil/spieler/182893,Central Midfield,CM,True,
+Odilon Kossounou,Ivory Coast,https://www.transfermarkt.com/odilon-kossounou/profil/spieler/644771,Centre-Back,CB,True,Centre
+Franck Kessié,Ivory Coast,https://www.transfermarkt.com/franck-kessie/profil/spieler/294808,Central Midfield,CM,True,Centre
+Ange-Yoan Bonny,Ivory Coast,nan,Centre-Forward,CF,True,
+Simon Adingra,Ivory Coast,https://www.transfermarkt.com/simon-adingra/profil/spieler/658536,Left Winger,LW,True,
+Yan Diomande,Ivory Coast,https://www.transfermarkt.com/yan-diomande/profil/spieler/1390649,Left Winger,LW,True,
+Elye Wahi,Ivory Coast,https://www.transfermarkt.com/elye-wahi/profil/spieler/659542,Centre-Forward,CF,True,
+Christopher Opéri,Ivory Coast,https://www.transfermarkt.com/christopher-operi/profil/spieler/469976,Left-Back,LB,True,Left
+Oumar Diakité,Ivory Coast,https://www.transfermarkt.com/oumar-diakite/profil/spieler/847279,Centre-Forward,CF,True,
+Amad Diallo,Ivory Coast,https://www.transfermarkt.com/amad-diallo/profil/spieler/536835,Left Winger,LW,True,
+Amad Diallo,Ivory Coast,https://www.transfermarkt.com/amad-diallo/profil/spieler/536835,Attacking Midfield,AM,False,
+Amad Diallo,Ivory Coast,https://www.transfermarkt.com/amad-diallo/profil/spieler/536835,Central Midfield,CM,False,
+Mohamed Koné,Ivory Coast,https://www.transfermarkt.com/mohamed-kone/profil/spieler/911985,Centre-Forward,CF,True,
+Mohamed Koné,Ivory Coast,https://www.transfermarkt.com/mohamed-kone/profil/spieler/911985,Defensive Midfield,DM,False,
+Mohamed Koné,Ivory Coast,https://www.transfermarkt.com/mohamed-kone/profil/spieler/911985,Central Midfield,CM,False,
+Mohamed Koné,Ivory Coast,https://www.transfermarkt.com/mohamed-kone/profil/spieler/911985,Goalkeeper,GK,False,
+Guéla Doué,Ivory Coast,https://www.transfermarkt.com/guela-doue/profil/spieler/711980,Right-Back,RB,True,Right
+Ibrahim Sangaré,Ivory Coast,https://www.transfermarkt.com/ibrahim-sangare/profil/spieler/375885,Defensive Midfield,DM,True,
+Nicolas Pépé,Ivory Coast,https://www.transfermarkt.com/nicolas-pepe/profil/spieler/343052,Right Winger,RW,True,Right
+Nicolas Pépé,Ivory Coast,https://www.transfermarkt.com/nicolas-pepe/profil/spieler/343052,Left Winger,LW,False,
+Nicolas Pépé,Ivory Coast,https://www.transfermarkt.com/nicolas-pepe/profil/spieler/343052,Centre-Forward,CF,False,
+Emmanuel Agbadou,Ivory Coast,https://www.transfermarkt.com/emmanuel-agbadou/profil/spieler/683895,Centre-Back,CB,True,Centre
+Evan Ndicka,Ivory Coast,https://www.transfermarkt.com/evan-ndicka/profil/spieler/371149,Centre-Back,CB,True,Centre
+Evann Guessand,Ivory Coast,https://www.transfermarkt.com/evann-guessand/profil/spieler/500689,Centre-Forward,CF,True,
+Evann Guessand,Ivory Coast,https://www.transfermarkt.com/evann-guessand/profil/spieler/500689,Attacking Midfield,AM,False,
+Evann Guessand,Ivory Coast,https://www.transfermarkt.com/evann-guessand/profil/spieler/500689,Central Midfield,CM,False,
+Alban Lafont,Ivory Coast,https://www.transfermarkt.com/alban-lafont/profil/spieler/357117,Goalkeeper,GK,True,
+Bazoumana Touré,Ivory Coast,https://www.transfermarkt.com/bazoumana-toure/profil/spieler/1067904,Left Winger,LW,True,
+Parfait Guiagon,Ivory Coast,https://www.transfermarkt.com/parfait-guiagon/profil/spieler/624913,Central Midfield,CM,True,
+Christ Inao Oulaï,Ivory Coast,https://www.transfermarkt.com/christ-inao-oulai/profil/spieler/1279526,Central Midfield,CM,True,
+Zion Suzuki,Japan,nan,Goalkeeper,GK,True,
+Yukinari Sugawara,Japan,nan,Right-Back,RB,True,Right
+Shōgo Taniguchi,Japan,nan,Centre-Back,CB,True,Centre
+Kō Itakura,Japan,nan,Centre-Back,CB,True,Centre
+Kō Itakura,Japan,nan,Defensive Midfield,DM,False,
+Kō Itakura,Japan,nan,Central Midfield,CM,False,
+Yūto Nagatomo,Japan,nan,nan,nan,True,
+Wataru Endo,Japan,nan,Defensive Midfield,DM,True,
+Wataru Endo,Japan,nan,Central Midfield,CM,False,
+Ao Tanaka,Japan,nan,Central Midfield,CM,True,
+Takefusa Kubo,Japan,nan,Right Winger,RW,True,Right
+Takefusa Kubo,Japan,nan,Left Winger,LW,False,
+Keisuke Gotō,Japan,nan,Centre-Forward,CF,True,
+Ritsu Dōan,Japan,nan,Right Winger,RW,True,Right
+Ritsu Dōan,Japan,nan,Left Winger,LW,False,
+Daizen Maeda,Japan,nan,Centre-Forward,CF,True,
+Keisuke Ōsako,Japan,nan,Goalkeeper,GK,True,
+Keito Nakamura,Japan,nan,Left Winger,LW,True,Left
+Keito Nakamura,Japan,nan,Centre-Forward,CF,False,
+Junya Itō,Japan,nan,Left Winger,LW,True,
+Junya Itō,Japan,nan,Centre-Forward,CF,False,
+Daichi Kamada,Japan,nan,Central Midfield,CM,True,Centre
+Daichi Kamada,Japan,nan,Attacking Midfield,AM,False,
+Tsuyoshi Watanabe,Japan,nan,nan,nan,True,
+Yuito Suzuki,Japan,nan,Attacking Midfield,AM,True,
+Yuito Suzuki,Japan,nan,Central Midfield,CM,False,
+Yuito Suzuki,Japan,nan,Left Winger,LW,False,
+Ayase Ueda,Japan,nan,Centre-Forward,CF,True,
+Kōki Ogawa,Japan,nan,nan,nan,True,
+Ayumu Seko,Japan,nan,nan,nan,True,
+Hiroki Itō,Japan,nan,nan,nan,True,
+Takehiro Tomiyasu,Japan,nan,Centre-Back,CB,True,Centre
+Tomoki Hayakawa,Japan,nan,Goalkeeper,GK,True,
+Kaishū Sano,Japan,nan,Defensive Midfield,DM,True,
+Kaishū Sano,Japan,nan,Central Midfield,CM,False,
+Junnosuke Suzuki,Japan,nan,Centre-Back,CB,True,Centre
+Kento Shiogai,Japan,nan,Centre-Forward,CF,True,
+Bart Verbruggen,Netherlands,https://www.transfermarkt.com/bart-verbruggen/profil/spieler/565093,Goalkeeper,GK,True,
+Jurriën Timber,Netherlands,https://www.transfermarkt.com/jurrien-timber/profil/spieler/420243,Right-Back,RB,True,
+Marten de Roon,Netherlands,https://www.transfermarkt.com/marten-de-roon/profil/spieler/133179,Defensive Midfield,DM,True,
+Marten de Roon,Netherlands,https://www.transfermarkt.com/marten-de-roon/profil/spieler/133179,Central Midfield,CM,False,
+Virgil van Dijk,Netherlands,https://www.transfermarkt.com/virgil-van-dijk/profil/spieler/139208,Centre-Back,CB,True,Centre
+Nathan Aké,Netherlands,https://www.transfermarkt.com/nathan-ake/profil/spieler/177476,Centre-Back,CB,True,Centre
+Nathan Aké,Netherlands,https://www.transfermarkt.com/nathan-ake/profil/spieler/177476,Left-Back,LB,False,Left
+Jan Paul van Hecke,Netherlands,https://www.transfermarkt.com/jan-paul-van-hecke/profil/spieler/576314,Centre-Back,CB,True,Centre
+Justin Kluivert,Netherlands,https://www.transfermarkt.com/justin-kluivert/profil/spieler/330659,Attacking Midfield,AM,True,
+Justin Kluivert,Netherlands,https://www.transfermarkt.com/justin-kluivert/profil/spieler/330659,Central Midfield,CM,False,
+Justin Kluivert,Netherlands,https://www.transfermarkt.com/justin-kluivert/profil/spieler/330659,Left Winger,LW,False,
+Ryan Gravenberch,Netherlands,https://www.transfermarkt.com/ryan-gravenberch/profil/spieler/478573,Central Midfield,CM,True,
+Wout Weghorst,Netherlands,https://www.transfermarkt.com/wout-weghorst/profil/spieler/228645,Centre-Forward,CF,True,
+Memphis Depay,Netherlands,https://www.transfermarkt.com/memphis-depay/profil/spieler/167850,Centre-Forward,CF,True,
+Cody Gakpo,Netherlands,https://www.transfermarkt.com/cody-gakpo/profil/spieler/434675,Left Winger,LW,True,Left
+Cody Gakpo,Netherlands,https://www.transfermarkt.com/cody-gakpo/profil/spieler/434675,Centre-Forward,CF,False,Centre
+Mats Wieffer,Netherlands,https://www.transfermarkt.com/mats-wieffer/profil/spieler/415381,Right-Back,RB,True,Right
+Mats Wieffer,Netherlands,https://www.transfermarkt.com/mats-wieffer/profil/spieler/415381,Defensive Midfield,DM,False,
+Mats Wieffer,Netherlands,https://www.transfermarkt.com/mats-wieffer/profil/spieler/415381,Central Midfield,CM,False,
+Robin Roefs,Netherlands,https://www.transfermarkt.com/robin-roefs/profil/spieler/646991,Goalkeeper,GK,True,
+Tijjani Reijnders,Netherlands,https://www.transfermarkt.com/tijjani-reijnders/profil/spieler/460939,Central Midfield,CM,True,
+Micky van de Ven,Netherlands,https://www.transfermarkt.com/micky-van-de-ven/profil/spieler/557459,Centre-Back,CB,True,Centre
+Micky van de Ven,Netherlands,https://www.transfermarkt.com/micky-van-de-ven/profil/spieler/557459,Left-Back,LB,False,Left
+Guus Til,Netherlands,https://www.transfermarkt.com/guus-til/profil/spieler/372267,Attacking Midfield,AM,True,
+Guus Til,Netherlands,https://www.transfermarkt.com/guus-til/profil/spieler/372267,Central Midfield,CM,False,
+Noa Lang,Netherlands,https://www.transfermarkt.com/noa-lang/profil/spieler/339332,Left Winger,LW,True,Left
+Noa Lang,Netherlands,https://www.transfermarkt.com/noa-lang/profil/spieler/339332,Left Midfield,LM,False,Left
+Noa Lang,Netherlands,https://www.transfermarkt.com/noa-lang/profil/spieler/339332,Central Midfield,CM,False,
+Donyell Malen,Netherlands,https://www.transfermarkt.com/donyell-malen/profil/spieler/326029,Left Winger,LW,True,
+Donyell Malen,Netherlands,https://www.transfermarkt.com/donyell-malen/profil/spieler/326029,Centre-Forward,CF,False,
+Brian Brobbey,Netherlands,https://www.transfermarkt.com/brian-brobbey/profil/spieler/473169,Centre-Forward,CF,True,
+Teun Koopmeiners,Netherlands,https://www.transfermarkt.com/teun-koopmeiners/profil/spieler/360518,Central Midfield,CM,True,
+Frenkie de Jong,Netherlands,https://www.transfermarkt.com/frenkie-de-jong/profil/spieler/326330,Central Midfield,CM,True,
+Denzel Dumfries,Netherlands,https://www.transfermarkt.com/denzel-dumfries/profil/spieler/321528,Right-Back,RB,True,Right
+Denzel Dumfries,Netherlands,https://www.transfermarkt.com/denzel-dumfries/profil/spieler/321528,Right Wing-Back,RWB,False,Right
+Denzel Dumfries,Netherlands,https://www.transfermarkt.com/denzel-dumfries/profil/spieler/321528,Right Winger,RW,False,Right
+Denzel Dumfries,Netherlands,https://www.transfermarkt.com/denzel-dumfries/profil/spieler/321528,Left Wing-Back,LWB,False,
+Denzel Dumfries,Netherlands,https://www.transfermarkt.com/denzel-dumfries/profil/spieler/321528,Left Winger,LW,False,
+Mark Flekken,Netherlands,https://www.transfermarkt.com/mark-flekken/profil/spieler/125714,Goalkeeper,GK,True,
+Crysencio Summerville,Netherlands,https://www.transfermarkt.com/crysencio-summerville/profil/spieler/474701,Left Winger,LW,True,
+Jorrel Hato,Netherlands,https://www.transfermarkt.com/jorrel-hato/profil/spieler/904802,Centre-Back,CB,True,Centre
+Jorrel Hato,Netherlands,https://www.transfermarkt.com/jorrel-hato/profil/spieler/904802,Left-Back,LB,False,Left
+Quinten Timber,Netherlands,https://www.transfermarkt.com/quinten-timber/profil/spieler/420213,Central Midfield,CM,True,
+Jacob Widell Zetterström,Sweden,https://www.transfermarkt.com/jacob-widell-zetterstrom/profil/spieler/549440,Goalkeeper,GK,True,
+Gustaf Lagerbielke,Sweden,https://www.transfermarkt.com/gustaf-lagerbielke/profil/spieler/485395,Centre-Back,CB,True,
+Victor Lindelöf,Sweden,https://www.transfermarkt.com/victor-lindelof/profil/spieler/184573,Centre-Back,CB,True,Centre
+Isak Hien,Sweden,https://www.transfermarkt.com/isak-hien/profil/spieler/503075,Centre-Back,CB,True,Centre
+Gabriel Gudmundsson,Sweden,https://www.transfermarkt.com/gabriel-gudmundsson/profil/spieler/362108,Left-Back,LB,True,Left
+Herman Johansson,Sweden,https://www.transfermarkt.com/herman-johansson/profil/spieler/744853,Right Midfield,RM,True,
+Lucas Bergvall,Sweden,https://www.transfermarkt.com/lucas-bergvall/profil/spieler/866246,Central Midfield,CM,True,
+Daniel Svensson,Sweden,https://www.transfermarkt.com/daniel-svensson/profil/spieler/579287,Left-Back,LB,True,
+Alexander Isak,Sweden,https://www.transfermarkt.com/alexander-isak/profil/spieler/349066,Centre-Forward,CF,True,
+Benjamin Nygren,Sweden,https://www.transfermarkt.com/benjamin-nygren/profil/spieler/475949,Left Winger,LW,True,
+Benjamin Nygren,Sweden,https://www.transfermarkt.com/benjamin-nygren/profil/spieler/475949,Attacking Midfield,AM,False,
+Benjamin Nygren,Sweden,https://www.transfermarkt.com/benjamin-nygren/profil/spieler/475949,Central Midfield,CM,False,
+Anthony Elanga,Sweden,https://www.transfermarkt.com/anthony-elanga/profil/spieler/583189,Centre-Forward,CF,True,
+Anthony Elanga,Sweden,https://www.transfermarkt.com/anthony-elanga/profil/spieler/583189,Left Winger,LW,False,
+Viktor Johansson,Sweden,https://www.transfermarkt.com/viktor-johansson/profil/spieler/273742,Goalkeeper,GK,True,
+Ken Sema,Sweden,https://www.transfermarkt.com/ken-sema/profil/spieler/252345,Left Midfield,LM,True,Left
+Ken Sema,Sweden,https://www.transfermarkt.com/ken-sema/profil/spieler/252345,Central Midfield,CM,False,
+Hjalmar Ekdal,Sweden,https://www.transfermarkt.com/hjalmar-ekdal/profil/spieler/392179,Centre-Back,CB,True,Centre
+Carl Starfelt,Sweden,https://www.transfermarkt.com/carl-starfelt/profil/spieler/258987,Centre-Back,CB,True,Centre
+Jesper Karlström,Sweden,https://www.transfermarkt.com/jesper-karlstrom/profil/spieler/222855,Central Midfield,CM,True,
+Viktor Gyökeres,Sweden,https://www.transfermarkt.com/viktor-gyokeres/profil/spieler/325443,Centre-Forward,CF,True,
+Yasin Ayari,Sweden,https://www.transfermarkt.com/yasin-ayari/profil/spieler/667287,Central Midfield,CM,True,
+Mattias Svanberg,Sweden,https://www.transfermarkt.com/mattias-svanberg/profil/spieler/342405,Central Midfield,CM,True,
+Eric Smith,Sweden,https://www.transfermarkt.com/eric-smith/profil/spieler/292534,Centre-Back,CB,True,Centre
+Alexander Bernhardsson,Sweden,https://www.transfermarkt.com/alexander-bernhardsson/profil/spieler/633454,Centre-Forward,CF,True,
+Besfort Zeneli,Sweden,https://www.transfermarkt.com/besfort-zeneli/profil/spieler/715653,Central Midfield,CM,True,
+Kristoffer Nordfeldt,Sweden,https://www.transfermarkt.com/kristoffer-nordfeldt/profil/spieler/75890,Goalkeeper,GK,True,
+Elliot Stroud,Sweden,https://www.transfermarkt.com/elliot-stroud/profil/spieler/687622,Central Midfield,CM,True,
+Gustaf Nilsson,Sweden,https://www.transfermarkt.com/gustaf-nilsson/profil/spieler/320440,Centre-Forward,CF,True,
+Taha Ali,Sweden,https://www.transfermarkt.com/taha-ali/profil/spieler/731771,Left Winger,LW,True,Left
+Mouhib Chamakh,Tunisia,nan,Goalkeeper,GK,True,
+Ali Abdi,Tunisia,nan,nan,nan,True,
+Montassar Talbi,Tunisia,nan,Centre-Back,CB,True,Centre
+Omar Rekik,Tunisia,nan,Centre-Back,CB,True,Centre
+Adem Arous,Tunisia,nan,Centre-Back,CB,True,Centre
+Dylan Bronn,Tunisia,nan,nan,nan,True,
+Elias Achouri,Tunisia,nan,Central Midfield,CM,True,
+Elias Saad,Tunisia,nan,Left Winger,LW,True,Left
+Hazem Mastouri,Tunisia,nan,Centre-Forward,CF,True,
+Hannibal Mejbri,Tunisia,nan,Central Midfield,CM,True,
+Ismaël Gharbi,Tunisia,nan,Central Midfield,CM,True,
+Mortadha Ben Ouanes,Tunisia,nan,Left-Back,LB,True,Left
+Rani Khedira,Tunisia,nan,Central Midfield,CM,True,
+Khalil Ayari,Tunisia,nan,Left Winger,LW,True,
+Hadj Mahmoud,Tunisia,nan,Defensive Midfield,DM,True,
+Hadj Mahmoud,Tunisia,nan,Central Midfield,CM,False,
+Aymen Dahmen,Tunisia,nan,Goalkeeper,GK,True,
+Ellyes Skhiri,Tunisia,nan,Defensive Midfield,DM,True,
+Ellyes Skhiri,Tunisia,nan,Central Midfield,CM,False,
+Rayan Elloumi,Tunisia,nan,nan,nan,True,
+Firas Chaouat,Tunisia,nan,Centre-Forward,CF,True,
+Yan Valery,Tunisia,nan,Right-Back,RB,True,Right
+Mohamed Amine Ben Hamida,Tunisia,nan,Left-Back,LB,True,Left
+Sabri Ben Hessen,Tunisia,nan,Goalkeeper,GK,True,
+Moutaz Neffati,Tunisia,nan,Right-Back,RB,True,Right
+Raed Chikhaoui,Tunisia,nan,nan,nan,True,
+Anis Ben Slimane,Tunisia,nan,Central Midfield,CM,True,
+Sebastian Tounekti,Tunisia,nan,Left Winger,LW,True,
+Thibaut Courtois,Belgium,https://www.transfermarkt.com/thibaut-courtois/profil/spieler/108390,Goalkeeper,GK,True,
+Zeno Debast,Belgium,https://www.transfermarkt.com/zeno-debast/profil/spieler/548193,Centre-Back,CB,True,Centre
+Zeno Debast,Belgium,https://www.transfermarkt.com/zeno-debast/profil/spieler/548193,Defensive Midfield,DM,False,
+Zeno Debast,Belgium,https://www.transfermarkt.com/zeno-debast/profil/spieler/548193,Central Midfield,CM,False,
+Arthur Theate,Belgium,https://www.transfermarkt.com/arthur-theate/profil/spieler/368891,Centre-Back,CB,True,Centre
+Arthur Theate,Belgium,https://www.transfermarkt.com/arthur-theate/profil/spieler/368891,Left-Back,LB,False,Left
+Brandon Mechele,Belgium,https://www.transfermarkt.com/brandon-mechele/profil/spieler/236168,Centre-Back,CB,True,Centre
+Maxim De Cuyper,Belgium,https://www.transfermarkt.com/maxim-de-cuyper/profil/spieler/429915,Left Midfield,LM,True,Left
+Maxim De Cuyper,Belgium,https://www.transfermarkt.com/maxim-de-cuyper/profil/spieler/429915,Central Midfield,CM,False,
+Axel Witsel,Belgium,https://www.transfermarkt.com/axel-witsel/profil/spieler/35047,Defensive Midfield,DM,True,
+Axel Witsel,Belgium,https://www.transfermarkt.com/axel-witsel/profil/spieler/35047,Central Midfield,CM,False,
+Axel Witsel,Belgium,https://www.transfermarkt.com/axel-witsel/profil/spieler/35047,Centre-Back,CB,False,Centre
+Kevin De Bruyne,Belgium,https://www.transfermarkt.com/kevin-de-bruyne/profil/spieler/88755,Central Midfield,CM,True,
+Youri Tielemans,Belgium,https://www.transfermarkt.com/youri-tielemans/profil/spieler/249565,Central Midfield,CM,True,
+Romelu Lukaku,Belgium,https://www.transfermarkt.com/romelu-lukaku/profil/spieler/96341,Centre-Forward,CF,True,
+Leandro Trossard,Belgium,https://www.transfermarkt.com/leandro-trossard/profil/spieler/144028,Centre-Forward,CF,True,
+Leandro Trossard,Belgium,https://www.transfermarkt.com/leandro-trossard/profil/spieler/144028,Left Winger,LW,False,Left
+Jérémy Doku,Belgium,https://www.transfermarkt.com/jeremy-doku/profil/spieler/486049,Left Winger,LW,True,
+Senne Lammens,Belgium,https://www.transfermarkt.com/senne-lammens/profil/spieler/503883,Goalkeeper,GK,True,
+Mike Penders,Belgium,https://www.transfermarkt.com/mike-penders/profil/spieler/834397,Goalkeeper,GK,True,
+Dodi Lukébakio,Belgium,https://www.transfermarkt.com/dodi-lukebakio/profil/spieler/303259,Right Winger,RW,True,Right
+Dodi Lukébakio,Belgium,https://www.transfermarkt.com/dodi-lukebakio/profil/spieler/303259,Left Winger,LW,False,
+Dodi Lukébakio,Belgium,https://www.transfermarkt.com/dodi-lukebakio/profil/spieler/303259,Right Midfield,RM,False,Right
+Dodi Lukébakio,Belgium,https://www.transfermarkt.com/dodi-lukebakio/profil/spieler/303259,Central Midfield,CM,False,
+Thomas Meunier,Belgium,https://www.transfermarkt.com/thomas-meunier/profil/spieler/100986,Right-Back,RB,True,Right
+Koni De Winter,Belgium,https://www.transfermarkt.com/koni-de-winter/profil/spieler/490384,Centre-Back,CB,True,Centre
+Charles De Ketelaere,Belgium,https://www.transfermarkt.com/charles-de-ketelaere/profil/spieler/435772,Attacking Midfield,AM,True,
+Charles De Ketelaere,Belgium,https://www.transfermarkt.com/charles-de-ketelaere/profil/spieler/435772,Central Midfield,CM,False,
+Charles De Ketelaere,Belgium,https://www.transfermarkt.com/charles-de-ketelaere/profil/spieler/435772,Centre-Forward,CF,False,
+Joaquin Seys,Belgium,https://www.transfermarkt.com/joaquin-seys/profil/spieler/981196,Left-Back,LB,True,Left
+Diego Moreira,Belgium,https://www.transfermarkt.com/diego-moreira/profil/spieler/655006,Left-Back,LB,True,Left
+Diego Moreira,Belgium,https://www.transfermarkt.com/diego-moreira/profil/spieler/655006,Left Wing-Back,LWB,False,Left
+Diego Moreira,Belgium,https://www.transfermarkt.com/diego-moreira/profil/spieler/655006,Left Winger,LW,False,Left
+Diego Moreira,Belgium,https://www.transfermarkt.com/diego-moreira/profil/spieler/655006,Left Midfield,LM,False,Left
+Diego Moreira,Belgium,https://www.transfermarkt.com/diego-moreira/profil/spieler/655006,Central Midfield,CM,False,
+Hans Vanaken,Belgium,https://www.transfermarkt.com/hans-vanaken/profil/spieler/137576,Attacking Midfield,AM,True,
+Hans Vanaken,Belgium,https://www.transfermarkt.com/hans-vanaken/profil/spieler/137576,Central Midfield,CM,False,
+Timothy Castagne,Belgium,https://www.transfermarkt.com/timothy-castagne/profil/spieler/262226,Right-Back,RB,True,
+Alexis Saelemaekers,Belgium,https://www.transfermarkt.com/alexis-saelemaekers/profil/spieler/381950,Left Winger,LW,True,
+Alexis Saelemaekers,Belgium,https://www.transfermarkt.com/alexis-saelemaekers/profil/spieler/381950,Left Wing-Back,LWB,False,
+Nicolas Raskin,Belgium,https://www.transfermarkt.com/nicolas-raskin/profil/spieler/422763,Central Midfield,CM,True,
+Amadou Onana,Belgium,https://www.transfermarkt.com/amadou-onana/profil/spieler/485706,Defensive Midfield,DM,True,
+Amadou Onana,Belgium,https://www.transfermarkt.com/amadou-onana/profil/spieler/485706,Central Midfield,CM,False,
+Nathan Ngoy,Belgium,https://www.transfermarkt.com/nathan-ngoy/profil/spieler/548254,Centre-Back,CB,True,
+Matias Fernandez-Pardo,Belgium,nan,Central Midfield,CM,True,
+Matias Fernandez-Pardo,Belgium,nan,Centre-Forward,CF,False,
+Mohamed El Shenawy,Egypt,nan,Goalkeeper,GK,True,
+Yasser Ibrahim,Egypt,nan,Centre-Back,CB,True,Centre
+Mohamed Hany,Egypt,nan,Right-Back,RB,True,Right
+Hossam Abdelmaguid,Egypt,nan,Centre-Back,CB,True,Centre
+Ramy Rabia,Egypt,nan,Centre-Back,CB,True,Centre
+Mohamed Abdelmonem,Egypt,nan,Centre-Back,CB,True,Centre
+Trézéguet,Egypt,nan,nan,nan,True,
+Emam Ashour,Egypt,nan,Central Midfield,CM,True,
+Hamza Abdelkarim,Egypt,nan,Centre-Forward,CF,True,
+Mohamed Salah,Egypt,nan,Right Winger,RW,True,Right
+Mohamed Salah,Egypt,nan,Left Winger,LW,False,
+Mohamed Salah,Egypt,nan,Right Midfield,RM,False,Right
+Mohamed Salah,Egypt,nan,Central Midfield,CM,False,
+Mostafa Ziko,Egypt,nan,Left Winger,LW,True,Left
+Haissem Hassan,Egypt,nan,Centre-Forward,CF,True,
+Ahmed Fatouh,Egypt,nan,Left-Back,LB,True,Left
+Ahmed Fatouh,Egypt,nan,Left Wing-Back,LWB,False,Left
+Ahmed Fatouh,Egypt,nan,Left Winger,LW,False,Left
+Hamdy Fathy,Egypt,nan,Defensive Midfield,DM,True,
+Hamdy Fathy,Egypt,nan,Central Midfield,CM,False,
+Karim Hafez,Egypt,nan,Left-Back,LB,True,Left
+El Mahdy Soliman,Egypt,nan,Goalkeeper,GK,True,
+Mohanad Lasheen,Egypt,nan,Defensive Midfield,DM,True,
+Mohanad Lasheen,Egypt,nan,Central Midfield,CM,False,
+Nabil Emad,Egypt,nan,Defensive Midfield,DM,True,
+Nabil Emad,Egypt,nan,Central Midfield,CM,False,
+Marwan Attia,Egypt,nan,Central Midfield,CM,True,
+Ibrahim Adel,Egypt,nan,Left Winger,LW,True,Left
+Mahmoud Saber,Egypt,nan,Central Midfield,CM,True,Centre
+Omar Marmoush,Egypt,nan,Centre-Forward,CF,True,
+Mostafa Shobeir,Egypt,nan,Goalkeeper,GK,True,
+Tarek Alaa,Egypt,nan,nan,nan,True,
+Zizo,Egypt,nan,Left Winger,LW,True,
+Mohamed Alaa,Egypt,nan,Goalkeeper,GK,True,
+Alireza Beiranvand,Iran,nan,Goalkeeper,GK,True,
+Saleh Hardani,Iran,nan,Right-Back,RB,True,Right
+Ehsan Hajsafi,Iran,nan,nan,nan,True,
+Shojae Khalilzadeh,Iran,nan,Centre-Back,CB,True,Centre
+Milad Mohammadi,Iran,nan,nan,nan,True,
+Saeid Ezatolahi,Iran,nan,Defensive Midfield,DM,True,
+Saeid Ezatolahi,Iran,nan,Central Midfield,CM,False,
+Alireza Jahanbakhsh,Iran,nan,Left Winger,LW,True,
+Mohammad Mohebi,Iran,nan,Left Winger,LW,True,
+Mehdi Taremi,Iran,nan,Centre-Forward,CF,True,
+Mehdi Ghayedi,Iran,nan,Left Winger,LW,True,
+Mehdi Ghayedi,Iran,nan,Second Striker,SS,False,
+Mehdi Ghayedi,Iran,nan,Centre-Forward,CF,False,
+Ali Alipour,Iran,nan,Centre-Forward,CF,True,
+Payam Niazmand,Iran,nan,Goalkeeper,GK,True,
+Hossein Kanaanizadegan,Iran,nan,nan,nan,True,
+Saman Ghoddos,Iran,nan,Attacking Midfield,AM,True,
+Saman Ghoddos,Iran,nan,Central Midfield,CM,False,
+Saman Ghoddos,Iran,nan,Centre-Forward,CF,False,
+Saman Ghoddos,Iran,nan,Left Winger,LW,False,
+Saman Ghoddos,Iran,nan,Left Wing-Back,LWB,False,
+Rouzbeh Cheshmi,Iran,nan,Defensive Midfield,DM,True,
+Rouzbeh Cheshmi,Iran,nan,Central Midfield,CM,False,
+Rouzbeh Cheshmi,Iran,nan,Centre-Back,CB,False,Centre
+Mehdi Torabi,Iran,nan,Left Winger,LW,True,
+Aria Yousefi,Iran,nan,nan,nan,True,
+Amirhossein Hosseinzadeh,Iran,nan,Left Winger,LW,True,
+Ali Nemati,Iran,nan,nan,nan,True,
+Shahriyar Moghanlou,Iran,nan,Centre-Forward,CF,True,Centre
+Mohammad Ghorbani,Iran,nan,nan,nan,True,
+Hossein Hosseini,Iran,nan,Goalkeeper,GK,True,
+Ramin Rezaeian,Iran,nan,nan,nan,True,
+Dennis Eckert,Iran,nan,Centre-Forward,CF,True,
+Dennis Eckert,Iran,nan,Central Midfield,CM,False,
+Danial Eiri,Iran,nan,nan,nan,True,
+Amirmohammad Razzaghinia,Iran,nan,nan,nan,True,
+Max Crocombe,New Zealand,https://www.transfermarkt.com/max-crocombe/profil/spieler/207843,Goalkeeper,GK,True,
+Tim Payne,New Zealand,https://www.transfermarkt.com/tim-payne/profil/spieler/149901,Right-Back,RB,True,
+Francis de Vries,New Zealand,https://www.transfermarkt.com/francis-de-vries/profil/spieler/207061,Left-Back,LB,True,
+Tyler Bindon,New Zealand,https://www.transfermarkt.com/tyler-bindon/profil/spieler/1007720,Centre-Back,CB,True,Centre
+Michael Boxall,New Zealand,https://www.transfermarkt.com/michael-boxall/profil/spieler/81723,Centre-Back,CB,True,
+Joe Bell,New Zealand,https://www.transfermarkt.com/joe-bell/profil/spieler/345700,Defensive Midfield,DM,True,
+Joe Bell,New Zealand,https://www.transfermarkt.com/joe-bell/profil/spieler/345700,Central Midfield,CM,False,
+Matthew Garbett,New Zealand,https://www.transfermarkt.com/matthew-garbett/profil/spieler/617019,Central Midfield,CM,True,
+Marko Stamenić,New Zealand,https://www.transfermarkt.com/marko-stamenic/profil/spieler/617018,Central Midfield,CM,True,
+Chris Wood,New Zealand,https://www.transfermarkt.com/chris-wood/profil/spieler/108725,Centre-Forward,CF,True,
+Sarpreet Singh,New Zealand,https://www.transfermarkt.com/sarpreet-singh/profil/spieler/350357,Attacking Midfield,AM,True,
+Sarpreet Singh,New Zealand,https://www.transfermarkt.com/sarpreet-singh/profil/spieler/350357,Central Midfield,CM,False,
+Elijah Just,New Zealand,https://www.transfermarkt.com/elijah-just/profil/spieler/485672,Left Winger,LW,True,
+Alex Paulsen,New Zealand,https://www.transfermarkt.com/alex-paulsen/profil/spieler/617009,Goalkeeper,GK,True,
+Liberato Cacace,New Zealand,https://www.transfermarkt.com/liberato-cacace/profil/spieler/469211,Left-Back,LB,True,Left
+Alex Rufer,New Zealand,https://www.transfermarkt.com/alex-rufer/profil/spieler/256019,Defensive Midfield,DM,True,
+Alex Rufer,New Zealand,https://www.transfermarkt.com/alex-rufer/profil/spieler/256019,Central Midfield,CM,False,
+Nando Pijnaker,New Zealand,https://www.transfermarkt.com/nando-pijnaker/profil/spieler/455425,Centre-Back,CB,True,Centre
+Finn Surman,New Zealand,https://www.transfermarkt.com/finn-surman/profil/spieler/724809,Centre-Back,CB,True,
+Kosta Barbarouses,New Zealand,https://www.transfermarkt.com/kosta-barbarouses/profil/spieler/50200,Left Winger,LW,True,
+Ben Waine,New Zealand,https://www.transfermarkt.com/ben-waine/profil/spieler/539502,Centre-Forward,CF,True,
+Ben Old,New Zealand,https://www.transfermarkt.com/ben-old/profil/spieler/617021,Attacking Midfield,AM,True,
+Ben Old,New Zealand,https://www.transfermarkt.com/ben-old/profil/spieler/617021,Central Midfield,CM,False,
+Callum McCowatt,New Zealand,https://www.transfermarkt.com/callum-mccowatt/profil/spieler/400797,Left Winger,LW,True,Left
+Jesse Randall,New Zealand,https://www.transfermarkt.com/jesse-randall/profil/spieler/677509,Centre-Forward,CF,True,
+Michael Woud,New Zealand,https://www.transfermarkt.com/michael-woud/profil/spieler/350347,Goalkeeper,GK,True,
+Ryan Thomas,New Zealand,https://www.transfermarkt.com/ryan-thomas/profil/spieler/203357,Central Midfield,CM,True,
+Callan Elliot,New Zealand,https://www.transfermarkt.com/callan-elliot/profil/spieler/482204,Right-Back,RB,True,Right
+Lachlan Bayliss,New Zealand,https://www.transfermarkt.com/lachlan-bayliss/profil/spieler/1109358,Central Midfield,CM,True,Centre
+Tommy Smith,New Zealand,https://www.transfermarkt.com/tommy-smith/profil/spieler/54381,Centre-Back,CB,True,
+Vozinha,Cape Verde,https://www.transfermarkt.com/vozinha/profil/spieler/242277,Goalkeeper,GK,True,
+Stopira,Cape Verde,https://www.transfermarkt.com/stopira/profil/spieler/80486,Left-Back,LB,True,Left
+Diney,Cape Verde,https://www.transfermarkt.com/diney-borges/profil/spieler/349570,Central Midfield,CM,True,
+Diney,Cape Verde,https://www.transfermarkt.com/diney-borges/profil/spieler/349570,Centre-Back,CB,False,Centre
+Roberto Lopes,Cape Verde,https://www.transfermarkt.com/roberto-lopes/profil/spieler/166158,Centre-Back,CB,True,
+Logan Costa,Cape Verde,https://www.transfermarkt.com/logan-costa/profil/spieler/484988,Centre-Back,CB,True,Centre
+Kevin Pina,Cape Verde,https://www.transfermarkt.com/kevin-lenini/profil/spieler/544586,Defensive Midfield,DM,True,
+Jovane Cabral,Cape Verde,https://www.transfermarkt.com/jovane-cabral/profil/spieler/448466,Left Winger,LW,True,
+João Paulo,Cape Verde,https://www.transfermarkt.com/paulinho-santos/profil/spieler/33318,Left Winger,LW,True,
+João Paulo,Cape Verde,https://www.transfermarkt.com/paulinho-santos/profil/spieler/33318,Goalkeeper,GK,False,
+João Paulo,Cape Verde,https://www.transfermarkt.com/paulinho-santos/profil/spieler/33318,Centre-Forward,CF,False,Centre
+João Paulo,Cape Verde,https://www.transfermarkt.com/paulinho-santos/profil/spieler/33318,Centre-Back,CB,False,Centre
+João Paulo,Cape Verde,https://www.transfermarkt.com/paulinho-santos/profil/spieler/33318,Right-Back,RB,False,Right
+João Paulo,Cape Verde,https://www.transfermarkt.com/paulinho-santos/profil/spieler/33318,Defensive Midfield,DM,False,
+João Paulo,Cape Verde,https://www.transfermarkt.com/paulinho-santos/profil/spieler/33318,Central Midfield,CM,False,
+João Paulo,Cape Verde,https://www.transfermarkt.com/paulinho-santos/profil/spieler/33318,Attacking Midfield,AM,False,
+João Paulo,Cape Verde,https://www.transfermarkt.com/paulinho-santos/profil/spieler/33318,Left-Back,LB,False,Left
+Gilson Benchimol,Cape Verde,https://www.transfermarkt.com/benchimol/profil/spieler/820252,Centre-Forward,CF,True,
+Jamiro Monteiro,Cape Verde,https://www.transfermarkt.com/jamiro-monteiro/profil/spieler/272930,Central Midfield,CM,True,
+Garry Rodrigues,Cape Verde,https://www.transfermarkt.com/garry-rodrigues/profil/spieler/170895,Left Winger,LW,True,
+Márcio Rosa,Cape Verde,https://www.transfermarkt.com/marcio-rosa/profil/spieler/398048,Goalkeeper,GK,True,
+Sidny Lopes Cabral,Cape Verde,https://www.transfermarkt.com/sidny-lopes-cabral/profil/spieler/611855,Right-Back,RB,True,Right
+Deroy Duarte,Cape Verde,https://www.transfermarkt.com/deroy-duarte/profil/spieler/432852,Central Midfield,CM,True,
+Laros Duarte,Cape Verde,https://www.transfermarkt.com/laros-duarte/profil/spieler/258513,Central Midfield,CM,True,
+Yannick Semedo,Cape Verde,https://www.transfermarkt.com/yannick-semedo/profil/spieler/620307,Central Midfield,CM,True,
+Willy Semedo,Cape Verde,https://www.transfermarkt.com/willy-semedo/profil/spieler/531450,Left Winger,LW,True,
+Telmo Arcanjo,Cape Verde,https://www.transfermarkt.com/telmo-arcanjo/profil/spieler/791528,Central Midfield,CM,True,
+Telmo Arcanjo,Cape Verde,https://www.transfermarkt.com/telmo-arcanjo/profil/spieler/791528,Left Winger,LW,False,
+Dailon Livramento,Cape Verde,https://www.transfermarkt.com/dailon-livramento/profil/spieler/676411,Centre-Forward,CF,True,
+Ryan Mendes,Cape Verde,https://www.transfermarkt.com/ryan-mendes/profil/spieler/111627,Left Winger,LW,True,
+Nuno da Costa,Cape Verde,https://www.transfermarkt.com/nuno-da-costa/profil/spieler/306166,Centre-Forward,CF,True,
+Nuno da Costa,Cape Verde,https://www.transfermarkt.com/nuno-da-costa/profil/spieler/306166,Left Winger,LW,False,
+Steven Moreira,Cape Verde,https://www.transfermarkt.com/steven-moreira/profil/spieler/203517,Right-Back,RB,True,Right
+Steven Moreira,Cape Verde,https://www.transfermarkt.com/steven-moreira/profil/spieler/203517,Centre-Back,CB,False,Centre
+CJ dos Santos,Cape Verde,https://www.transfermarkt.com/cj-dos-santos/profil/spieler/532096,Goalkeeper,GK,True,
+Wagner Pina,Cape Verde,https://www.transfermarkt.com/wagner-pina/profil/spieler/1072017,Right-Back,RB,True,Right
+Kelvin Pires,Cape Verde,https://www.transfermarkt.com/kelvin-pires/profil/spieler/662119,Centre-Back,CB,True,Centre
+Hélio Varela,Cape Verde,https://www.transfermarkt.com/helio-varela/profil/spieler/840836,Left Winger,LW,True,
+Nawaf Al-Aqidi,Saudi Arabia,nan,Goalkeeper,GK,True,
+Ali Majrashi,Saudi Arabia,nan,Right-Back,RB,True,Right
+Ali Lajami,Saudi Arabia,nan,nan,nan,True,
+Abdulelah Al-Amri,Saudi Arabia,nan,Centre-Back,CB,True,Centre
+Hassan Al-Tambakti,Saudi Arabia,nan,Centre-Back,CB,True,Centre
+Nasser Al-Dawsari,Saudi Arabia,nan,Left-Back,LB,True,Left
+Nasser Al-Dawsari,Saudi Arabia,nan,Central Midfield,CM,False,
+Musab Al-Juwayr,Saudi Arabia,nan,Central Midfield,CM,True,
+Ayman Yahya,Saudi Arabia,nan,Left Winger,LW,True,
+Firas Al-Buraikan,Saudi Arabia,nan,Centre-Forward,CF,True,
+Firas Al-Buraikan,Saudi Arabia,nan,Left Winger,LW,False,
+Salem Al-Dawsari,Saudi Arabia,nan,Left Winger,LW,True,Left
+Saleh Al-Shehri,Saudi Arabia,nan,Centre-Forward,CF,True,
+Saud Abdulhamid,Saudi Arabia,nan,Right-Back,RB,True,Right
+Nawaf Boushal,Saudi Arabia,nan,Right-Back,RB,True,Right
+Hassan Kadesh,Saudi Arabia,nan,nan,nan,True,
+Abdullah Al-Khaibari,Saudi Arabia,nan,Defensive Midfield,DM,True,
+Abdullah Al-Khaibari,Saudi Arabia,nan,Central Midfield,CM,False,
+Ziyad Al-Johani,Saudi Arabia,nan,Central Midfield,CM,True,
+Khalid Al-Ghannam,Saudi Arabia,nan,Left Winger,LW,True,
+Alaa Al-Hejji,Saudi Arabia,nan,nan,nan,True,
+Abdullah Al-Hamdan,Saudi Arabia,nan,Centre-Forward,CF,True,
+Sultan Mandash,Saudi Arabia,nan,Left Winger,LW,True,
+Mohammed Al-Owais,Saudi Arabia,nan,Goalkeeper,GK,True,
+Ahmed Al-Kassar,Saudi Arabia,nan,Goalkeeper,GK,True,
+Mohamed Kanno,Saudi Arabia,nan,Central Midfield,CM,True,
+Moteb Al-Harbi,Saudi Arabia,nan,Left-Back,LB,True,Left
+Jehad Thakri,Saudi Arabia,nan,nan,nan,True,
+Mohammed Abu Al-Shamat,Saudi Arabia,nan,Right-Back,RB,True,Right
+David Raya,Spain,https://www.transfermarkt.com/david-raya/profil/spieler/262749,Goalkeeper,GK,True,
+Marc Pubill,Spain,https://www.transfermarkt.com/marc-pubill/profil/spieler/844637,Right-Back,RB,True,Right
+Marc Pubill,Spain,https://www.transfermarkt.com/marc-pubill/profil/spieler/844637,Centre-Back,CB,False,Centre
+Álex Grimaldo,Spain,https://www.transfermarkt.com/alejandro-grimaldo/profil/spieler/193082,Left Wing-Back,LWB,True,Left
+Álex Grimaldo,Spain,https://www.transfermarkt.com/alejandro-grimaldo/profil/spieler/193082,Left Winger,LW,False,Left
+Eric García,Spain,https://www.transfermarkt.com/eric-garcia/profil/spieler/466794,Central Midfield,CM,True,
+Marcos Llorente,Spain,https://www.transfermarkt.com/marcos-llorente/profil/spieler/282411,Central Midfield,CM,True,
+Marcos Llorente,Spain,https://www.transfermarkt.com/marcos-llorente/profil/spieler/282411,Right-Back,RB,False,Right
+Mikel Merino,Spain,https://www.transfermarkt.com/mikel-merino/profil/spieler/338424,Central Midfield,CM,True,
+Mikel Merino,Spain,https://www.transfermarkt.com/mikel-merino/profil/spieler/338424,Centre-Forward,CF,False,
+Ferran Torres,Spain,https://www.transfermarkt.com/ferran-torres/profil/spieler/398184,Centre-Forward,CF,True,
+Ferran Torres,Spain,https://www.transfermarkt.com/ferran-torres/profil/spieler/398184,Left Winger,LW,False,
+Fabián Ruiz,Spain,https://www.transfermarkt.com/fabian-ruiz/profil/spieler/350219,Central Midfield,CM,True,Centre
+Gavi,Spain,https://www.transfermarkt.com/gavi/profil/spieler/646740,Central Midfield,CM,True,Centre
+Dani Olmo,Spain,https://www.transfermarkt.com/dani-olmo/profil/spieler/293385,Attacking Midfield,AM,True,
+Dani Olmo,Spain,https://www.transfermarkt.com/dani-olmo/profil/spieler/293385,Central Midfield,CM,False,
+Dani Olmo,Spain,https://www.transfermarkt.com/dani-olmo/profil/spieler/293385,Left Winger,LW,False,Left
+Yéremy Pino,Spain,https://www.transfermarkt.com/yeremy-pino/profil/spieler/568157,Attacking Midfield,AM,True,
+Yéremy Pino,Spain,https://www.transfermarkt.com/yeremy-pino/profil/spieler/568157,Central Midfield,CM,False,
+Yéremy Pino,Spain,https://www.transfermarkt.com/yeremy-pino/profil/spieler/568157,Left Winger,LW,False,
+Pedro Porro,Spain,https://www.transfermarkt.com/pedro-porro/profil/spieler/553875,Right-Back,RB,True,Right
+Joan Garcia,Spain,https://www.transfermarkt.com/joan-garcia/profil/spieler/561613,Goalkeeper,GK,True,
+Aymeric Laporte,Spain,https://www.transfermarkt.com/aymeric-laporte/profil/spieler/176553,Centre-Back,CB,True,Centre
+Álex Baena,Spain,https://www.transfermarkt.com/alex-baena/profil/spieler/548111,Left Midfield,LM,True,Left
+Álex Baena,Spain,https://www.transfermarkt.com/alex-baena/profil/spieler/548111,Central Midfield,CM,False,
+Álex Baena,Spain,https://www.transfermarkt.com/alex-baena/profil/spieler/548111,Attacking Midfield,AM,False,
+Rodri,Spain,https://www.transfermarkt.com/rodri/profil/spieler/357565,Centre-Forward,CF,True,
+Rodri,Spain,https://www.transfermarkt.com/rodri/profil/spieler/357565,Central Midfield,CM,False,
+Nico Williams,Spain,https://www.transfermarkt.com/nico-williams/profil/spieler/709187,Left Winger,LW,True,
+Martín Zubimendi,Spain,https://www.transfermarkt.com/martin-zubimendi/profil/spieler/423440,Defensive Midfield,DM,True,
+Martín Zubimendi,Spain,https://www.transfermarkt.com/martin-zubimendi/profil/spieler/423440,Central Midfield,CM,False,
+Lamine Yamal,Spain,https://www.transfermarkt.com/lamine-yamal/profil/spieler/937958,Right Winger,RW,True,Right
+Lamine Yamal,Spain,https://www.transfermarkt.com/lamine-yamal/profil/spieler/937958,Left Winger,LW,False,
+Lamine Yamal,Spain,https://www.transfermarkt.com/lamine-yamal/profil/spieler/937958,Right Midfield,RM,False,Right
+Lamine Yamal,Spain,https://www.transfermarkt.com/lamine-yamal/profil/spieler/937958,Central Midfield,CM,False,
+Pedri,Spain,https://www.transfermarkt.com/pedri/profil/spieler/683840,Central Midfield,CM,True,
+Mikel Oyarzabal,Spain,https://www.transfermarkt.com/mikel-oyarzabal/profil/spieler/351478,Centre-Forward,CF,True,
+Pau Cubarsí,Spain,https://www.transfermarkt.com/pau-cubarsi/profil/spieler/962110,Centre-Back,CB,True,Centre
+Unai Simón,Spain,https://www.transfermarkt.com/unai-simon/profil/spieler/262396,Goalkeeper,GK,True,
+Marc Cucurella,Spain,https://www.transfermarkt.com/marc-cucurella/profil/spieler/284857,Left-Back,LB,True,Left
+Marc Cucurella,Spain,https://www.transfermarkt.com/marc-cucurella/profil/spieler/284857,Left Wing-Back,LWB,False,Left
+Marc Cucurella,Spain,https://www.transfermarkt.com/marc-cucurella/profil/spieler/284857,Left Winger,LW,False,Left
+Víctor Muñoz,Spain,https://www.transfermarkt.com/victor-munoz/profil/spieler/935231,Central Midfield,CM,True,
+Borja Iglesias,Spain,https://www.transfermarkt.com/borja-iglesias/profil/spieler/278359,Centre-Forward,CF,True,
+Sergio Rochet,Uruguay,https://www.transfermarkt.com/sergio-rochet/profil/spieler/264014,Goalkeeper,GK,True,
+José Giménez,Uruguay,https://www.transfermarkt.com/jose-maria-gimenez/profil/spieler/250845,Centre-Back,CB,True,Centre
+Sebastián Cáceres,Uruguay,https://www.transfermarkt.com/sebastian-caceres/profil/spieler/532389,Centre-Back,CB,True,Centre
+Ronald Araújo,Uruguay,https://www.transfermarkt.com/ronald-araujo/profil/spieler/480267,Centre-Back,CB,True,Centre
+Manuel Ugarte,Uruguay,https://www.transfermarkt.com/manuel-ugarte/profil/spieler/476701,Defensive Midfield,DM,True,
+Rodrigo Bentancur,Uruguay,https://www.transfermarkt.com/rodrigo-bentancur/profil/spieler/354362,Central Midfield,CM,True,Centre
+Nicolás de la Cruz,Uruguay,https://www.transfermarkt.com/nicolas-de-la-cruz/profil/spieler/397458,Central Midfield,CM,True,Centre
+Federico Valverde,Uruguay,https://www.transfermarkt.com/federico-valverde/profil/spieler/369081,Central Midfield,CM,True,Centre
+Federico Valverde,Uruguay,https://www.transfermarkt.com/federico-valverde/profil/spieler/369081,Right-Back,RB,False,Right
+Darwin Núñez,Uruguay,https://www.transfermarkt.com/darwin-nunez/profil/spieler/546543,Centre-Forward,CF,True,
+Giorgian de Arrascaeta,Uruguay,https://www.transfermarkt.com/giorgian-de-arrascaeta/profil/spieler/248410,Attacking Midfield,AM,True,
+Giorgian de Arrascaeta,Uruguay,https://www.transfermarkt.com/giorgian-de-arrascaeta/profil/spieler/248410,Central Midfield,CM,False,
+Facundo Pellistri,Uruguay,https://www.transfermarkt.com/facundo-pellistri/profil/spieler/676318,Left Winger,LW,True,
+Santiago Mele,Uruguay,https://www.transfermarkt.com/santiago-mele/profil/spieler/320739,Goalkeeper,GK,True,
+Guillermo Varela,Uruguay,https://www.transfermarkt.com/guillermo-varela/profil/spieler/188862,Right-Back,RB,True,Right
+Agustín Canobbio,Uruguay,https://www.transfermarkt.com/agustin-canobbio/profil/spieler/457533,Attacking Midfield,AM,True,
+Agustín Canobbio,Uruguay,https://www.transfermarkt.com/agustin-canobbio/profil/spieler/457533,Central Midfield,CM,False,
+Agustín Canobbio,Uruguay,https://www.transfermarkt.com/agustin-canobbio/profil/spieler/457533,Left Winger,LW,False,
+Emiliano Martínez,Uruguay,https://www.transfermarkt.com/emiliano-martinez/profil/spieler/707447,Goalkeeper,GK,True,
+Mathías Olivera,Uruguay,https://www.transfermarkt.com/mathias-olivera/profil/spieler/376514,Left-Back,LB,True,Left
+Mathías Olivera,Uruguay,https://www.transfermarkt.com/mathias-olivera/profil/spieler/376514,Centre-Back,CB,False,Centre
+Matías Viña,Uruguay,https://www.transfermarkt.com/matias-vina/profil/spieler/439072,Left-Back,LB,True,Left
+Matías Viña,Uruguay,https://www.transfermarkt.com/matias-vina/profil/spieler/439072,Left Wing-Back,LWB,False,Left
+Matías Viña,Uruguay,https://www.transfermarkt.com/matias-vina/profil/spieler/439072,Left Winger,LW,False,Left
+Brian Rodríguez,Uruguay,https://www.transfermarkt.com/brian-rodriguez/profil/spieler/465818,Left Winger,LW,True,
+Rodrigo Aguirre,Uruguay,https://www.transfermarkt.com/rodrigo-aguirre/profil/spieler/189410,Centre-Forward,CF,True,
+Maximiliano Araújo,Uruguay,https://www.transfermarkt.com/maxi-araujo/profil/spieler/572675,Left Winger,LW,True,
+Maximiliano Araújo,Uruguay,https://www.transfermarkt.com/maxi-araujo/profil/spieler/572675,Left-Back,LB,False,Left
+Federico Viñas,Uruguay,https://www.transfermarkt.com/federico-vinas/profil/spieler/578419,Centre-Forward,CF,True,
+Joaquín Piquerez,Uruguay,https://www.transfermarkt.com/joaquin-piquerez/profil/spieler/496268,Left-Back,LB,True,Left
+Fernando Muslera,Uruguay,https://www.transfermarkt.com/fernando-muslera/profil/spieler/58088,Goalkeeper,GK,True,
+Santiago Bueno,Uruguay,https://www.transfermarkt.com/santiago-bueno/profil/spieler/438001,Centre-Back,CB,True,Centre
+Juan Manuel Sanabria,Uruguay,https://www.transfermarkt.com/juan-manuel-sanabria/profil/spieler/446106,Central Midfield,CM,True,
+Juan Manuel Sanabria,Uruguay,https://www.transfermarkt.com/juan-manuel-sanabria/profil/spieler/446106,Left-Back,LB,False,Left
+Rodrigo Zalazar,Uruguay,https://www.transfermarkt.com/rodrigo-zalazar/profil/spieler/606752,Central Midfield,CM,True,
+Brice Samba,France,https://www.transfermarkt.com/brice-samba/profil/spieler/191056,Goalkeeper,GK,True,
+Malo Gusto,France,https://www.transfermarkt.com/malo-gusto/profil/spieler/620322,Right-Back,RB,True,Right
+Lucas Digne,France,https://www.transfermarkt.com/lucas-digne/profil/spieler/126664,Left-Back,LB,True,Left
+Dayot Upamecano,France,https://www.transfermarkt.com/dayot-upamecano/profil/spieler/344695,Centre-Back,CB,True,Centre
+Jules Koundé,France,https://www.transfermarkt.com/jules-kounde/profil/spieler/411975,Right-Back,RB,True,Right
+Jules Koundé,France,https://www.transfermarkt.com/jules-kounde/profil/spieler/411975,Centre-Back,CB,False,Centre
+Manu Koné,France,https://www.transfermarkt.com/manu-kone/profil/spieler/624690,Central Midfield,CM,True,
+Ousmane Dembélé,France,https://www.transfermarkt.com/ousmane-dembele/profil/spieler/288230,Centre-Forward,CF,True,
+Ousmane Dembélé,France,https://www.transfermarkt.com/ousmane-dembele/profil/spieler/288230,Right Winger,RW,False,Right
+Ousmane Dembélé,France,https://www.transfermarkt.com/ousmane-dembele/profil/spieler/288230,Left Winger,LW,False,
+Aurélien Tchouaméni,France,https://www.transfermarkt.com/aurelien-tchouameni/profil/spieler/413112,Defensive Midfield,DM,True,
+Aurélien Tchouaméni,France,https://www.transfermarkt.com/aurelien-tchouameni/profil/spieler/413112,Central Midfield,CM,False,
+Aurélien Tchouaméni,France,https://www.transfermarkt.com/aurelien-tchouameni/profil/spieler/413112,Centre-Back,CB,False,Centre
+Marcus Thuram,France,https://www.transfermarkt.com/marcus-thuram/profil/spieler/318528,Centre-Forward,CF,True,
+Kylian Mbappé,France,https://www.transfermarkt.com/kylian-mbappe/profil/spieler/342229,Centre-Forward,CF,True,
+Michael Olise,France,https://www.transfermarkt.com/michael-olise/profil/spieler/566723,Left Winger,LW,True,
+Michael Olise,France,https://www.transfermarkt.com/michael-olise/profil/spieler/566723,Attacking Midfield,AM,False,
+Michael Olise,France,https://www.transfermarkt.com/michael-olise/profil/spieler/566723,Central Midfield,CM,False,
+Bradley Barcola,France,https://www.transfermarkt.com/bradley-barcola/profil/spieler/708265,Centre-Forward,CF,True,
+N'Golo Kanté,France,https://www.transfermarkt.com/ngolo-kante/profil/spieler/225083,Defensive Midfield,DM,True,
+N'Golo Kanté,France,https://www.transfermarkt.com/ngolo-kante/profil/spieler/225083,Central Midfield,CM,False,
+Adrien Rabiot,France,https://www.transfermarkt.com/adrien-rabiot/profil/spieler/182913,Central Midfield,CM,True,
+Ibrahima Konaté,France,https://www.transfermarkt.com/ibrahima-konate/profil/spieler/357119,Centre-Back,CB,True,Centre
+Mike Maignan,France,https://www.transfermarkt.com/mike-maignan/profil/spieler/182906,Goalkeeper,GK,True,
+William Saliba,France,https://www.transfermarkt.com/william-saliba/profil/spieler/495666,Centre-Back,CB,True,Centre
+Warren Zaïre-Emery,France,nan,Central Midfield,CM,True,
+Théo Hernandez,France,https://www.transfermarkt.com/theo-hernandez/profil/spieler/339808,Left-Back,LB,True,Left
+Désiré Doué,France,https://www.transfermarkt.com/desire-doue/profil/spieler/914562,Attacking Midfield,AM,True,
+Désiré Doué,France,https://www.transfermarkt.com/desire-doue/profil/spieler/914562,Central Midfield,CM,False,
+Désiré Doué,France,https://www.transfermarkt.com/desire-doue/profil/spieler/914562,Left Winger,LW,False,
+Lucas Hernandez,France,https://www.transfermarkt.com/lucas-hernandez/profil/spieler/281963,Centre-Back,CB,True,Centre
+Lucas Hernandez,France,https://www.transfermarkt.com/lucas-hernandez/profil/spieler/281963,Left-Back,LB,False,Left
+Jean-Philippe Mateta,France,nan,Centre-Forward,CF,True,
+Robin Risser,France,https://www.transfermarkt.com/robin-risser/profil/spieler/743515,Goalkeeper,GK,True,
+Rayan Cherki,France,https://www.transfermarkt.com/rayan-cherki/profil/spieler/607223,Attacking Midfield,AM,True,
+Rayan Cherki,France,https://www.transfermarkt.com/rayan-cherki/profil/spieler/607223,Central Midfield,CM,False,
+Rayan Cherki,France,https://www.transfermarkt.com/rayan-cherki/profil/spieler/607223,Left Winger,LW,False,
+Maghnes Akliouche,France,https://www.transfermarkt.com/maghnes-akliouche/profil/spieler/745200,Attacking Midfield,AM,True,
+Maghnes Akliouche,France,https://www.transfermarkt.com/maghnes-akliouche/profil/spieler/745200,Central Midfield,CM,False,
+Maxence Lacroix,France,https://www.transfermarkt.com/maxence-lacroix/profil/spieler/434224,Centre-Back,CB,True,Centre
+Fahad Talib,Iraq,nan,Goalkeeper,GK,True,
+Rebin Sulaka,Iraq,nan,Centre-Back,CB,True,Centre
+Hussein Ali,Iraq,nan,Right-Back,RB,True,Right
+Zaid Tahseen,Iraq,nan,nan,nan,True,
+Akam Hashim,Iraq,nan,Centre-Back,CB,True,Centre
+Akam Hashim,Iraq,nan,Central Midfield,CM,False,
+Manaf Younis,Iraq,https://www.transfermarkt.com/manaf-younis/profil/spieler/945266,Centre-Back,CB,True,Centre
+Youssef Amyn,Iraq,https://www.transfermarkt.com/youssef-amyn/profil/spieler/684307,Left Winger,LW,True,
+Ibrahim Bayesh,Iraq,https://www.transfermarkt.com/ibrahim-bayesh/profil/spieler/560957,Central Midfield,CM,True,
+Ali Al-Hamadi,Iraq,https://www.transfermarkt.com/ali-al-hamadi/profil/spieler/610581,Centre-Forward,CF,True,
+Mohanad Ali,Iraq,https://www.transfermarkt.com/mohanad-ali/profil/spieler/589646,Centre-Forward,CF,True,
+Ahmed Qasem,Iraq,https://www.transfermarkt.com/ahmed-qasem/profil/spieler/833817,Attacking Midfield,AM,True,
+Ahmed Qasem,Iraq,https://www.transfermarkt.com/ahmed-qasem/profil/spieler/833817,Central Midfield,CM,False,
+Jalal Hassan,Iraq,https://www.transfermarkt.com/jalal-hassan/profil/spieler/206782,Goalkeeper,GK,True,
+Ali Yousif,Iraq,https://www.transfermarkt.com/ali-yousif/profil/spieler/576265,Centre-Forward,CF,True,
+Zidane Iqbal,Iraq,https://www.transfermarkt.com/zidane-iqbal/profil/spieler/686845,Central Midfield,CM,True,
+Ahmed Yahya,Iraq,https://www.transfermarkt.com/ahmed-yahya/profil/spieler/949320,Left-Back,LB,True,
+Amir Al-Ammari,Iraq,https://www.transfermarkt.com/amir-al-ammari/profil/spieler/303766,Central Midfield,CM,True,
+Ali Jasim,Iraq,https://www.transfermarkt.com/ali-jasim/profil/spieler/877672,Centre-Forward,CF,True,
+Aymen Hussein,Iraq,https://www.transfermarkt.com/aymen-hussein/profil/spieler/401054,Centre-Forward,CF,True,
+Kevin Yakob,Iraq,https://www.transfermarkt.com/kevin-yakob/profil/spieler/413268,Central Midfield,CM,True,
+Aimar Sher,Iraq,https://www.transfermarkt.com/aimar-sher/profil/spieler/579294,Central Midfield,CM,True,
+Marko Farji,Iraq,https://www.transfermarkt.com/marko-farji/profil/spieler/663153,Centre-Forward,CF,True,
+Ahmed Basil,Iraq,https://www.transfermarkt.com/ahmed-basil-fadhil/profil/spieler/560952,Goalkeeper,GK,True,
+Merchas Doski,Iraq,https://www.transfermarkt.com/merchas-doski/profil/spieler/530527,Left-Back,LB,True,Left
+Zaid Ismail,Iraq,https://www.transfermarkt.com/zaid-ismail/profil/spieler/1132850,Defensive Midfield,DM,True,
+Zaid Ismail,Iraq,https://www.transfermarkt.com/zaid-ismail/profil/spieler/1132850,Central Midfield,CM,False,
+Mustafa Saadoon,Iraq,https://www.transfermarkt.com/mustafa-saadoon/profil/spieler/952341,Goalkeeper,GK,True,
+Mustafa Saadoon,Iraq,https://www.transfermarkt.com/mustafa-saadoon/profil/spieler/952341,Right-Back,RB,False,Right
+Frans Putros,Iraq,nan,Centre-Back,CB,True,Centre
+Frans Putros,Iraq,nan,Defensive Midfield,DM,False,
+Frans Putros,Iraq,nan,Central Midfield,CM,False,
+Ørjan Nyland,Norway,https://www.transfermarkt.com/orjan-nyland/profil/spieler/73517,Goalkeeper,GK,True,
+Morten Thorsby,Norway,https://www.transfermarkt.com/morten-thorsby/profil/spieler/226524,Defensive Midfield,DM,True,
+Morten Thorsby,Norway,https://www.transfermarkt.com/morten-thorsby/profil/spieler/226524,Central Midfield,CM,False,
+Kristoffer Ajer,Norway,https://www.transfermarkt.com/kristoffer-ajer/profil/spieler/328658,Centre-Back,CB,True,Centre
+Kristoffer Ajer,Norway,https://www.transfermarkt.com/kristoffer-ajer/profil/spieler/328658,Right-Back,RB,False,Right
+Leo Østigård,Norway,https://www.transfermarkt.com/leo-ostigard/profil/spieler/367284,Centre-Back,CB,True,Centre
+David Møller Wolfe,Norway,https://www.transfermarkt.com/david-moller-wolfe/profil/spieler/661427,Left-Back,LB,True,Left
+David Møller Wolfe,Norway,https://www.transfermarkt.com/david-moller-wolfe/profil/spieler/661427,Left Wing-Back,LWB,False,Left
+David Møller Wolfe,Norway,https://www.transfermarkt.com/david-moller-wolfe/profil/spieler/661427,Left Winger,LW,False,Left
+Patrick Berg,Norway,https://www.transfermarkt.com/patrick-berg/profil/spieler/308439,Defensive Midfield,DM,True,
+Patrick Berg,Norway,https://www.transfermarkt.com/patrick-berg/profil/spieler/308439,Central Midfield,CM,False,
+Alexander Sørloth,Norway,https://www.transfermarkt.com/alexander-sorloth/profil/spieler/238407,Centre-Forward,CF,True,
+Sander Berge,Norway,https://www.transfermarkt.com/sander-berge/profil/spieler/333014,Defensive Midfield,DM,True,
+Sander Berge,Norway,https://www.transfermarkt.com/sander-berge/profil/spieler/333014,Central Midfield,CM,False,
+Erling Haaland,Norway,https://www.transfermarkt.com/erling-haaland/profil/spieler/418560,Centre-Forward,CF,True,
+Martin Ødegaard,Norway,https://www.transfermarkt.com/martin-odegaard/profil/spieler/316264,Central Midfield,CM,True,
+Jørgen Strand Larsen,Norway,https://www.transfermarkt.com/jorgen-strand-larsen/profil/spieler/429983,Centre-Forward,CF,True,
+Sander Tangvik,Norway,https://www.transfermarkt.com/sander-tangvik/profil/spieler/549378,Goalkeeper,GK,True,
+Egil Selvik,Norway,https://www.transfermarkt.com/egil-selvik/profil/spieler/380744,Goalkeeper,GK,True,
+Fredrik Aursnes,Norway,https://www.transfermarkt.com/fredrik-aursnes/profil/spieler/223367,Central Midfield,CM,True,
+Fredrik Aursnes,Norway,https://www.transfermarkt.com/fredrik-aursnes/profil/spieler/223367,Left Winger,LW,False,
+Fredrik André Bjørkan,Norway,https://www.transfermarkt.com/fredrik-bjorkan/profil/spieler/364938,Left-Back,LB,True,Left
+Marcus Holmgren Pedersen,Norway,https://www.transfermarkt.com/marcus-pedersen/profil/spieler/583404,Right-Back,RB,True,Right
+Torbjørn Heggem,Norway,https://www.transfermarkt.com/torbjorn-heggem/profil/spieler/464469,Centre-Back,CB,True,Centre
+Torbjørn Heggem,Norway,https://www.transfermarkt.com/torbjorn-heggem/profil/spieler/464469,Left-Back,LB,False,Left
+Kristian Thorstvedt,Norway,https://www.transfermarkt.com/kristian-thorstvedt/profil/spieler/564785,Central Midfield,CM,True,
+Thelo Aasgaard,Norway,https://www.transfermarkt.com/thelo-aasgaard/profil/spieler/647384,Central Midfield,CM,True,
+Antonio Nusa,Norway,https://www.transfermarkt.com/antonio-nusa/profil/spieler/894914,Left Winger,LW,True,
+Antonio Nusa,Norway,https://www.transfermarkt.com/antonio-nusa/profil/spieler/894914,Attacking Midfield,AM,False,
+Antonio Nusa,Norway,https://www.transfermarkt.com/antonio-nusa/profil/spieler/894914,Central Midfield,CM,False,
+Andreas Schjelderup,Norway,https://www.transfermarkt.com/andreas-schjelderup/profil/spieler/670103,Left Winger,LW,True,Left
+Andreas Schjelderup,Norway,https://www.transfermarkt.com/andreas-schjelderup/profil/spieler/670103,Centre-Forward,CF,False,
+Oscar Bobb,Norway,https://www.transfermarkt.com/oscar-bobb/profil/spieler/661207,Central Midfield,CM,True,
+Oscar Bobb,Norway,https://www.transfermarkt.com/oscar-bobb/profil/spieler/661207,Left Winger,LW,False,
+Jens Petter Hauge,Norway,https://www.transfermarkt.com/jens-petter-hauge/profil/spieler/422355,Left Winger,LW,True,Left
+Sondre Langås,Norway,https://www.transfermarkt.com/sondre-langas/profil/spieler/737837,Centre-Back,CB,True,
+Henrik Falchener,Norway,https://www.transfermarkt.com/henrik-falchener/profil/spieler/743088,Centre-Back,CB,True,Centre
+Julian Ryerson,Norway,https://www.transfermarkt.com/julian-ryerson/profil/spieler/370789,Left Wing-Back,LWB,True,
+Julian Ryerson,Norway,https://www.transfermarkt.com/julian-ryerson/profil/spieler/370789,Left Winger,LW,False,
+Yehvann Diouf,Senegal,https://www.transfermarkt.com/yehvann-diouf/profil/spieler/448632,Goalkeeper,GK,True,
+Mamadou Sarr,Senegal,https://www.transfermarkt.com/mamadou-sarr/profil/spieler/910905,Centre-Back,CB,True,Centre
+Kalidou Koulibaly,Senegal,https://www.transfermarkt.com/kalidou-koulibaly/profil/spieler/93128,Centre-Back,CB,True,Centre
+Abdoulaye Seck,Senegal,https://www.transfermarkt.com/abdoulaye-seck/profil/spieler/265383,Centre-Back,CB,True,
+Idrissa Gueye,Senegal,https://www.transfermarkt.com/idrissa-gueye/profil/spieler/126665,Defensive Midfield,DM,True,
+Idrissa Gueye,Senegal,https://www.transfermarkt.com/idrissa-gueye/profil/spieler/126665,Central Midfield,CM,False,
+Pathé Ciss,Senegal,https://www.transfermarkt.com/pathe-ciss/profil/spieler/525578,Defensive Midfield,DM,True,
+Pathé Ciss,Senegal,https://www.transfermarkt.com/pathe-ciss/profil/spieler/525578,Central Midfield,CM,False,
+Assane Diao,Senegal,https://www.transfermarkt.com/assane-diao/profil/spieler/1061282,Left Winger,LW,True,
+Lamine Camara,Senegal,https://www.transfermarkt.com/lamine-camara/profil/spieler/918969,Central Midfield,CM,True,
+Bamba Dieng,Senegal,https://www.transfermarkt.com/bamba-dieng/profil/spieler/822458,Centre-Forward,CF,True,
+Sadio Mané,Senegal,https://www.transfermarkt.com/sadio-mane/profil/spieler/200512,Left Winger,LW,True,Left
+Nicolas Jackson,Senegal,https://www.transfermarkt.com/nicolas-jackson/profil/spieler/776890,Centre-Forward,CF,True,
+Nicolas Jackson,Senegal,https://www.transfermarkt.com/nicolas-jackson/profil/spieler/776890,Left Winger,LW,False,
+Cherif Ndiaye,Senegal,https://www.transfermarkt.com/cherif-ndiaye/profil/spieler/480705,Centre-Forward,CF,True,
+Iliman Ndiaye,Senegal,https://www.transfermarkt.com/iliman-ndiaye/profil/spieler/623570,Central Midfield,CM,True,
+Ismail Jakobs,Senegal,https://www.transfermarkt.com/ismail-jakobs/profil/spieler/375137,Left-Back,LB,True,Left
+Krépin Diatta,Senegal,https://www.transfermarkt.com/krepin-diatta/profil/spieler/490426,Left Winger,LW,True,
+Édouard Mendy,Senegal,https://www.transfermarkt.com/edouard-mendy/profil/spieler/442531,Goalkeeper,GK,True,
+Pape Matar Sarr,Senegal,https://www.transfermarkt.com/pape-matar-sarr/profil/spieler/568693,Central Midfield,CM,True,
+Ismaïla Sarr,Senegal,https://www.transfermarkt.com/ismaila-sarr/profil/spieler/410225,Centre-Forward,CF,True,
+Ismaïla Sarr,Senegal,https://www.transfermarkt.com/ismaila-sarr/profil/spieler/410225,Left Winger,LW,False,
+Moussa Niakhaté,Senegal,https://www.transfermarkt.com/moussa-niakhate/profil/spieler/291200,Centre-Back,CB,True,Centre
+Ibrahim Mbaye,Senegal,https://www.transfermarkt.com/ibrahim-mbaye/profil/spieler/1185888,Centre-Forward,CF,True,
+Habib Diarra,Senegal,https://www.transfermarkt.com/habib-diarra/profil/spieler/876631,Central Midfield,CM,True,
+Bara Sapoko Ndiaye,Senegal,https://www.transfermarkt.com/bara-sapoko-ndiaye/profil/spieler/1497653,Central Midfield,CM,True,
+Mory Diaw,Senegal,https://www.transfermarkt.com/mory-diaw/profil/spieler/164904,Goalkeeper,GK,True,
+Antoine Mendy,Senegal,https://www.transfermarkt.com/antoine-mendy/profil/spieler/891998,Centre-Back,CB,True,
+El Hadji Malick Diouf,Senegal,https://www.transfermarkt.com/el-hadji-malick-diouf/profil/spieler/1111589,Left-Back,LB,True,Left
+El Hadji Malick Diouf,Senegal,https://www.transfermarkt.com/el-hadji-malick-diouf/profil/spieler/1111589,Left Wing-Back,LWB,False,Left
+El Hadji Malick Diouf,Senegal,https://www.transfermarkt.com/el-hadji-malick-diouf/profil/spieler/1111589,Left Winger,LW,False,Left
+Pape Gueye,Senegal,https://www.transfermarkt.com/pape-gueye/profil/spieler/485963,Defensive Midfield,DM,True,
+Pape Gueye,Senegal,https://www.transfermarkt.com/pape-gueye/profil/spieler/485963,Central Midfield,CM,False,
+Melvin Mastil,Algeria,https://www.transfermarkt.com/melvin-mastil/profil/spieler/534398,Goalkeeper,GK,True,
+Aïssa Mandi,Algeria,https://www.transfermarkt.com/aissa-mandi/profil/spieler/80293,Centre-Back,CB,True,Centre
+Aïssa Mandi,Algeria,https://www.transfermarkt.com/aissa-mandi/profil/spieler/80293,Right-Back,RB,False,Right
+Achref Abada,Algeria,https://www.transfermarkt.com/achref-abada/profil/spieler/949929,Centre-Back,CB,True,
+Mohamed Amine Tougai,Algeria,https://www.transfermarkt.com/mohamed-amine-tougai/profil/spieler/592396,Centre-Back,CB,True,Centre
+Zineddine Belaïd,Algeria,https://www.transfermarkt.com/zineddine-belaid/profil/spieler/625142,Centre-Back,CB,True,Centre
+Ramiz Zerrouki,Algeria,https://www.transfermarkt.com/ramiz-zerrouki/profil/spieler/416660,Central Midfield,CM,True,Centre
+Riyad Mahrez,Algeria,https://www.transfermarkt.com/riyad-mahrez/profil/spieler/171424,Right Winger,RW,True,Right
+Riyad Mahrez,Algeria,https://www.transfermarkt.com/riyad-mahrez/profil/spieler/171424,Left Winger,LW,False,
+Houssem Aouar,Algeria,https://www.transfermarkt.com/houssem-aouar/profil/spieler/395693,Central Midfield,CM,True,
+Amine Gouiri,Algeria,https://www.transfermarkt.com/amine-gouiri/profil/spieler/418659,Centre-Forward,CF,True,
+Amine Gouiri,Algeria,https://www.transfermarkt.com/amine-gouiri/profil/spieler/418659,Left Winger,LW,False,Left
+Farès Chaïbi,Algeria,https://www.transfermarkt.com/fares-chaibi/profil/spieler/855015,Left Winger,LW,True,
+Farès Chaïbi,Algeria,https://www.transfermarkt.com/fares-chaibi/profil/spieler/855015,Central Midfield,CM,False,
+Anis Hadj Moussa,Algeria,https://www.transfermarkt.com/anis-hadj-moussa/profil/spieler/917911,Centre-Forward,CF,True,
+Nadhir Benbouali,Algeria,https://www.transfermarkt.com/nadhir-benbouali/profil/spieler/840254,Centre-Forward,CF,True,
+Jaouen Hadjam,Algeria,https://www.transfermarkt.com/jaouen-hadjam/profil/spieler/750903,Left-Back,LB,True,Left
+Hicham Boudaoui,Algeria,https://www.transfermarkt.com/hicham-boudaoui/profil/spieler/560593,Central Midfield,CM,True,
+Rayan Aït-Nouri,Algeria,https://www.transfermarkt.com/rayan-ait-nouri/profil/spieler/578391,Left-Back,LB,True,Left
+Rayan Aït-Nouri,Algeria,https://www.transfermarkt.com/rayan-ait-nouri/profil/spieler/578391,Left Wing-Back,LWB,False,Left
+Rayan Aït-Nouri,Algeria,https://www.transfermarkt.com/rayan-ait-nouri/profil/spieler/578391,Left Winger,LW,False,Left
+Oussama Benbot,Algeria,https://www.transfermarkt.com/oussama-benbout/profil/spieler/437982,Goalkeeper,GK,True,
+Rafik Belghali,Algeria,https://www.transfermarkt.com/rafik-belghali/profil/spieler/864306,Right-Back,RB,True,Right
+Mohamed Amoura,Algeria,https://www.transfermarkt.com/mohamed-amoura/profil/spieler/746910,Centre-Forward,CF,True,
+Nabil Bentaleb,Algeria,https://www.transfermarkt.com/nabil-bentaleb/profil/spieler/245537,Defensive Midfield,DM,True,
+Nabil Bentaleb,Algeria,https://www.transfermarkt.com/nabil-bentaleb/profil/spieler/245537,Central Midfield,CM,False,
+Adil Boulbina,Algeria,https://www.transfermarkt.com/adil-boulbina/profil/spieler/748443,Left Winger,LW,True,
+Ramy Bensebaini,Algeria,https://www.transfermarkt.com/ramy-bensebaini/profil/spieler/284732,Left-Back,LB,True,Left
+Ramy Bensebaini,Algeria,https://www.transfermarkt.com/ramy-bensebaini/profil/spieler/284732,Centre-Back,CB,False,Centre
+Ibrahim Maza,Algeria,https://www.transfermarkt.com/ibrahim-maza/profil/spieler/905011,Centre-Forward,CF,True,
+Luca Zidane,Algeria,https://www.transfermarkt.com/luca-zidane/profil/spieler/283489,Goalkeeper,GK,True,
+Yacine Titraoui,Algeria,nan,Central Midfield,CM,True,
+Farès Ghedjemis,Algeria,https://www.transfermarkt.com/fares-ghedjemis/profil/spieler/888738,Centre-Forward,CF,True,
+Samir Chergui,Algeria,https://www.transfermarkt.com/samir-chergui/profil/spieler/668167,Centre-Back,CB,True,Centre
+Juan Musso,Argentina,https://www.transfermarkt.com/juan-musso/profil/spieler/242359,Goalkeeper,GK,True,
+Leonardo Balerdi,Argentina,https://www.transfermarkt.com/leonardo-balerdi/profil/spieler/575998,Centre-Back,CB,True,Centre
+Nicolás Tagliafico,Argentina,https://www.transfermarkt.com/nicolas-tagliafico/profil/spieler/131225,Left-Back,LB,True,Left
+Gonzalo Montiel,Argentina,https://www.transfermarkt.com/gonzalo-montiel/profil/spieler/402733,Right-Back,RB,True,Right
+Leandro Paredes,Argentina,https://www.transfermarkt.com/leandro-paredes/profil/spieler/166237,Defensive Midfield,DM,True,
+Leandro Paredes,Argentina,https://www.transfermarkt.com/leandro-paredes/profil/spieler/166237,Central Midfield,CM,False,
+Lisandro Martínez,Argentina,https://www.transfermarkt.com/lisandro-martinez/profil/spieler/480762,Centre-Back,CB,True,Centre
+Rodrigo De Paul,Argentina,https://www.transfermarkt.com/rodrigo-de-paul/profil/spieler/255901,Central Midfield,CM,True,
+Valentín Barco,Argentina,https://www.transfermarkt.com/valentin-barco/profil/spieler/849410,Left-Back,LB,True,Left
+Julián Alvarez,Argentina,https://www.transfermarkt.com/julian-alvarez/profil/spieler/576024,Centre-Forward,CF,True,
+Lionel Messi,Argentina,https://www.transfermarkt.com/lionel-messi/profil/spieler/28003,Centre-Forward,CF,True,
+Giovani Lo Celso,Argentina,https://www.transfermarkt.com/giovani-lo-celso/profil/spieler/348795,Attacking Midfield,AM,True,
+Giovani Lo Celso,Argentina,https://www.transfermarkt.com/giovani-lo-celso/profil/spieler/348795,Central Midfield,CM,False,
+Gerónimo Rulli,Argentina,https://www.transfermarkt.com/geronimo-rulli/profil/spieler/229604,Goalkeeper,GK,True,
+Cristian Romero,Argentina,https://www.transfermarkt.com/cristian-romero/profil/spieler/355915,Centre-Back,CB,True,Centre
+Exequiel Palacios,Argentina,https://www.transfermarkt.com/exequiel-palacios/profil/spieler/401578,Central Midfield,CM,True,
+Nicolás González,Argentina,https://www.transfermarkt.com/nico-gonzalez/profil/spieler/466805,Defensive Midfield,DM,True,
+Thiago Almada,Argentina,https://www.transfermarkt.com/thiago-almada/profil/spieler/576028,Attacking Midfield,AM,True,
+Thiago Almada,Argentina,https://www.transfermarkt.com/thiago-almada/profil/spieler/576028,Central Midfield,CM,False,
+Thiago Almada,Argentina,https://www.transfermarkt.com/thiago-almada/profil/spieler/576028,Left Winger,LW,False,
+Giuliano Simeone,Argentina,https://www.transfermarkt.com/giuliano-simeone/profil/spieler/742201,Left Winger,LW,True,
+Nico Paz,Argentina,https://www.transfermarkt.com/nico-paz/profil/spieler/948294,Attacking Midfield,AM,True,
+Nico Paz,Argentina,https://www.transfermarkt.com/nico-paz/profil/spieler/948294,Central Midfield,CM,False,
+Nicolás Otamendi,Argentina,https://www.transfermarkt.com/nicolas-otamendi/profil/spieler/54781,Centre-Back,CB,True,Centre
+Alexis Mac Allister,Argentina,https://www.transfermarkt.com/alexis-mac-allister/profil/spieler/534033,Central Midfield,CM,True,
+José Manuel López,Argentina,https://www.transfermarkt.com/jose-manuel-lopez/profil/spieler/844797,Centre-Forward,CF,True,
+Lautaro Martínez,Argentina,https://www.transfermarkt.com/lautaro-martinez/profil/spieler/406625,Centre-Forward,CF,True,Centre
+Emiliano Martínez,Argentina,nan,Goalkeeper,GK,True,
+Enzo Fernández,Argentina,https://www.transfermarkt.com/enzo-fernandez/profil/spieler/648195,Central Midfield,CM,True,Centre
+Enzo Fernández,Argentina,https://www.transfermarkt.com/enzo-fernandez/profil/spieler/648195,Attacking Midfield,AM,False,
+Facundo Medina,Argentina,https://www.transfermarkt.com/facundo-medina/profil/spieler/474800,Centre-Back,CB,True,Centre
+Facundo Medina,Argentina,https://www.transfermarkt.com/facundo-medina/profil/spieler/474800,Left-Back,LB,False,Left
+Nahuel Molina,Argentina,https://www.transfermarkt.com/nahuel-molina/profil/spieler/424042,Right-Back,RB,True,Right
+Alexander Schlager,Austria,https://www.transfermarkt.com/alexander-schlager/profil/spieler/186374,Goalkeeper,GK,True,
+David Affengruber,Austria,https://www.transfermarkt.com/david-affengruber/profil/spieler/452483,Goalkeeper,GK,True,
+Kevin Danso,Austria,https://www.transfermarkt.com/kevin-danso/profil/spieler/263236,Centre-Back,CB,True,Centre
+Xaver Schlager,Austria,https://www.transfermarkt.com/xaver-schlager/profil/spieler/223979,Central Midfield,CM,True,Centre
+Stefan Posch,Austria,https://www.transfermarkt.com/stefan-posch/profil/spieler/223974,Right-Back,RB,True,Right
+Stefan Posch,Austria,https://www.transfermarkt.com/stefan-posch/profil/spieler/223974,Centre-Back,CB,False,Centre
+Nicolas Seiwald,Austria,https://www.transfermarkt.com/nicolas-seiwald/profil/spieler/404950,Defensive Midfield,DM,True,
+Nicolas Seiwald,Austria,https://www.transfermarkt.com/nicolas-seiwald/profil/spieler/404950,Central Midfield,CM,False,
+Marko Arnautović,Austria,https://www.transfermarkt.com/marko-arnautovic/profil/spieler/41384,Centre-Forward,CF,True,
+David Alaba,Austria,https://www.transfermarkt.com/david-alaba/profil/spieler/59016,Centre-Back,CB,True,Centre
+David Alaba,Austria,https://www.transfermarkt.com/david-alaba/profil/spieler/59016,Left-Back,LB,False,Left
+Marcel Sabitzer,Austria,https://www.transfermarkt.com/marcel-sabitzer/profil/spieler/106987,Central Midfield,CM,True,Centre
+Marcel Sabitzer,Austria,https://www.transfermarkt.com/marcel-sabitzer/profil/spieler/106987,Attacking Midfield,AM,False,
+Marcel Sabitzer,Austria,https://www.transfermarkt.com/marcel-sabitzer/profil/spieler/106987,Defensive Midfield,DM,False,
+Marcel Sabitzer,Austria,https://www.transfermarkt.com/marcel-sabitzer/profil/spieler/106987,Left Winger,LW,False,
+Marcel Sabitzer,Austria,https://www.transfermarkt.com/marcel-sabitzer/profil/spieler/106987,Second Striker,SS,False,
+Marcel Sabitzer,Austria,https://www.transfermarkt.com/marcel-sabitzer/profil/spieler/106987,Centre-Forward,CF,False,
+Florian Grillitsch,Austria,https://www.transfermarkt.com/florian-grillitsch/profil/spieler/195736,Defensive Midfield,DM,True,
+Florian Grillitsch,Austria,https://www.transfermarkt.com/florian-grillitsch/profil/spieler/195736,Central Midfield,CM,False,
+Florian Grillitsch,Austria,https://www.transfermarkt.com/florian-grillitsch/profil/spieler/195736,Centre-Back,CB,False,Centre
+Michael Gregoritsch,Austria,https://www.transfermarkt.com/michael-gregoritsch/profil/spieler/120205,Centre-Forward,CF,True,
+Florian Wiegele,Austria,https://www.transfermarkt.com/florian-wiegele/profil/spieler/393999,Goalkeeper,GK,True,
+Patrick Pentz,Austria,https://www.transfermarkt.com/patrick-pentz/profil/spieler/223972,Goalkeeper,GK,True,
+Saša Kalajdžić,Austria,https://www.transfermarkt.com/sasa-kalajdzic/profil/spieler/369567,Centre-Forward,CF,True,
+Philipp Lienhart,Austria,https://www.transfermarkt.com/philipp-lienhart/profil/spieler/225657,Centre-Back,CB,True,Centre
+Phillipp Mwene,Austria,https://www.transfermarkt.com/phillipp-mwene/profil/spieler/127573,Left-Back,LB,True,
+Carney Chukwuemeka,Austria,https://www.transfermarkt.com/carney-chukwuemeka/profil/spieler/659459,Attacking Midfield,AM,True,
+Carney Chukwuemeka,Austria,https://www.transfermarkt.com/carney-chukwuemeka/profil/spieler/659459,Central Midfield,CM,False,
+Carney Chukwuemeka,Austria,https://www.transfermarkt.com/carney-chukwuemeka/profil/spieler/659459,Left Winger,LW,False,Left
+Romano Schmid,Austria,https://www.transfermarkt.com/romano-schmid/profil/spieler/346853,Attacking Midfield,AM,True,
+Romano Schmid,Austria,https://www.transfermarkt.com/romano-schmid/profil/spieler/346853,Central Midfield,CM,False,
+Konrad Laimer,Austria,https://www.transfermarkt.com/konrad-laimer/profil/spieler/223967,Right-Back,RB,True,Right
+Konrad Laimer,Austria,https://www.transfermarkt.com/konrad-laimer/profil/spieler/223967,Left-Back,LB,False,Left
+Konrad Laimer,Austria,https://www.transfermarkt.com/konrad-laimer/profil/spieler/223967,Central Midfield,CM,False,
+Patrick Wimmer,Austria,https://www.transfermarkt.com/patrick-wimmer/profil/spieler/533295,Right Winger,RW,True,Right
+Patrick Wimmer,Austria,https://www.transfermarkt.com/patrick-wimmer/profil/spieler/533295,Left Winger,LW,False,
+Alexander Prass,Austria,https://www.transfermarkt.com/alexander-prass/profil/spieler/434116,Central Midfield,CM,True,Centre
+Alexander Prass,Austria,https://www.transfermarkt.com/alexander-prass/profil/spieler/434116,Left Wing-Back,LWB,False,Left
+Alexander Prass,Austria,https://www.transfermarkt.com/alexander-prass/profil/spieler/434116,Left Winger,LW,False,Left
+Marco Friedl,Austria,https://www.transfermarkt.com/marco-friedl/profil/spieler/156990,Centre-Back,CB,True,Centre
+Paul Wanner,Austria,https://www.transfermarkt.com/paul-wanner/profil/spieler/900909,Attacking Midfield,AM,True,
+Paul Wanner,Austria,https://www.transfermarkt.com/paul-wanner/profil/spieler/900909,Central Midfield,CM,False,
+Michael Svoboda,Austria,https://www.transfermarkt.com/michael-svoboda/profil/spieler/438961,Centre-Back,CB,True,Centre
+Alessandro Schöpf,Austria,https://www.transfermarkt.com/alessandro-schopf/profil/spieler/118397,Central Midfield,CM,True,
+Yazeed Abulaila,Jordan,https://www.transfermarkt.com/yazeed-abulaila/profil/spieler/261850,Goalkeeper,GK,True,
+Mohammad Abu Hashish,Jordan,https://www.transfermarkt.com/mohammad-abu-hasheesh/profil/spieler/895249,Left-Back,LB,True,Left
+Abdallah Nasib,Jordan,https://www.transfermarkt.com/abdallah-nasib/profil/spieler/882197,Centre-Back,CB,True,Centre
+Husam Abu Dahab,Jordan,https://www.transfermarkt.com/husam-abu-dahab/profil/spieler/895291,Centre-Back,CB,True,
+Yazan Al-Arab,Jordan,https://www.transfermarkt.com/yazan-al-arab/profil/spieler/539961,Centre-Back,CB,True,Centre
+Amer Jamous,Jordan,https://www.transfermarkt.com/amer-jamous/profil/spieler/744040,Central Midfield,CM,True,
+Mohammad Abu Zrayq,Jordan,https://www.transfermarkt.com/shararh/profil/spieler/677986,Left Winger,LW,True,
+Noor Al-Rawabdeh,Jordan,https://www.transfermarkt.com/noor-al-rawabdeh/profil/spieler/561485,Central Midfield,CM,True,
+Ali Olwan,Jordan,https://www.transfermarkt.com/ali-olwan/profil/spieler/664057,Centre-Forward,CF,True,
+Musa Al-Taamari,Jordan,nan,Right Winger,RW,True,Right
+Musa Al-Taamari,Jordan,nan,Left Winger,LW,False,
+Odeh Al-Fakhouri,Jordan,nan,Centre-Forward,CF,True,
+Nour Bani Attiah,Jordan,nan,Goalkeeper,GK,True,
+Mahmoud Al-Mardi,Jordan,https://www.transfermarkt.com/mahmoud-al-mardi/profil/spieler/401086,Left Winger,LW,True,
+Rajaei Ayed,Jordan,https://www.transfermarkt.com/rajaei-ayed/profil/spieler/261842,Central Midfield,CM,True,
+Ibrahim Sadeh,Jordan,https://www.transfermarkt.com/ibrahim-saadeh/profil/spieler/709974,Central Midfield,CM,True,
+Mo Abualnadi,Jordan,https://www.transfermarkt.com/mohammad-abualnadi/profil/spieler/658052,Centre-Back,CB,True,Centre
+Salim Obaid,Jordan,https://www.transfermarkt.com/ali-salim-al-nahar/profil/spieler/217929,Left-Back,LB,True,Left
+Saed Al-Rosan,Jordan,nan,nan,nan,True,
+Mohannad Abu Taha,Jordan,https://www.transfermarkt.com/mohannad-abu-taha/profil/spieler/883111,Left Winger,LW,True,
+Mohannad Abu Taha,Jordan,https://www.transfermarkt.com/mohannad-abu-taha/profil/spieler/883111,Left-Back,LB,False,Left
+Nizar Al-Rashdan,Jordan,https://www.transfermarkt.com/nizar-al-rashdan/profil/spieler/734751,Defensive Midfield,DM,True,
+Nizar Al-Rashdan,Jordan,https://www.transfermarkt.com/nizar-al-rashdan/profil/spieler/734751,Central Midfield,CM,False,
+Abdallah Al-Fakhouri,Jordan,https://www.transfermarkt.com/abdallah-al-fakhouri/profil/spieler/658805,Goalkeeper,GK,True,
+Ihsan Haddad,Jordan,nan,nan,nan,True,
+Ali Azaizeh,Jordan,https://www.transfermarkt.com/ali-azaizeh/profil/spieler/1059056,Left Winger,LW,True,
+Mohammad Al-Dawoud,Jordan,https://www.transfermarkt.com/mohammad-al-dawoud/profil/spieler/310801,Central Midfield,CM,True,
+Anas Badawi,Jordan,https://www.transfermarkt.com/anas-badawi/profil/spieler/1378902,Right-Back,RB,True,Right
+David Ospina,Colombia,https://www.transfermarkt.com/david-ospina/profil/spieler/73396,Goalkeeper,GK,True,
+Daniel Muñoz,Colombia,https://www.transfermarkt.com/daniel-munoz/profil/spieler/493003,Right-Back,RB,True,
+Jhon Lucumí,Colombia,https://www.transfermarkt.com/jhon-lucumi/profil/spieler/413565,Centre-Back,CB,True,Centre
+Santiago Arias,Colombia,https://www.transfermarkt.com/santiago-arias/profil/spieler/120443,Right-Back,RB,True,Right
+Kevin Castaño,Colombia,https://www.transfermarkt.com/kevin-castano/profil/spieler/857948,Defensive Midfield,DM,True,
+Kevin Castaño,Colombia,https://www.transfermarkt.com/kevin-castano/profil/spieler/857948,Central Midfield,CM,False,
+Richard Ríos,Colombia,https://www.transfermarkt.com/richard-rios/profil/spieler/735573,Central Midfield,CM,True,Centre
+Luis Díaz,Colombia,https://www.transfermarkt.com/luis-diaz/profil/spieler/480692,Left Winger,LW,True,Left
+Luis Díaz,Colombia,https://www.transfermarkt.com/luis-diaz/profil/spieler/480692,Left Midfield,LM,False,Left
+Luis Díaz,Colombia,https://www.transfermarkt.com/luis-diaz/profil/spieler/480692,Central Midfield,CM,False,
+Jorge Carrascal,Colombia,https://www.transfermarkt.com/jorge-carrascal/profil/spieler/354145,Attacking Midfield,AM,True,
+Jorge Carrascal,Colombia,https://www.transfermarkt.com/jorge-carrascal/profil/spieler/354145,Central Midfield,CM,False,
+Jhon Córdoba,Colombia,https://www.transfermarkt.com/jhon-cordoba/profil/spieler/185245,Centre-Forward,CF,True,
+James Rodríguez,Colombia,https://www.transfermarkt.com/james-rodriguez/profil/spieler/88103,Attacking Midfield,AM,True,
+James Rodríguez,Colombia,https://www.transfermarkt.com/james-rodriguez/profil/spieler/88103,Central Midfield,CM,False,
+James Rodríguez,Colombia,https://www.transfermarkt.com/james-rodriguez/profil/spieler/88103,Left Winger,LW,False,
+Jhon Arias,Colombia,https://www.transfermarkt.com/jhon-arias/profil/spieler/588989,Right Winger,RW,True,
+Camilo Vargas,Colombia,https://www.transfermarkt.com/camilo-vargas/profil/spieler/74113,Goalkeeper,GK,True,
+Yerry Mina,Colombia,https://www.transfermarkt.com/yerry-mina/profil/spieler/289446,Centre-Back,CB,True,Centre
+Gustavo Puerta,Colombia,https://www.transfermarkt.com/gustavo-puerta/profil/spieler/936981,Central Midfield,CM,True,
+Juan Portilla,Colombia,https://www.transfermarkt.com/juan-portilla/profil/spieler/585747,Central Midfield,CM,True,
+Jefferson Lerma,Colombia,https://www.transfermarkt.com/jefferson-lerma/profil/spieler/262980,Defensive Midfield,DM,True,
+Jefferson Lerma,Colombia,https://www.transfermarkt.com/jefferson-lerma/profil/spieler/262980,Central Midfield,CM,False,
+Jefferson Lerma,Colombia,https://www.transfermarkt.com/jefferson-lerma/profil/spieler/262980,Centre-Back,CB,False,Centre
+Johan Mojica,Colombia,https://www.transfermarkt.com/johan-mojica/profil/spieler/262939,Left-Back,LB,True,Left
+Willer Ditta,Colombia,https://www.transfermarkt.com/willer-ditta/profil/spieler/609255,Centre-Back,CB,True,Centre
+Cucho Hernández,Colombia,https://www.transfermarkt.com/cucho-hernandez/profil/spieler/459463,Centre-Forward,CF,True,
+Cucho Hernández,Colombia,https://www.transfermarkt.com/cucho-hernandez/profil/spieler/459463,Left Winger,LW,False,
+Juan Fernando Quintero,Colombia,https://www.transfermarkt.com/juan-fernando-quintero/profil/spieler/122582,Attacking Midfield,AM,True,
+Juan Fernando Quintero,Colombia,https://www.transfermarkt.com/juan-fernando-quintero/profil/spieler/122582,Central Midfield,CM,False,
+Juan Fernando Quintero,Colombia,https://www.transfermarkt.com/juan-fernando-quintero/profil/spieler/122582,Left Winger,LW,False,
+Jaminton Campaz,Colombia,https://www.transfermarkt.com/jaminton-campaz/profil/spieler/491553,Attacking Midfield,AM,True,
+Jaminton Campaz,Colombia,https://www.transfermarkt.com/jaminton-campaz/profil/spieler/491553,Central Midfield,CM,False,
+Deiver Machado,Colombia,https://www.transfermarkt.com/deiver-machado/profil/spieler/332560,Left-Back,LB,True,Left
+Deiver Machado,Colombia,https://www.transfermarkt.com/deiver-machado/profil/spieler/332560,Left Wing-Back,LWB,False,Left
+Deiver Machado,Colombia,https://www.transfermarkt.com/deiver-machado/profil/spieler/332560,Left Winger,LW,False,Left
+Davinson Sánchez,Colombia,https://www.transfermarkt.com/davinson-sanchez/profil/spieler/341429,Centre-Back,CB,True,Centre
+Álvaro Montero,Colombia,https://www.transfermarkt.com/alvaro-montero/profil/spieler/292985,Goalkeeper,GK,True,
+Luis Suárez,Colombia,https://www.transfermarkt.com/luis-suarez/profil/spieler/424784,Centre-Forward,CF,True,
+Andrés Gómez,Colombia,https://www.transfermarkt.com/andres-gomez/profil/spieler/957461,Left Winger,LW,True,
+Andrés Gómez,Colombia,https://www.transfermarkt.com/andres-gomez/profil/spieler/957461,Centre-Forward,CF,False,
+Lionel Mpasi,DR Congo,https://www.transfermarkt.com/lionel-mpasi-nzau/profil/spieler/164915,Goalkeeper,GK,True,
+Aaron Wan-Bissaka,DR Congo,https://www.transfermarkt.com/aaron-wan-bissaka/profil/spieler/477758,Right-Back,RB,True,Right
+Steve Kapuadi,DR Congo,https://www.transfermarkt.com/steve-kapuadi/profil/spieler/679709,Centre-Back,CB,True,Centre
+Axel Tuanzebe,DR Congo,https://www.transfermarkt.com/axel-tuanzebe/profil/spieler/342046,Centre-Back,CB,True,
+Dylan Batubinsika,DR Congo,https://www.transfermarkt.com/dylan-batubinsika/profil/spieler/289432,Centre-Back,CB,True,Centre
+Ngal'ayel Mukau,DR Congo,https://www.transfermarkt.com/ngalayel-mukau/profil/spieler/1016015,Central Midfield,CM,True,
+Nathanaël Mbuku,DR Congo,https://www.transfermarkt.com/nathanael-mbuku/profil/spieler/557614,Centre-Forward,CF,True,
+Samuel Moutoussamy,DR Congo,https://www.transfermarkt.com/samuel-moutoussamy/profil/spieler/353403,Defensive Midfield,DM,True,
+Samuel Moutoussamy,DR Congo,https://www.transfermarkt.com/samuel-moutoussamy/profil/spieler/353403,Central Midfield,CM,False,
+Brian Cipenga,DR Congo,https://www.transfermarkt.com/brian-cipenga/profil/spieler/700565,Left Winger,LW,True,Left
+Théo Bongonda,DR Congo,https://www.transfermarkt.com/theo-bongonda/profil/spieler/280701,Left Winger,LW,True,
+Gaël Kakuta,DR Congo,https://www.transfermarkt.com/gael-kakuta/profil/spieler/74297,Left Winger,LW,True,
+Joris Kayembe,DR Congo,https://www.transfermarkt.com/joris-kayembe/profil/spieler/129586,Left Winger,LW,True,
+Meschak Elia,DR Congo,https://www.transfermarkt.com/meschack-elia/profil/spieler/423678,Centre-Forward,CF,True,
+Noah Sadiki,DR Congo,https://www.transfermarkt.com/noah-sadiki/profil/spieler/727089,Central Midfield,CM,True,Centre
+Aaron Tshibola,DR Congo,https://www.transfermarkt.com/aaron-tshibola/profil/spieler/243633,Defensive Midfield,DM,True,
+Aaron Tshibola,DR Congo,https://www.transfermarkt.com/aaron-tshibola/profil/spieler/243633,Central Midfield,CM,False,
+Timothy Fayulu,DR Congo,https://www.transfermarkt.com/timothy-fayulu/profil/spieler/541420,Goalkeeper,GK,True,
+Cédric Bakambu,DR Congo,https://www.transfermarkt.com/cedric-bakambu/profil/spieler/127048,Centre-Forward,CF,True,
+Cédric Bakambu,DR Congo,https://www.transfermarkt.com/cedric-bakambu/profil/spieler/127048,Left Winger,LW,False,
+Charles Pickel,DR Congo,https://www.transfermarkt.com/charles-pickel/profil/spieler/243879,Defensive Midfield,DM,True,
+Charles Pickel,DR Congo,https://www.transfermarkt.com/charles-pickel/profil/spieler/243879,Central Midfield,CM,False,
+Fiston Mayele,DR Congo,https://www.transfermarkt.com/fiston-mayele/profil/spieler/727157,Centre-Forward,CF,True,
+Yoane Wissa,DR Congo,https://www.transfermarkt.com/yoane-wissa/profil/spieler/388165,Centre-Forward,CF,True,
+Yoane Wissa,DR Congo,https://www.transfermarkt.com/yoane-wissa/profil/spieler/388165,Left Winger,LW,False,Left
+Matthieu Epolo,DR Congo,https://www.transfermarkt.com/matthieu-epolo/profil/spieler/680218,Goalkeeper,GK,True,
+Chancel Mbemba,DR Congo,https://www.transfermarkt.com/chancel-mbemba/profil/spieler/203348,Centre-Back,CB,True,Centre
+Simon Banza,DR Congo,https://www.transfermarkt.com/simon-banza/profil/spieler/344869,Centre-Forward,CF,True,
+Gédéon Kalulu,DR Congo,https://www.transfermarkt.com/gedeon-kalulu/profil/spieler/395685,Right-Back,RB,True,Right
+Edo Kayembe,DR Congo,https://www.transfermarkt.com/edo-kayembe/profil/spieler/486477,Central Midfield,CM,True,
+Arthur Masuaku,DR Congo,https://www.transfermarkt.com/arthur-masuaku/profil/spieler/181380,Left-Back,LB,True,Left
+Arthur Masuaku,DR Congo,https://www.transfermarkt.com/arthur-masuaku/profil/spieler/181380,Centre-Back,CB,False,Centre
+Diogo Costa,Portugal,https://www.transfermarkt.com/diogo-costa/profil/spieler/357153,Goalkeeper,GK,True,
+Nélson Semedo,Portugal,https://www.transfermarkt.com/nelson-semedo/profil/spieler/231572,Right-Back,RB,True,Right
+Nélson Semedo,Portugal,https://www.transfermarkt.com/nelson-semedo/profil/spieler/231572,Right Wing-Back,RWB,False,Right
+Nélson Semedo,Portugal,https://www.transfermarkt.com/nelson-semedo/profil/spieler/231572,Right Winger,RW,False,Right
+Nélson Semedo,Portugal,https://www.transfermarkt.com/nelson-semedo/profil/spieler/231572,Left Wing-Back,LWB,False,
+Nélson Semedo,Portugal,https://www.transfermarkt.com/nelson-semedo/profil/spieler/231572,Left Winger,LW,False,
+Rúben Dias,Portugal,https://www.transfermarkt.com/ruben-dias/profil/spieler/258004,Centre-Back,CB,True,Centre
+Tomás Araújo,Portugal,https://www.transfermarkt.com/tomas-araujo/profil/spieler/504087,Centre-Back,CB,True,Centre
+Tomás Araújo,Portugal,https://www.transfermarkt.com/tomas-araujo/profil/spieler/504087,Right-Back,RB,False,Right
+Diogo Dalot,Portugal,https://www.transfermarkt.com/diogo-dalot/profil/spieler/357147,Left Wing-Back,LWB,True,
+Diogo Dalot,Portugal,https://www.transfermarkt.com/diogo-dalot/profil/spieler/357147,Left Winger,LW,False,
+Matheus Nunes,Portugal,https://www.transfermarkt.com/matheus-nunes/profil/spieler/601883,Right-Back,RB,True,Right
+Matheus Nunes,Portugal,https://www.transfermarkt.com/matheus-nunes/profil/spieler/601883,Central Midfield,CM,False,
+Cristiano Ronaldo,Portugal,https://www.transfermarkt.com/cristiano-ronaldo/profil/spieler/8198,Centre-Forward,CF,True,
+Bruno Fernandes,Portugal,https://www.transfermarkt.com/bruno-fernandes/profil/spieler/240306,Attacking Midfield,AM,True,
+Bruno Fernandes,Portugal,https://www.transfermarkt.com/bruno-fernandes/profil/spieler/240306,Central Midfield,CM,False,
+Gonçalo Ramos,Portugal,https://www.transfermarkt.com/goncalo-ramos/profil/spieler/550550,Centre-Forward,CF,True,
+Bernardo Silva,Portugal,https://www.transfermarkt.com/bernardo-silva/profil/spieler/241641,Central Midfield,CM,True,
+João Félix,Portugal,https://www.transfermarkt.com/joao-felix/profil/spieler/462250,Attacking Midfield,AM,True,
+João Félix,Portugal,https://www.transfermarkt.com/joao-felix/profil/spieler/462250,Central Midfield,CM,False,
+João Félix,Portugal,https://www.transfermarkt.com/joao-felix/profil/spieler/462250,Centre-Forward,CF,False,
+José Sá,Portugal,https://www.transfermarkt.com/jose-sa/profil/spieler/249994,Goalkeeper,GK,True,
+Renato Veiga,Portugal,https://www.transfermarkt.com/renato-veiga/profil/spieler/805714,Centre-Back,CB,True,Centre
+Renato Veiga,Portugal,https://www.transfermarkt.com/renato-veiga/profil/spieler/805714,Left-Back,LB,False,Left
+Renato Veiga,Portugal,https://www.transfermarkt.com/renato-veiga/profil/spieler/805714,Defensive Midfield,DM,False,
+Renato Veiga,Portugal,https://www.transfermarkt.com/renato-veiga/profil/spieler/805714,Central Midfield,CM,False,
+Gonçalo Inácio,Portugal,https://www.transfermarkt.com/goncalo-inacio/profil/spieler/549006,Centre-Back,CB,True,Centre
+João Neves,Portugal,https://www.transfermarkt.com/joao-neves/profil/spieler/670681,Central Midfield,CM,True,Centre
+João Neves,Portugal,https://www.transfermarkt.com/joao-neves/profil/spieler/670681,Defensive Midfield,DM,False,
+João Neves,Portugal,https://www.transfermarkt.com/joao-neves/profil/spieler/670681,Right-Back,RB,False,Right
+Francisco Trincão,Portugal,https://www.transfermarkt.com/francisco-trincao/profil/spieler/412669,Left Winger,LW,True,
+Rafael Leão,Portugal,https://www.transfermarkt.com/rafael-leao/profil/spieler/357164,Left Winger,LW,True,Left
+Rafael Leão,Portugal,https://www.transfermarkt.com/rafael-leao/profil/spieler/357164,Centre-Forward,CF,False,
+Pedro Neto,Portugal,https://www.transfermarkt.com/pedro-neto/profil/spieler/487465,Left Winger,LW,True,
+Gonçalo Guedes,Portugal,https://www.transfermarkt.com/goncalo-guedes/profil/spieler/225122,Left Winger,LW,True,
+Gonçalo Guedes,Portugal,https://www.transfermarkt.com/goncalo-guedes/profil/spieler/225122,Centre-Forward,CF,False,
+João Cancelo,Portugal,https://www.transfermarkt.com/joao-cancelo/profil/spieler/182712,Right-Back,RB,True,Right
+João Cancelo,Portugal,https://www.transfermarkt.com/joao-cancelo/profil/spieler/182712,Left-Back,LB,False,Left
+Rúben Neves,Portugal,https://www.transfermarkt.com/ruben-neves/profil/spieler/225161,Defensive Midfield,DM,True,
+Rúben Neves,Portugal,https://www.transfermarkt.com/ruben-neves/profil/spieler/225161,Central Midfield,CM,False,
+Rui Silva,Portugal,https://www.transfermarkt.com/rui-silva/profil/spieler/234811,Goalkeeper,GK,True,
+Vitinha,Portugal,https://www.transfermarkt.com/vitinha/profil/spieler/487469,Defensive Midfield,DM,True,
+Vitinha,Portugal,https://www.transfermarkt.com/vitinha/profil/spieler/487469,Central Midfield,CM,False,
+Samú Costa,Portugal,https://www.transfermarkt.com/samu-costa/profil/spieler/657430,Defensive Midfield,DM,True,
+Samú Costa,Portugal,https://www.transfermarkt.com/samu-costa/profil/spieler/657430,Central Midfield,CM,False,
+Nuno Mendes,Portugal,https://www.transfermarkt.com/nuno-mendes/profil/spieler/616341,Central Midfield,CM,True,
+Nuno Mendes,Portugal,https://www.transfermarkt.com/nuno-mendes/profil/spieler/616341,Left-Back,LB,False,Left
+Francisco Conceição,Portugal,https://www.transfermarkt.com/francisco-conceicao/profil/spieler/487474,Right Winger,RW,True,Right
+Francisco Conceição,Portugal,https://www.transfermarkt.com/francisco-conceicao/profil/spieler/487474,Left Winger,LW,False,
+Utkir Yusupov,Uzbekistan,https://www.transfermarkt.com/utkir-yusupov/profil/spieler/311958,Goalkeeper,GK,True,
+Abdukodir Khusanov,Uzbekistan,https://www.transfermarkt.com/abdukodir-khusanov/profil/spieler/763079,Centre-Back,CB,True,Centre
+Abdukodir Khusanov,Uzbekistan,https://www.transfermarkt.com/abdukodir-khusanov/profil/spieler/763079,Right-Back,RB,False,Right
+Khojiakbar Alijonov,Uzbekistan,nan,Right-Back,RB,True,Right
+Farrukh Sayfiev,Uzbekistan,https://www.transfermarkt.com/farrukh-sayfiev/profil/spieler/212499,Left-Back,LB,True,Left
+Rustam Ashurmatov,Uzbekistan,https://www.transfermarkt.com/rustam-ashurmatov/profil/spieler/288883,Centre-Back,CB,True,
+Akmal Mozgovoy,Uzbekistan,https://www.transfermarkt.com/akmal-mozgovoy/profil/spieler/562022,Central Midfield,CM,True,
+Otabek Shukurov,Uzbekistan,https://www.transfermarkt.com/otabek-shukurov/profil/spieler/294525,Central Midfield,CM,True,
+Jamshid Iskanderov,Uzbekistan,https://www.transfermarkt.com/jamshid-iskanderov/profil/spieler/260857,Attacking Midfield,AM,True,
+Odiljon Hamrobekov,Uzbekistan,nan,Central Midfield,CM,True,
+Jaloliddin Masharipov,Uzbekistan,https://www.transfermarkt.com/jaloliddin-masharipov/profil/spieler/274536,Left Winger,LW,True,
+Oston Urunov,Uzbekistan,https://www.transfermarkt.com/oston-urunov/profil/spieler/492556,Attacking Midfield,AM,True,
+Oston Urunov,Uzbekistan,https://www.transfermarkt.com/oston-urunov/profil/spieler/492556,Central Midfield,CM,False,
+Abduvohid Nematov,Uzbekistan,nan,Goalkeeper,GK,True,
+Sherzod Nasrullaev,Uzbekistan,https://www.transfermarkt.com/sherzod-nasrullaev/profil/spieler/608537,Left-Back,LB,True,Left
+Eldor Shomurodov,Uzbekistan,https://www.transfermarkt.com/eldor-shomurodov/profil/spieler/358166,Centre-Forward,CF,True,
+Umar Eshmurodov,Uzbekistan,https://www.transfermarkt.com/umar-eshmurodov/profil/spieler/493725,Centre-Back,CB,True,Centre
+Botirali Ergashev,Uzbekistan,https://www.transfermarkt.com/botirali-ergashev/profil/spieler/312690,Goalkeeper,GK,True,
+Dostonbek Khamdamov,Uzbekistan,https://www.transfermarkt.com/dostonbek-khamdamov/profil/spieler/294502,Left Winger,LW,True,
+Abdulla Abdullaev,Uzbekistan,https://www.transfermarkt.com/abdulla-abdullaev/profil/spieler/570272,Defensive Midfield,DM,True,
+Azizjon Ganiev,Uzbekistan,https://www.transfermarkt.com/aziz-ganiev/profil/spieler/431911,Central Midfield,CM,True,
+Azizbek Amonov,Uzbekistan,nan,Central Midfield,CM,True,
+Igor Sergeev,Uzbekistan,https://www.transfermarkt.com/igor-sergeev/profil/spieler/185372,Centre-Forward,CF,True,
+Abbosbek Fayzullaev,Uzbekistan,https://www.transfermarkt.com/abbosbek-fayzullaev/profil/spieler/754037,Attacking Midfield,AM,True,
+Abbosbek Fayzullaev,Uzbekistan,https://www.transfermarkt.com/abbosbek-fayzullaev/profil/spieler/754037,Central Midfield,CM,False,
+Abbosbek Fayzullaev,Uzbekistan,https://www.transfermarkt.com/abbosbek-fayzullaev/profil/spieler/754037,Left Winger,LW,False,
+Sherzod Esanov,Uzbekistan,https://www.transfermarkt.com/sherzod-esanov/profil/spieler/989068,Central Midfield,CM,True,Centre
+Bekhruz Karimov,Uzbekistan,https://www.transfermarkt.com/bekhruz-karimov/profil/spieler/1106187,Right-Back,RB,True,Right
+Avazbek Ulmasaliev,Uzbekistan,https://www.transfermarkt.com/avazbek-ulmasaliev/profil/spieler/538764,Centre-Back,CB,True,Centre
+Jakhongir Urozov,Uzbekistan,https://www.transfermarkt.com/jakhongir-urozov/profil/spieler/989069,Left-Back,LB,True,Left
+Dominik Livaković,Croatia,https://www.transfermarkt.com/dominik-livakovic/profil/spieler/205927,Goalkeeper,GK,True,
+Josip Stanišić,Croatia,https://www.transfermarkt.com/josip-stanisic/profil/spieler/483046,Right-Back,RB,True,Right
+Josip Stanišić,Croatia,https://www.transfermarkt.com/josip-stanisic/profil/spieler/483046,Centre-Back,CB,False,Centre
+Josip Stanišić,Croatia,https://www.transfermarkt.com/josip-stanisic/profil/spieler/483046,Left-Back,LB,False,Left
+Josip Stanišić,Croatia,https://www.transfermarkt.com/josip-stanisic/profil/spieler/483046,Left Wing-Back,LWB,False,
+Josip Stanišić,Croatia,https://www.transfermarkt.com/josip-stanisic/profil/spieler/483046,Left Winger,LW,False,
+Marin Pongračić,Croatia,https://www.transfermarkt.com/marin-pongracic/profil/spieler/282144,Centre-Back,CB,True,Centre
+Marin Pongračić,Croatia,https://www.transfermarkt.com/marin-pongracic/profil/spieler/282144,Right-Back,RB,False,Right
+Marin Pongračić,Croatia,https://www.transfermarkt.com/marin-pongracic/profil/spieler/282144,Defensive Midfield,DM,False,
+Marin Pongračić,Croatia,https://www.transfermarkt.com/marin-pongracic/profil/spieler/282144,Central Midfield,CM,False,
+Joško Gvardiol,Croatia,https://www.transfermarkt.com/josko-gvardiol/profil/spieler/475959,Centre-Back,CB,True,Centre
+Joško Gvardiol,Croatia,https://www.transfermarkt.com/josko-gvardiol/profil/spieler/475959,Left-Back,LB,False,Left
+Duje Ćaleta-Car,Croatia,https://www.transfermarkt.com/duje-caleta-car/profil/spieler/238266,Centre-Back,CB,True,Centre
+Josip Šutalo,Croatia,https://www.transfermarkt.com/josip-sutalo/profil/spieler/371001,Centre-Back,CB,True,Centre
+Nikola Moro,Croatia,https://www.transfermarkt.com/nikola-moro/profil/spieler/316934,Defensive Midfield,DM,True,
+Nikola Moro,Croatia,https://www.transfermarkt.com/nikola-moro/profil/spieler/316934,Central Midfield,CM,False,
+Mateo Kovačić,Croatia,https://www.transfermarkt.com/mateo-kovacic/profil/spieler/51471,Central Midfield,CM,True,Centre
+Andrej Kramarić,Croatia,https://www.transfermarkt.com/andrej-kramaric/profil/spieler/46580,Centre-Forward,CF,True,
+Andrej Kramarić,Croatia,https://www.transfermarkt.com/andrej-kramaric/profil/spieler/46580,Attacking Midfield,AM,False,
+Andrej Kramarić,Croatia,https://www.transfermarkt.com/andrej-kramaric/profil/spieler/46580,Central Midfield,CM,False,
+Luka Modrić,Croatia,https://www.transfermarkt.com/luka-modric/profil/spieler/27992,Central Midfield,CM,True,Centre
+Ante Budimir,Croatia,https://www.transfermarkt.com/ante-budimir/profil/spieler/46413,Centre-Forward,CF,True,
+Ivor Pandur,Croatia,https://www.transfermarkt.com/ivor-pandur/profil/spieler/371013,Goalkeeper,GK,True,
+Nikola Vlašić,Croatia,https://www.transfermarkt.com/nikola-vlasic/profil/spieler/293200,Attacking Midfield,AM,True,
+Nikola Vlašić,Croatia,https://www.transfermarkt.com/nikola-vlasic/profil/spieler/293200,Central Midfield,CM,False,
+Ivan Perišić,Croatia,https://www.transfermarkt.com/ivan-perisic/profil/spieler/42460,Left Winger,LW,True,Left
+Ivan Perišić,Croatia,https://www.transfermarkt.com/ivan-perisic/profil/spieler/42460,Left Wing-Back,LWB,False,Left
+Ivan Perišić,Croatia,https://www.transfermarkt.com/ivan-perisic/profil/spieler/42460,Right Winger,RW,False,Right
+Ivan Perišić,Croatia,https://www.transfermarkt.com/ivan-perisic/profil/spieler/42460,Attacking Midfield,AM,False,
+Ivan Perišić,Croatia,https://www.transfermarkt.com/ivan-perisic/profil/spieler/42460,Central Midfield,CM,False,
+Ivan Perišić,Croatia,https://www.transfermarkt.com/ivan-perisic/profil/spieler/42460,Second Striker,SS,False,
+Ivan Perišić,Croatia,https://www.transfermarkt.com/ivan-perisic/profil/spieler/42460,Centre-Forward,CF,False,
+Mario Pašalić,Croatia,https://www.transfermarkt.com/mario-pasalic/profil/spieler/205938,Central Midfield,CM,True,
+Martin Baturina,Croatia,https://www.transfermarkt.com/martin-baturina/profil/spieler/580451,Attacking Midfield,AM,True,
+Martin Baturina,Croatia,https://www.transfermarkt.com/martin-baturina/profil/spieler/580451,Central Midfield,CM,False,
+Petar Sučić,Croatia,https://www.transfermarkt.com/petar-sucic/profil/spieler/668207,Central Midfield,CM,True,
+Kristijan Jakić,Croatia,https://www.transfermarkt.com/kristijan-jakic/profil/spieler/374954,Defensive Midfield,DM,True,
+Kristijan Jakić,Croatia,https://www.transfermarkt.com/kristijan-jakic/profil/spieler/374954,Central Midfield,CM,False,
+Kristijan Jakić,Croatia,https://www.transfermarkt.com/kristijan-jakic/profil/spieler/374954,Centre-Back,CB,False,Centre
+Kristijan Jakić,Croatia,https://www.transfermarkt.com/kristijan-jakic/profil/spieler/374954,Right-Back,RB,False,Right
+Toni Fruk,Croatia,https://www.transfermarkt.com/toni-fruk/profil/spieler/432758,Attacking Midfield,AM,True,
+Toni Fruk,Croatia,https://www.transfermarkt.com/toni-fruk/profil/spieler/432758,Central Midfield,CM,False,
+Toni Fruk,Croatia,https://www.transfermarkt.com/toni-fruk/profil/spieler/432758,Centre-Forward,CF,False,
+Igor Matanović,Croatia,https://www.transfermarkt.com/igor-matanovic/profil/spieler/605268,Centre-Forward,CF,True,
+Luka Sučić,Croatia,https://www.transfermarkt.com/luka-sucic/profil/spieler/502722,Central Midfield,CM,True,
+Luka Vušković,Croatia,https://www.transfermarkt.com/luka-vuskovic/profil/spieler/892160,Centre-Back,CB,True,Centre
+Dominik Kotarski,Croatia,https://www.transfermarkt.com/dominik-kotarski/profil/spieler/370997,Goalkeeper,GK,True,
+Marco Pašalić,Croatia,https://www.transfermarkt.com/marco-pasalic/profil/spieler/395928,Right Winger,RW,True,Right
+Marco Pašalić,Croatia,https://www.transfermarkt.com/marco-pasalic/profil/spieler/395928,Left Winger,LW,False,
+Martin Erlić,Croatia,https://www.transfermarkt.com/martin-erlic/profil/spieler/357003,Centre-Back,CB,True,Centre
+Petar Musa,Croatia,https://www.transfermarkt.com/petar-musa/profil/spieler/387110,Centre-Forward,CF,True,
+Jordan Pickford,England,https://www.transfermarkt.com/jordan-pickford/profil/spieler/130164,Goalkeeper,GK,True,
+Ezri Konsa,England,https://www.transfermarkt.com/ezri-konsa/profil/spieler/413403,Centre-Back,CB,True,Centre
+Ezri Konsa,England,https://www.transfermarkt.com/ezri-konsa/profil/spieler/413403,Right-Back,RB,False,Right
+Nico O'Reilly,England,https://www.transfermarkt.com/nico-oreilly/profil/spieler/743413,Left-Back,LB,True,Left
+Nico O'Reilly,England,https://www.transfermarkt.com/nico-oreilly/profil/spieler/743413,Central Midfield,CM,False,
+Declan Rice,England,https://www.transfermarkt.com/declan-rice/profil/spieler/357662,Defensive Midfield,DM,True,
+Declan Rice,England,https://www.transfermarkt.com/declan-rice/profil/spieler/357662,Central Midfield,CM,False,
+John Stones,England,https://www.transfermarkt.com/john-stones/profil/spieler/186590,Centre-Back,CB,True,Centre
+John Stones,England,https://www.transfermarkt.com/john-stones/profil/spieler/186590,Defensive Midfield,DM,False,
+John Stones,England,https://www.transfermarkt.com/john-stones/profil/spieler/186590,Central Midfield,CM,False,
+Marc Guéhi,England,https://www.transfermarkt.com/marc-guehi/profil/spieler/392757,Centre-Back,CB,True,Centre
+Bukayo Saka,England,https://www.transfermarkt.com/bukayo-saka/profil/spieler/433177,Right Winger,RW,True,Right
+Bukayo Saka,England,https://www.transfermarkt.com/bukayo-saka/profil/spieler/433177,Left Winger,LW,False,
+Elliot Anderson,England,https://www.transfermarkt.com/elliot-anderson/profil/spieler/567576,Central Midfield,CM,True,
+Harry Kane,England,https://www.transfermarkt.com/harry-kane/profil/spieler/132098,Centre-Forward,CF,True,
+Jude Bellingham,England,https://www.transfermarkt.com/jude-bellingham/profil/spieler/581678,Central Midfield,CM,True,
+Marcus Rashford,England,https://www.transfermarkt.com/marcus-rashford/profil/spieler/258923,Centre-Forward,CF,True,
+Tino Livramento,England,https://www.transfermarkt.com/tino-livramento/profil/spieler/503981,Right-Back,RB,True,
+Dean Henderson,England,https://www.transfermarkt.com/dean-henderson/profil/spieler/258919,Goalkeeper,GK,True,
+Jordan Henderson,England,https://www.transfermarkt.com/jordan-henderson/profil/spieler/61651,Central Midfield,CM,True,
+Dan Burn,England,https://www.transfermarkt.com/dan-burn/profil/spieler/134270,Centre-Back,CB,True,
+Kobbie Mainoo,England,https://www.transfermarkt.com/kobbie-mainoo/profil/spieler/820374,Central Midfield,CM,True,
+Morgan Rogers,England,https://www.transfermarkt.com/morgan-rogers/profil/spieler/503743,Attacking Midfield,AM,True,
+Morgan Rogers,England,https://www.transfermarkt.com/morgan-rogers/profil/spieler/503743,Central Midfield,CM,False,
+Morgan Rogers,England,https://www.transfermarkt.com/morgan-rogers/profil/spieler/503743,Left Winger,LW,False,
+Anthony Gordon,England,https://www.transfermarkt.com/anthony-gordon/profil/spieler/503733,Left Winger,LW,True,
+Ollie Watkins,England,https://www.transfermarkt.com/ollie-watkins/profil/spieler/324358,Centre-Forward,CF,True,
+Noni Madueke,England,https://www.transfermarkt.com/noni-madueke/profil/spieler/503987,Left Winger,LW,True,
+Eberechi Eze,England,https://www.transfermarkt.com/eberechi-eze/profil/spieler/479999,Attacking Midfield,AM,True,
+Eberechi Eze,England,https://www.transfermarkt.com/eberechi-eze/profil/spieler/479999,Central Midfield,CM,False,
+Ivan Toney,England,https://www.transfermarkt.com/ivan-toney/profil/spieler/251664,Centre-Forward,CF,True,
+James Trafford,England,https://www.transfermarkt.com/james-trafford/profil/spieler/566799,Goalkeeper,GK,True,
+Reece James,England,https://www.transfermarkt.com/reece-james/profil/spieler/472423,Right-Back,RB,True,Right
+Djed Spence,England,https://www.transfermarkt.com/djed-spence/profil/spieler/483348,Left-Back,LB,True,
+Jarell Quansah,England,https://www.transfermarkt.com/jarell-quansah/profil/spieler/632349,Centre-Back,CB,True,Centre
+Lawrence Ati-Zigi,Ghana,https://www.transfermarkt.com/lawrence-ati-zigi/profil/spieler/254285,Goalkeeper,GK,True,
+Alidu Seidu,Ghana,https://www.transfermarkt.com/alidu-seidu/profil/spieler/798404,Centre-Back,CB,True,
+Caleb Yirenkyi,Ghana,https://www.transfermarkt.com/caleb-yirenkyi/profil/spieler/1240763,Central Midfield,CM,True,
+Jonas Adjetey,Ghana,https://www.transfermarkt.com/jonas-adjetey/profil/spieler/734676,Centre-Back,CB,True,Centre
+Thomas Partey,Ghana,https://www.transfermarkt.com/thomas-partey/profil/spieler/230784,Defensive Midfield,DM,True,
+Thomas Partey,Ghana,https://www.transfermarkt.com/thomas-partey/profil/spieler/230784,Central Midfield,CM,False,
+Abdul Mumin,Ghana,https://www.transfermarkt.com/abdul-mumin/profil/spieler/451801,Centre-Back,CB,True,Centre
+Abdul Fatawu,Ghana,https://www.transfermarkt.com/abdul-fatawu/profil/spieler/864121,Left Winger,LW,True,
+Kwasi Sibo,Ghana,https://www.transfermarkt.com/kwasi-sibo/profil/spieler/538006,Central Midfield,CM,True,
+Jordan Ayew,Ghana,https://www.transfermarkt.com/jordan-ayew/profil/spieler/108354,Left Winger,LW,True,
+Jordan Ayew,Ghana,https://www.transfermarkt.com/jordan-ayew/profil/spieler/108354,Centre-Forward,CF,False,
+Brandon Thomas-Asante,Ghana,https://www.transfermarkt.com/brandon-thomas-asante/profil/spieler/451747,Centre-Forward,CF,True,Centre
+Antoine Semenyo,Ghana,https://www.transfermarkt.com/antoine-semenyo/profil/spieler/583255,Left Winger,LW,True,
+Antoine Semenyo,Ghana,https://www.transfermarkt.com/antoine-semenyo/profil/spieler/583255,Central Midfield,CM,False,
+Joseph Anang,Ghana,https://www.transfermarkt.com/joseph-anang/profil/spieler/576099,Goalkeeper,GK,True,
+Christopher Bonsu Baah,Ghana,https://www.transfermarkt.com/christopher-bonsu-baah/profil/spieler/1119447,Centre-Forward,CF,True,
+Gideon Mensah,Ghana,https://www.transfermarkt.com/gideon-mensah/profil/spieler/397171,Left-Back,LB,True,
+Elisha Owusu,Ghana,https://www.transfermarkt.com/elisha-owusu/profil/spieler/395695,Central Midfield,CM,True,
+Benjamin Asare,Ghana,https://www.transfermarkt.com/benjamin-asare/profil/spieler/837368,Goalkeeper,GK,True,
+Abdul Rahman Baba,Ghana,https://www.transfermarkt.com/abdul-rahman-baba/profil/spieler/224884,Left-Back,LB,True,Left
+Jerome Opoku,Ghana,https://www.transfermarkt.com/jerome-opoku/profil/spieler/408563,Centre-Back,CB,True,Centre
+Iñaki Williams,Ghana,https://www.transfermarkt.com/inaki-williams/profil/spieler/255508,Centre-Forward,CF,True,
+Augustine Boakye,Ghana,https://www.transfermarkt.com/augustine-boakye/profil/spieler/579263,Central Midfield,CM,True,
+Kojo Peprah Oppong,Ghana,https://www.transfermarkt.com/kojo-peprah-oppong/profil/spieler/1113451,Centre-Back,CB,True,
+Kamaldeen Sulemana,Ghana,https://www.transfermarkt.com/kamaldeen-sulemana/profil/spieler/746695,Left Winger,LW,True,Left
+Kamaldeen Sulemana,Ghana,https://www.transfermarkt.com/kamaldeen-sulemana/profil/spieler/746695,Centre-Forward,CF,False,
+Derrick Luckassen,Ghana,https://www.transfermarkt.com/derrick-luckassen/profil/spieler/241457,Centre-Back,CB,True,Centre
+Ernest Nuamah,Ghana,https://www.transfermarkt.com/ernest-nuamah/profil/spieler/955070,Left Winger,LW,True,
+Prince Kwabena Adu,Ghana,https://www.transfermarkt.com/prince-adu/profil/spieler/734799,Centre-Forward,CF,True,
+Marvin Senaya,Ghana,https://www.transfermarkt.com/marvin-senaya/profil/spieler/830890,Right-Back,RB,True,Right
+Luis Mejía,Panama,https://www.transfermarkt.com/luis-mejia/profil/spieler/76715,Goalkeeper,GK,True,
+César Blackman,Panama,https://www.transfermarkt.com/cesar-blackman/profil/spieler/440383,Right-Back,RB,True,Right
+José Córdoba,Panama,https://www.transfermarkt.com/jose-cordoba/profil/spieler/698415,Centre-Back,CB,True,
+Fidel Escobar,Panama,https://www.transfermarkt.com/fidel-escobar/profil/spieler/345716,Centre-Back,CB,True,Centre
+Edgardo Fariña,Panama,https://www.transfermarkt.com/edgardo-farina/profil/spieler/923177,Centre-Back,CB,True,Centre
+Cristian Martínez,Panama,https://www.transfermarkt.com/cristian-martinez/profil/spieler/419247,Left Midfield,LM,True,Left
+Cristian Martínez,Panama,https://www.transfermarkt.com/cristian-martinez/profil/spieler/419247,Central Midfield,CM,False,
+Cristian Martínez,Panama,https://www.transfermarkt.com/cristian-martinez/profil/spieler/419247,Centre-Forward,CF,False,
+Cristian Martínez,Panama,https://www.transfermarkt.com/cristian-martinez/profil/spieler/419247,Left Winger,LW,False,
+José Luis Rodríguez,Panama,https://www.transfermarkt.com/jose-luis-rodriguez/profil/spieler/425028,Left Winger,LW,True,Left
+Adalberto Carrasquilla,Panama,https://www.transfermarkt.com/adalberto-carrasquilla/profil/spieler/375300,Central Midfield,CM,True,
+Tomás Rodríguez,Panama,https://www.transfermarkt.com/tomas-rodriguez/profil/spieler/569205,Centre-Forward,CF,True,
+Ismael Díaz,Panama,https://www.transfermarkt.com/ismael-diaz/profil/spieler/243298,Left Winger,LW,True,
+Yoel Bárcenas,Panama,https://www.transfermarkt.com/yoel-barcenas/profil/spieler/283473,Left Winger,LW,True,
+César Samudio,Panama,https://www.transfermarkt.com/cesar-samudio/profil/spieler/865550,Goalkeeper,GK,True,
+Jiovany Ramos,Panama,https://www.transfermarkt.com/jiovany-ramos/profil/spieler/403809,Centre-Back,CB,True,Centre
+Carlos Harvey,Panama,https://www.transfermarkt.com/carlos-harvey/profil/spieler/628806,Defensive Midfield,DM,True,
+Carlos Harvey,Panama,https://www.transfermarkt.com/carlos-harvey/profil/spieler/628806,Central Midfield,CM,False,
+Eric Davis,Panama,https://www.transfermarkt.com/eric-davis/profil/spieler/121791,Left-Back,LB,True,
+Andrés Andrade,Panama,https://www.transfermarkt.com/andres-andrade/profil/spieler/403808,Central Midfield,CM,True,
+Andrés Andrade,Panama,https://www.transfermarkt.com/andres-andrade/profil/spieler/403808,Left-Back,LB,False,Left
+José Fajardo,Panama,https://www.transfermarkt.com/jose-fajardo/profil/spieler/546803,Centre-Forward,CF,True,
+Cecilio Waterman,Panama,https://www.transfermarkt.com/cecilio-waterman/profil/spieler/177064,Centre-Forward,CF,True,
+Alberto Quintero,Panama,https://www.transfermarkt.com/alberto-quintero/profil/spieler/126019,Right Winger,RW,True,
+Aníbal Godoy,Panama,https://www.transfermarkt.com/anibal-godoy/profil/spieler/161671,Defensive Midfield,DM,True,
+Aníbal Godoy,Panama,https://www.transfermarkt.com/anibal-godoy/profil/spieler/161671,Central Midfield,CM,False,
+César Yanis,Panama,https://www.transfermarkt.com/cesar-yanis/profil/spieler/741098,Left Winger,LW,True,Left
+Orlando Mosquera,Panama,https://www.transfermarkt.com/orlando-mosquera/profil/spieler/402979,Goalkeeper,GK,True,
+Michael Amir Murillo,Panama,https://www.transfermarkt.com/amir-murillo/profil/spieler/354482,Right-Back,RB,True,Right
+Azarias Londoño,Panama,https://www.transfermarkt.com/azarias-londono/profil/spieler/860998,Centre-Forward,CF,True,
+Roderick Miller,Panama,https://www.transfermarkt.com/roderick-miller/profil/spieler/157154,Centre-Back,CB,True,
+Jorge Gutiérrez,Panama,https://www.transfermarkt.com/jorge-gutierrez/profil/spieler/443379,Left-Back,LB,True,

@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+
+# Data files (too large, sensitive)
+data/statsbomb_cache/
+data/tm_pos_cache.json
+data/wiki_pos_cache.json
+
+# Output cards
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Credentials
+*.env
+.env
+data/tm_cache.json
+src/debug_*.py
+src/test_*.py

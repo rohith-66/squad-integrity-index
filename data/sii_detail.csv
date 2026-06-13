@@ -1,0 +1,417 @@
+team,pos_code,starter_name,starter_value,backup_name,backup_value,backup2_name,backup2_value,depth_gap,depth_gap_pct,weight
+Algeria,AM,Ibrahim Maza,45000000.0,Farès Chaïbi,15000000.0,Houssem Aouar,8000000.0,30000000.0,0.666667,0.7
+Algeria,CB,Ramy Bensebaini,7000000.0,Samir Chergui,3000000.0,Zineddine Belaïd,1800000.0,4000000.0,0.571429,0.9
+Algeria,CF,Amine Gouiri,28000000.0,Mohamed Amoura,20000000.0,Nadhir Benbouali,1200000.0,8000000.0,0.285714,0.9
+Algeria,CM,Hicham Boudaoui,12000000.0,,,,,12000000.0,1.0,0.8
+Algeria,DM,Ramiz Zerrouki,6500000.0,Nabil Bentaleb,4500000.0,,,2000000.0,0.307692,0.9
+Algeria,GK,Luca Zidane,1000000.0,Oussama Benbot,850000.0,Melvin Mastil,250000.0,150000.0,0.15,1.0
+Algeria,LB,Rayan Aït-Nouri,40000000.0,Jaouen Hadjam,7000000.0,,,33000000.0,0.825,0.8
+Algeria,LW,Adil Boulbina,3000000.0,,,,,3000000.0,1.0,0.7
+Algeria,RB,Rafik Belghali,7000000.0,,,,,7000000.0,1.0,0.8
+Algeria,RW,Anis Hadj Moussa,23000000.0,Farès Ghedjemis,7500000.0,Riyad Mahrez,5000000.0,15500000.0,0.673913,0.7
+Argentina,AM,Nico Paz,80000000.0,Giovani Lo Celso,8000000.0,,,72000000.0,0.9,0.7
+Argentina,CB,Cristian Romero,45000000.0,Lisandro Martínez,40000000.0,Leonardo Balerdi,18000000.0,5000000.0,0.111111,0.9
+Argentina,CF,Julián Alvarez,100000000.0,Lautaro Martínez,85000000.0,José Manuel López,25000000.0,15000000.0,0.15,0.9
+Argentina,CM,Enzo Fernández,90000000.0,Alexis Mac Allister,70000000.0,Valentín Barco,40000000.0,20000000.0,0.222222,0.8
+Argentina,DM,Nicolás González,40000000.0,Leandro Paredes,5000000.0,,,35000000.0,0.875,0.9
+Argentina,GK,Gerónimo Rulli,6000000.0,Juan Musso,3000000.0,,,3000000.0,0.5,1.0
+Argentina,LB,Nicolás Tagliafico,4000000.0,,,,,4000000.0,1.0,0.8
+Argentina,LW,Thiago Almada,15000000.0,,,,,15000000.0,1.0,0.7
+Argentina,RB,Nahuel Molina,15000000.0,Gonzalo Montiel,4500000.0,,,10500000.0,0.7,0.8
+Argentina,RW,Giuliano Simeone,40000000.0,Lionel Messi,15000000.0,,,25000000.0,0.625,0.7
+Australia,AM,Cristian Volpato,10000000.0,,,,,10000000.0,1.0,0.7
+Australia,CB,Alessandro Circati,12000000.0,Lucas Herrington,4500000.0,Harry Souttar,3500000.0,7500000.0,0.625,0.9
+Australia,CF,Mohamed Touré,8000000.0,Tete Yengi,450000.0,,,7550000.0,0.94375,0.9
+Australia,CM,Cammy Devlin,2000000.0,Connor Metcalfe,1500000.0,Jackson Irvine,1000000.0,500000.0,0.25,0.8
+Australia,DM,Aiden O'Neill,3000000.0,Kai Trewin,1800000.0,Paul Okon-Engstler,1200000.0,1200000.0,0.4,0.9
+Australia,GK,Mathew Ryan,1800000.0,Patrick Beach,1000000.0,Paul Izzo,500000.0,800000.0,0.444444,1.0
+Australia,LB,Jordan Bos,12000000.0,Aziz Behich,250000.0,,,11750000.0,0.979167,0.8
+Australia,LW,Nishan Velupillay,650000.0,Awer Mabil,500000.0,Mathew Leckie,300000.0,150000.0,0.230769,0.7
+Australia,RB,Jacob Italiano,600000.0,Jason Geria,350000.0,,,250000.0,0.416667,0.8
+Australia,RW,Nestory Irankunda,8000000.0,,,,,8000000.0,1.0,0.7
+Austria,AM,Romano Schmid,15000000.0,,,,,15000000.0,1.0,0.7
+Austria,CB,David Affengruber,20000000.0,Kevin Danso,20000000.0,Philipp Lienhart,10000000.0,0.0,0.0,0.9
+Austria,CF,Saša Kalajdžić,4000000.0,Marko Arnautović,2000000.0,Michael Gregoritsch,1500000.0,2000000.0,0.5,0.9
+Austria,CM,Paul Wanner,22000000.0,Carney Chukwuemeka,20000000.0,Xaver Schlager,10000000.0,2000000.0,0.090909,0.8
+Austria,DM,Nicolas Seiwald,25000000.0,Florian Grillitsch,2500000.0,,,22500000.0,0.9,0.9
+Austria,GK,Florian Wiegele,2200000.0,Patrick Pentz,2200000.0,Alexander Schlager,2000000.0,0.0,0.0,1.0
+Austria,LB,Phillipp Mwene,1500000.0,,,,,1500000.0,1.0,0.8
+Austria,LM,Alexander Prass,9000000.0,,,,,9000000.0,1.0,0.6
+Austria,RB,Konrad Laimer,32000000.0,,,,,32000000.0,1.0,0.8
+Austria,RW,Patrick Wimmer,12000000.0,,,,,12000000.0,1.0,0.7
+Belgium,AM,Charles De Ketelaere,30000000.0,Kevin De Bruyne,8000000.0,Hans Vanaken,5000000.0,22000000.0,0.733333,0.7
+Belgium,CB,Zeno Debast,28000000.0,Nathan Ngoy,25000000.0,Koni De Winter,23000000.0,3000000.0,0.107143,0.9
+Belgium,CF,Romelu Lukaku,6000000.0,,,,,6000000.0,1.0,0.9
+Belgium,CM,Youri Tielemans,30000000.0,,,,,30000000.0,1.0,0.8
+Belgium,DM,Amadou Onana,45000000.0,Nicolas Raskin,12000000.0,Axel Witsel,1200000.0,33000000.0,0.733333,0.9
+Belgium,GK,Senne Lammens,35000000.0,Mike Penders,25000000.0,Thibaut Courtois,15000000.0,10000000.0,0.285714,1.0
+Belgium,LB,Maxim De Cuyper,22000000.0,Joaquin Seys,20000000.0,,,2000000.0,0.090909,0.8
+Belgium,LM,Diego Moreira,25000000.0,,,,,25000000.0,1.0,0.6
+Belgium,LW,Jérémy Doku,75000000.0,Leandro Trossard,18000000.0,,,57000000.0,0.76,0.7
+Belgium,RB,Timothy Castagne,8000000.0,Thomas Meunier,1500000.0,,,6500000.0,0.8125,0.8
+Belgium,RM,Alexis Saelemaekers,20000000.0,,,,,20000000.0,1.0,0.6
+Belgium,RW,Dodi Lukébakio,15000000.0,,,,,15000000.0,1.0,0.7
+Bosnia and Herzegovina,AM,Ermin Mahmić,5000000.0,,,,,5000000.0,1.0,0.7
+Bosnia and Herzegovina,CB,Tarik Muharemović,25000000.0,Nidal Čelik,7000000.0,Sead Kolašina,4000000.0,18000000.0,0.72,0.9
+Bosnia and Herzegovina,CF,Ermedin Demirović,22000000.0,Haris Tabaković,3500000.0,Jovo Lukić,2200000.0,18500000.0,0.840909,0.9
+Bosnia and Herzegovina,CM,Benjamin Tahirović,4500000.0,Armin Gigović,2500000.0,Ivan Bašić,1500000.0,2000000.0,0.444444,0.8
+Bosnia and Herzegovina,DM,Amir Hadžiahmetović,4000000.0,Ivan Šunjić,2000000.0,Dženis Burnić,1200000.0,2000000.0,0.5,0.9
+Bosnia and Herzegovina,GK,Nikola Vasilj,4500000.0,Martin Zlomislić,2000000.0,Mladen Jurkas,700000.0,2500000.0,0.555556,1.0
+Bosnia and Herzegovina,LW,Kerim Alajbegović,22000000.0,,,,,22000000.0,1.0,0.7
+Bosnia and Herzegovina,RB,Amar Dedić,16000000.0,,,,,16000000.0,1.0,0.8
+Bosnia and Herzegovina,RM,Amar Memić,4500000.0,,,,,4500000.0,1.0,0.6
+Bosnia and Herzegovina,RW,Esmir Bajraktarević,8000000.0,,,,,8000000.0,1.0,0.7
+Brazil,AM,Lucas Paquetá,32000000.0,Neymar,8000000.0,,,24000000.0,0.75,0.7
+Brazil,CB,Gabriel Magalhães,75000000.0,Bremer,35000000.0,Marquinhos,28000000.0,40000000.0,0.533333,0.9
+Brazil,CF,Igor Thiago,65000000.0,Endrick,40000000.0,,,25000000.0,0.384615,0.9
+Brazil,CM,Bruno Guimarães,70000000.0,Danilo Santos,32000000.0,,,38000000.0,0.542857,0.8
+Brazil,DM,Fabinho,12000000.0,Casemiro,6000000.0,,,6000000.0,0.5,0.9
+Brazil,GK,Alisson,15000000.0,Ederson,10000000.0,Weverton,700000.0,5000000.0,0.333333,1.0
+Brazil,LB,Douglas Santos,7500000.0,Alex Sandro,1000000.0,,,6500000.0,0.866667,0.8
+Brazil,LW,Vinícius Júnior,140000000.0,Matheus Cunha,75000000.0,Raphinha,70000000.0,65000000.0,0.464286,0.7
+Brazil,RB,Wesley,40000000.0,,,,,40000000.0,1.0,0.8
+Brazil,RW,Rayan,60000000.0,Luiz Henrique,24000000.0,,,36000000.0,0.6,0.7
+Canada,CB,Moïse Bombito,7000000.0,Alfie Jones,6000000.0,Derek Cornelius,2500000.0,1000000.0,0.142857,0.9
+Canada,CF,Jonathan David,30000000.0,Promise David,17000000.0,Tani Oluwaseyi,7000000.0,13000000.0,0.433333,0.9
+Canada,CM,Ismaël Koné,25000000.0,Nathan Saliba,7500000.0,Stephen Eustáquio,6000000.0,17500000.0,0.7,0.8
+Canada,DM,Niko Sigur,4000000.0,,,,,4000000.0,1.0,0.9
+Canada,GK,Dayne St. Clair,3500000.0,Maxime Crépeau,1800000.0,Owen Goodman,550000.0,1700000.0,0.485714,1.0
+Canada,LB,Alphonso Davies,40000000.0,,,,,40000000.0,1.0,0.8
+Canada,LM,Ali Ahmed,5000000.0,,,,,5000000.0,1.0,0.6
+Canada,LW,Liam Millar,3000000.0,Jacob Shaffelburg,2500000.0,,,500000.0,0.166667,0.7
+Canada,RB,Alistair Johnston,8000000.0,Richie Laryea,1000000.0,,,7000000.0,0.875,0.8
+Canada,RW,Tajon Buchanan,12000000.0,,,,,12000000.0,1.0,0.7
+Cape Verde,CB,Logan Costa,15000000.0,Diney,900000.0,Kelvin Pires,400000.0,14100000.0,0.94,0.9
+Cape Verde,CF,Gilson Benchimol,1200000.0,Dailon Livramento,800000.0,Nuno da Costa,400000.0,400000.0,0.333333,0.9
+Cape Verde,CM,Deroy Duarte,1800000.0,Jamiro Monteiro,650000.0,Yannick Semedo,250000.0,1150000.0,0.638889,0.8
+Cape Verde,DM,Kevin Pina,5000000.0,João Paulo,4500000.0,Laros Duarte,1000000.0,500000.0,0.1,0.9
+Cape Verde,GK,CJ dos Santos,1000000.0,Márcio Rosa,350000.0,Vozinha,50000.0,650000.0,0.65,1.0
+Cape Verde,LB,Sidny Lopes Cabral,4000000.0,,,,,4000000.0,1.0,0.8
+Cape Verde,LW,Hélio Varela,2500000.0,Jovane Cabral,1000000.0,Willy Semedo,1000000.0,1500000.0,0.6,0.7
+Cape Verde,RB,Wagner Pina,11000000.0,Steven Moreira,1500000.0,,,9500000.0,0.863636,0.8
+Cape Verde,RW,Telmo Arcanjo,3000000.0,Garry Rodrigues,300000.0,,,2700000.0,0.9,0.7
+Colombia,AM,Jorge Carrascal,13000000.0,Juan Fernando Quintero,1800000.0,James Rodríguez,1500000.0,11200000.0,0.861538,0.7
+Colombia,CB,Jhon Lucumí,22000000.0,Davinson Sánchez,16000000.0,Willer Ditta,5500000.0,6000000.0,0.272727,0.9
+Colombia,CF,Luis Suárez,30000000.0,Cucho Hernández,18000000.0,Jhon Córdoba,10000000.0,12000000.0,0.4,0.9
+Colombia,CM,Gustavo Puerta,10000000.0,Juan Portilla,5000000.0,,,5000000.0,0.5,0.8
+Colombia,DM,Richard Ríos,25000000.0,Jefferson Lerma,6000000.0,Kevin Castaño,5000000.0,19000000.0,0.76,0.9
+Colombia,GK,Álvaro Montero,2500000.0,Camilo Vargas,450000.0,David Ospina,100000.0,2050000.0,0.82,1.0
+Colombia,LB,Deiver Machado,1800000.0,Johan Mojica,1500000.0,,,300000.0,0.166667,0.8
+Colombia,LW,Luis Díaz,70000000.0,Andrés Gómez,11000000.0,Jaminton Campaz,5500000.0,59000000.0,0.842857,0.7
+Colombia,RB,Daniel Muñoz,22000000.0,Santiago Arias,1200000.0,,,20800000.0,0.945455,0.8
+Colombia,RW,Jhon Arias,15000000.0,,,,,15000000.0,1.0,0.7
+Croatia,AM,Martin Baturina,30000000.0,Nikola Vlašić,10000000.0,Toni Fruk,9000000.0,20000000.0,0.666667,0.7
+Croatia,CB,Joško Gvardiol,70000000.0,Luka Vušković,60000000.0,Josip Šutalo,12000000.0,10000000.0,0.142857,0.9
+Croatia,CF,Igor Matanović,22000000.0,Petar Musa,12000000.0,Ante Budimir,2800000.0,10000000.0,0.454545,0.9
+Croatia,CM,Petar Sučić,40000000.0,Mateo Kovačić,10000000.0,Luka Sučić,10000000.0,30000000.0,0.75,0.8
+Croatia,DM,Nikola Moro,7000000.0,Kristijan Jakić,6000000.0,,,1000000.0,0.142857,0.9
+Croatia,GK,Dominik Kotarski,5000000.0,Ivor Pandur,4500000.0,Dominik Livaković,4000000.0,500000.0,0.1,1.0
+Croatia,LW,Ivan Perišić,1200000.0,,,,,1200000.0,1.0,0.7
+Croatia,RB,Josip Stanišić,40000000.0,,,,,40000000.0,1.0,0.8
+Croatia,RW,Marco Pašalić,6500000.0,,,,,6500000.0,1.0,0.7
+Curaçao,AM,Tahith Chong,3500000.0,,,,,3500000.0,1.0,0.7
+Curaçao,CB,Armando Obispo,4000000.0,Riechedly Bazoer,1500000.0,Deveron Fonville,1500000.0,2500000.0,0.625,0.9
+Curaçao,CF,Gervane Kastaneer,225000.0,Jürgen Locadia,200000.0,,,25000.0,0.111111,0.9
+Curaçao,CM,Juninho Bacuna,1700000.0,Leandro Bacuna,250000.0,,,1450000.0,0.852941,0.8
+Curaçao,DM,Kevin Felida,400000.0,Godfried Roemeratoe,350000.0,,,50000.0,0.125,0.9
+Curaçao,GK,Eloy Room,150000.0,Trevor Doornbusch,50000.0,Tyrick Bodak,25000.0,100000.0,0.666667,1.0
+Curaçao,LB,Sherel Floranus,800000.0,,,,,800000.0,1.0,0.8
+Curaçao,LW,Jearl Margaritha,1000000.0,Jeremy Antonisse,800000.0,Kenji Gorré,600000.0,200000.0,0.2,0.7
+Curaçao,RB,Shurandy Sambo,1300000.0,Joshua Brenet,1000000.0,Livano Comenencia,500000.0,300000.0,0.230769,0.8
+Curaçao,RM,Tyrese Noslin,750000.0,,,,,750000.0,1.0,0.6
+Curaçao,RW,Sontje Hansen,3500000.0,Ar'jany Martha,700000.0,Brandley Kuwas,250000.0,2800000.0,0.8,0.7
+Czech Republic,AM,Pavel Šul,20000000.0,Denis Višinský,3000000.0,,,17000000.0,0.85,0.7
+Czech Republic,CB,Ladislav Krejčí,22000000.0,Robin Hranáč,10000000.0,Štěpán Chaloupek,10000000.0,12000000.0,0.545455,0.9
+Czech Republic,CF,Patrik Schick,18000000.0,Adam Hložek,10000000.0,Mojmír Chytil,4000000.0,8000000.0,0.444444,0.9
+Czech Republic,CM,Michal Sadílek,8000000.0,Lukáš Červ,6000000.0,Hugo Sochůrek,3500000.0,2000000.0,0.25,0.8
+Czech Republic,DM,Tomáš Souček,10000000.0,,,,,10000000.0,1.0,0.9
+Czech Republic,GK,Lukáš Horníček,18000000.0,Matěj Kovář,8000000.0,Jindřich Staněk,2000000.0,10000000.0,0.555556,1.0
+Czech Republic,LB,David Jurásek,5000000.0,,,,,5000000.0,1.0,0.8
+Czech Republic,LW,Lukáš Provod,8000000.0,,,,,8000000.0,1.0,0.7
+Czech Republic,RB,Vladimír Coufal,2500000.0,,,,,2500000.0,1.0,0.8
+Czech Republic,RM,David Douděra,3500000.0,,,,,3500000.0,1.0,0.6
+DR Congo,AM,Meschak Elia,1500000.0,Gaël Kakuta,250000.0,,,1250000.0,0.833333,0.7
+DR Congo,CB,Axel Tuanzebe,5000000.0,Steve Kapuadi,2500000.0,Chancel Mbemba,2000000.0,2500000.0,0.5,0.9
+DR Congo,CF,Yoane Wissa,25000000.0,Simon Banza,10000000.0,Fiston Mayele,1800000.0,15000000.0,0.6,0.9
+DR Congo,CM,Noah Sadiki,35000000.0,Edo Kayembe,4000000.0,Samuel Moutoussamy,1200000.0,31000000.0,0.885714,0.8
+DR Congo,DM,Ngal'ayel Mukau,15000000.0,Charles Pickel,2500000.0,,,12500000.0,0.833333,0.9
+DR Congo,GK,Matthieu Epolo,8000000.0,Timothy Fayulu,800000.0,Lionel Mpasi,400000.0,7200000.0,0.9,1.0
+DR Congo,LB,Joris Kayembe,2000000.0,Arthur Masuaku,2000000.0,,,0.0,0.0,0.8
+DR Congo,LW,Nathanaël Mbuku,2000000.0,Brian Cipenga,2000000.0,,,0.0,0.0,0.7
+DR Congo,RB,Aaron Wan-Bissaka,15000000.0,Gédéon Kalulu,1000000.0,,,14000000.0,0.933333,0.8
+DR Congo,RW,Théo Bongonda,3000000.0,,,,,3000000.0,1.0,0.7
+Ecuador,AM,Kendry Páez,8000000.0,Pedro Vite,6000000.0,,,2000000.0,0.25,0.7
+Ecuador,CB,Willian Pacho,80000000.0,Piero Hincapié,50000000.0,Joel Ordóñez,33000000.0,30000000.0,0.375,0.9
+Ecuador,CF,Jeremy Arévalo,7000000.0,Kevin Rodríguez,6000000.0,Jordy Caicedo,2000000.0,1000000.0,0.142857,0.9
+Ecuador,CM,Denil Castillo,7000000.0,Alan Franco,4500000.0,,,2500000.0,0.357143,0.8
+Ecuador,DM,Moisés Caicedo,100000000.0,Jordy Alcívar,2000000.0,,,98000000.0,0.98,0.9
+Ecuador,GK,Gonzalo Valle,1800000.0,Moisés Ramírez,800000.0,Hernán Galíndez,300000.0,1000000.0,0.555556,1.0
+Ecuador,LB,Pervis Estupiñán,12000000.0,Yaimar Medina,4000000.0,,,8000000.0,0.666667,0.8
+Ecuador,LW,Nilson Angulo,17000000.0,,,,,17000000.0,1.0,0.7
+Ecuador,RB,Ángelo Preciado,3500000.0,,,,,3500000.0,1.0,0.8
+Ecuador,RW,Gonzalo Plata,9000000.0,Alan Minda,3000000.0,Anthony Valencia,1800000.0,6000000.0,0.666667,0.7
+Ecuador,SS,John Yeboah,5500000.0,,,,,5500000.0,1.0,0.7
+England,AM,Jude Bellingham,130000000.0,Morgan Rogers,90000000.0,Eberechi Eze,65000000.0,40000000.0,0.307692,0.7
+England,CB,Marc Guéhi,70000000.0,Jarell Quansah,45000000.0,Ezri Konsa,40000000.0,25000000.0,0.357143,0.9
+England,CF,Harry Kane,60000000.0,Ollie Watkins,25000000.0,Ivan Toney,20000000.0,35000000.0,0.583333,0.9
+England,CM,Declan Rice,120000000.0,Elliot Anderson,75000000.0,Kobbie Mainoo,70000000.0,45000000.0,0.375,0.8
+England,DM,Jordan Henderson,1200000.0,,,,,1200000.0,1.0,0.9
+England,GK,Dean Henderson,28000000.0,James Trafford,25000000.0,Jordan Pickford,13000000.0,3000000.0,0.107143,1.0
+England,LB,Nico O'Reilly,70000000.0,Djed Spence,30000000.0,,,40000000.0,0.571429,0.8
+England,LW,Anthony Gordon,65000000.0,Marcus Rashford,40000000.0,,,25000000.0,0.384615,0.7
+England,RB,Reece James,60000000.0,Tino Livramento,45000000.0,,,15000000.0,0.25,0.8
+England,RW,Bukayo Saka,110000000.0,Noni Madueke,50000000.0,,,60000000.0,0.545455,0.7
+France,AM,Rayan Cherki,90000000.0,,,,,90000000.0,1.0,0.7
+France,CB,William Saliba,100000000.0,Dayot Upamecano,70000000.0,Maxence Lacroix,50000000.0,30000000.0,0.3,0.9
+France,CF,Kylian Mbappé,180000000.0,Ousmane Dembélé,100000000.0,Marcus Thuram,50000000.0,80000000.0,0.444444,0.9
+France,CM,Manu Koné,50000000.0,Adrien Rabiot,18000000.0,,,32000000.0,0.64,0.8
+France,DM,Aurélien Tchouaméni,70000000.0,N'Golo Kanté,4000000.0,,,66000000.0,0.942857,0.9
+France,GK,Robin Risser,30000000.0,Mike Maignan,20000000.0,Brice Samba,7000000.0,10000000.0,0.333333,1.0
+France,LB,Théo Hernandez,20000000.0,Lucas Hernandez,18000000.0,Lucas Digne,6000000.0,2000000.0,0.1,0.8
+France,LW,Bradley Barcola,70000000.0,,,,,70000000.0,1.0,0.7
+France,RB,Jules Koundé,60000000.0,Malo Gusto,35000000.0,,,25000000.0,0.416667,0.8
+France,RW,Michael Olise,150000000.0,Désiré Doué,120000000.0,Maghnes Akliouche,50000000.0,30000000.0,0.2,0.7
+Germany,AM,Jamal Musiala,100000000.0,Florian Wirtz,100000000.0,,,0.0,0.0,0.7
+Germany,CB,Nico Schlotterbeck,55000000.0,Malick Thiaw,45000000.0,Jonathan Tah,28000000.0,10000000.0,0.181818,0.9
+Germany,CF,Kai Havertz,55000000.0,Nick Woltemade,55000000.0,Maximilian Beier,40000000.0,0.0,0.0,0.9
+Germany,CM,Felix Nmecha,50000000.0,Assan Ouédraogo,28000000.0,Nadiem Amiri,17000000.0,22000000.0,0.44,0.8
+Germany,DM,Aleksandar Pavlović,90000000.0,Angelo Stiller,45000000.0,Joshua Kimmich,35000000.0,45000000.0,0.5,0.9
+Germany,GK,Alexander Nübel,12000000.0,Manuel Neuer,4000000.0,Oliver Baumann,2500000.0,8000000.0,0.666667,1.0
+Germany,LB,Nathaniel Brown,40000000.0,David Raum,25000000.0,,,15000000.0,0.375,0.8
+Germany,RW,Jamie Leweling,40000000.0,Leroy Sané,20000000.0,,,20000000.0,0.5,0.7
+Ghana,AM,Augustine Boakye,6000000.0,,,,,6000000.0,1.0,0.7
+Ghana,CB,Kojo Peprah Oppong,10000000.0,Alidu Seidu,6000000.0,Jonas Adjetey,6000000.0,4000000.0,0.4,0.9
+Ghana,CF,Brandon Thomas-Asante,16000000.0,Prince Kwabena Adu,3000000.0,Jordan Ayew,1000000.0,13000000.0,0.8125,0.9
+Ghana,CM,Caleb Yirenkyi,10000000.0,Kwasi Sibo,1400000.0,,,8600000.0,0.86,0.8
+Ghana,DM,Elisha Owusu,4000000.0,Thomas Partey,2000000.0,,,2000000.0,0.5,0.9
+Ghana,GK,Lawrence Ati-Zigi,1500000.0,Joseph Anang,350000.0,Benjamin Asare,100000.0,1150000.0,0.766667,1.0
+Ghana,LB,Gideon Mensah,4000000.0,Abdul Rahman Baba,2000000.0,,,2000000.0,0.5,0.8
+Ghana,LW,Kamaldeen Sulemana,17000000.0,Christopher Bonsu Baah,14000000.0,,,3000000.0,0.176471,0.7
+Ghana,RB,Marvin Senaya,3000000.0,,,,,3000000.0,1.0,0.8
+Ghana,RW,Antoine Semenyo,80000000.0,Abdul Fatawu,20000000.0,Ernest Nuamah,10000000.0,60000000.0,0.75,0.7
+Haiti,CB,Hannes Delcroix,2000000.0,Jean-Kévin Duverne,2000000.0,Ricardo Adé,300000.0,0.0,0.0,0.9
+Haiti,CF,Wilson Isidor,18000000.0,Lenny Joseph,2000000.0,Frantzdy Pierrot,1500000.0,16000000.0,0.888889,0.9
+Haiti,CM,Jean-Ricner Bellegarde,16000000.0,,,,,16000000.0,1.0,0.8
+Haiti,DM,Danley Jean Jacques,3000000.0,Leverton Pierre,200000.0,Dominique Simon,200000.0,2800000.0,0.933333,0.9
+Haiti,GK,Alexandre Pierre,700000.0,Johny Placide,150000.0,Josué Duverger,50000.0,550000.0,0.785714,1.0
+Haiti,LB,Martin Expérience,350000.0,Duke Lacroix,125000.0,,,225000.0,0.642857,0.8
+Haiti,LW,Derrick Etienne Jr.,800000.0,Ruben Providence,300000.0,,,500000.0,0.625,0.7
+Haiti,RB,Carlens Arcus,1800000.0,Wilguens Paugain,800000.0,,,1000000.0,0.555556,0.8
+Haiti,RW,Josué Casimir,3000000.0,Louicius Deedson,1200000.0,,,1800000.0,0.6,0.7
+Iraq,AM,Ibrahim Bayesh,800000.0,,,,,800000.0,1.0,0.7
+Iraq,CB,Manaf Younis,300000.0,,,,,300000.0,1.0,0.9
+Iraq,CF,Ali Al-Hamadi,1500000.0,Mohanad Ali,1200000.0,Aymen Hussein,400000.0,300000.0,0.2,0.9
+Iraq,CM,Aimar Sher,1500000.0,Zidane Iqbal,1000000.0,Kevin Yakob,850000.0,500000.0,0.333333,0.8
+Iraq,DM,Amir Al-Ammari,1000000.0,Zaid Ismail,500000.0,,,500000.0,0.5,0.9
+Iraq,GK,Ahmed Basil,450000.0,Jalal Hassan,250000.0,,,200000.0,0.444444,1.0
+Iraq,LB,Merchas Doski,1700000.0,Ahmed Yahya,450000.0,,,1250000.0,0.735294,0.8
+Iraq,LW,Marko Farji,1700000.0,Youssef Amyn,550000.0,Ali Jasim,500000.0,1150000.0,0.676471,0.7
+Iraq,RB,Mustafa Saadoon,350000.0,,,,,350000.0,1.0,0.8
+Iraq,RW,Ahmed Qasem,3500000.0,,,,,3500000.0,1.0,0.7
+Ivory Coast,CB,Ousmane Diomande,42000000.0,Evan Ndicka,35000000.0,Wilfried Singo,23000000.0,7000000.0,0.166667,0.9
+Ivory Coast,CF,Elye Wahi,18000000.0,Oumar Diakité,5000000.0,,,13000000.0,0.722222,0.9
+Ivory Coast,CM,Christ Inao Oulaï,23000000.0,Franck Kessié,12000000.0,Seko Fofana,8000000.0,11000000.0,0.478261,0.8
+Ivory Coast,DM,Ibrahim Sangaré,20000000.0,Jean Michaël Seri,100000.0,,,19900000.0,0.995,0.9
+Ivory Coast,GK,Yahia Fofana,5000000.0,Alban Lafont,3000000.0,Mohamed Koné,2000000.0,2000000.0,0.4,1.0
+Ivory Coast,LB,Christopher Opéri,4000000.0,Ghislain Konan,3000000.0,,,1000000.0,0.25,0.8
+Ivory Coast,LW,Yan Diomande,90000000.0,Bazoumana Touré,40000000.0,Simon Adingra,22000000.0,50000000.0,0.555556,0.7
+Ivory Coast,RB,Guéla Doué,20000000.0,,,,,20000000.0,1.0,0.8
+Ivory Coast,RW,Amad Diallo,45000000.0,Evann Guessand,25000000.0,Nicolas Pépé,6000000.0,20000000.0,0.444444,0.7
+Jordan,CB,Yazan Al-Arab,1000000.0,Abdallah Nasib,400000.0,Husam Abu Dahab,350000.0,600000.0,0.6,0.9
+Jordan,CF,Ali Olwan,800000.0,,,,,800000.0,1.0,0.9
+Jordan,CM,Amer Jamous,500000.0,Noor Al-Rawabdeh,500000.0,Ibrahim Sadeh,500000.0,0.0,0.0,0.8
+Jordan,DM,Nizar Al-Rashdan,600000.0,,,,,600000.0,1.0,0.9
+Jordan,GK,Yazeed Abulaila,300000.0,Abdallah Al-Fakhouri,250000.0,,,50000.0,0.166667,1.0
+Jordan,LB,Mohannad Abu Taha,550000.0,Mohammad Abu Hashish,400000.0,,,150000.0,0.272727,0.8
+Jordan,LW,Mahmoud Al-Mardi,350000.0,,,,,350000.0,1.0,0.7
+Jordan,RB,Anas Badawi,200000.0,Salim Obaid,25000.0,,,175000.0,0.875,0.8
+Jordan,RW,Mohammad Abu Zrayq,700000.0,Ali Azaizeh,325000.0,,,375000.0,0.535714,0.7
+Mexico,AM,Gilberto Mora,10000000.0,Brian Gutiérrez,8000000.0,,,2000000.0,0.2,0.7
+Mexico,CB,Johan Vásquez,12000000.0,César Montes,7500000.0,Luis Romo,3000000.0,4500000.0,0.375,0.9
+Mexico,CF,Santiago Giménez,18000000.0,Armando González,15000000.0,Julián Quiñones,14000000.0,3000000.0,0.166667,0.9
+Mexico,CM,Obed Vargas,10000000.0,Orbelín Pineda,7000000.0,Álvaro Fidalgo,6000000.0,3000000.0,0.3,0.8
+Mexico,DM,Edson Álvarez,15000000.0,Érik Lira,12000000.0,Luis Chávez,6000000.0,3000000.0,0.2,0.9
+Mexico,GK,Raúl Rangel,6500000.0,Carlos Acevedo,2800000.0,Guillermo Ochoa,250000.0,3700000.0,0.569231,1.0
+Mexico,LB,Mateo Chávez,4000000.0,Jesús Gallardo,2800000.0,,,1200000.0,0.3,0.8
+Mexico,LW,Alexis Vega,8000000.0,César Huerta,3500000.0,,,4500000.0,0.5625,0.7
+Mexico,RB,Israel Reyes,6500000.0,Jorge Sánchez,2000000.0,,,4500000.0,0.692308,0.8
+Mexico,RW,Roberto Alvarado,7500000.0,,,,,7500000.0,1.0,0.7
+Morocco,AM,Ismael Saibari,40000000.0,Bilal El Khannouss,35000000.0,,,5000000.0,0.125,0.7
+Morocco,CB,Nayef Aguerd,15000000.0,Chadi Riad,15000000.0,Issa Diop,8000000.0,0.0,0.0,0.9
+Morocco,CF,Ayoub El Kaabi,4500000.0,,,,,4500000.0,1.0,0.9
+Morocco,CM,Ayyoub Bouaddi,50000000.0,Neil El Aynaoui,23000000.0,Samir El Mourabet,22000000.0,27000000.0,0.54,0.8
+Morocco,DM,Sofyan Amrabat,10000000.0,,,,,10000000.0,1.0,0.9
+Morocco,GK,Yassine Bounou,3000000.0,Ahmed Reda Tagnaouti,1000000.0,,,2000000.0,0.666667,1.0
+Morocco,LB,Anass Salah-Eddine,12000000.0,Youssef Belammari,1200000.0,,,10800000.0,0.9,0.8
+Morocco,LW,Abde Ezzalzouli,40000000.0,Soufiane Rahimi,6000000.0,,,34000000.0,0.85,0.7
+Morocco,RB,Achraf Hakimi,80000000.0,Noussair Mazraoui,18000000.0,Zakaria El Ouahdi,17000000.0,62000000.0,0.775,0.8
+Morocco,RW,Brahim Díaz,35000000.0,Chemsdine Talbi,25000000.0,Gessime Yassine,12000000.0,10000000.0,0.285714,0.7
+Netherlands,AM,Justin Kluivert,25000000.0,Guus Til,15000000.0,,,10000000.0,0.4,0.7
+Netherlands,CB,Micky van de Ven,50000000.0,Jan Paul van Hecke,45000000.0,Virgil van Dijk,15000000.0,5000000.0,0.1,0.9
+Netherlands,CF,Donyell Malen,45000000.0,Brian Brobbey,30000000.0,Memphis Depay,7000000.0,15000000.0,0.333333,0.9
+Netherlands,CM,Tijjani Reijnders,50000000.0,Frenkie de Jong,35000000.0,Quinten Timber,25000000.0,15000000.0,0.3,0.8
+Netherlands,DM,Ryan Gravenberch,80000000.0,Teun Koopmeiners,14000000.0,Marten de Roon,3200000.0,66000000.0,0.825,0.9
+Netherlands,GK,Bart Verbruggen,40000000.0,Robin Roefs,28000000.0,Mark Flekken,6000000.0,12000000.0,0.3,1.0
+Netherlands,LB,Jorrel Hato,40000000.0,,,,,40000000.0,1.0,0.8
+Netherlands,LW,Cody Gakpo,60000000.0,Crysencio Summerville,35000000.0,Noa Lang,22000000.0,25000000.0,0.416667,0.7
+Netherlands,RB,Jurriën Timber,70000000.0,Mats Wieffer,25000000.0,Denzel Dumfries,25000000.0,45000000.0,0.642857,0.8
+New Zealand,AM,Callum McCowatt,2500000.0,Sarpreet Singh,500000.0,,,2000000.0,0.8,0.7
+New Zealand,CB,Tyler Bindon,3500000.0,Finn Surman,1800000.0,Nando Pijnaker,400000.0,1700000.0,0.485714,0.9
+New Zealand,CF,Chris Wood,5000000.0,Ben Waine,400000.0,Kosta Barbarouses,300000.0,4600000.0,0.92,0.9
+New Zealand,CM,Marko Stamenić,3000000.0,Lachlan Bayliss,550000.0,Matthew Garbett,450000.0,2450000.0,0.816667,0.8
+New Zealand,DM,Joe Bell,3500000.0,Ryan Thomas,650000.0,Alex Rufer,600000.0,2850000.0,0.814286,0.9
+New Zealand,GK,Max Crocombe,1000000.0,Alex Paulsen,500000.0,Michael Woud,400000.0,500000.0,0.5,1.0
+New Zealand,LB,Liberato Cacace,2500000.0,Ben Old,1800000.0,Francis de Vries,600000.0,700000.0,0.28,0.8
+New Zealand,LW,Jesse Randall,900000.0,,,,,900000.0,1.0,0.7
+New Zealand,RB,Callan Elliot,450000.0,Tim Payne,350000.0,,,100000.0,0.222222,0.8
+New Zealand,RW,Elijah Just,2500000.0,,,,,2500000.0,1.0,0.7
+Norway,AM,Martin Ødegaard,65000000.0,Thelo Aasgaard,2800000.0,,,62200000.0,0.956923,0.7
+Norway,CB,Kristoffer Ajer,18000000.0,Leo Østigård,13000000.0,Torbjørn Heggem,13000000.0,5000000.0,0.277778,0.9
+Norway,CF,Erling Haaland,200000000.0,Jørgen Strand Larsen,40000000.0,Alexander Sørloth,18000000.0,160000000.0,0.8,0.9
+Norway,CM,Fredrik Aursnes,15000000.0,Kristian Thorstvedt,12000000.0,Morten Thorsby,2800000.0,3000000.0,0.2,0.8
+Norway,DM,Sander Berge,25000000.0,Patrick Berg,8000000.0,,,17000000.0,0.68,0.9
+Norway,GK,Sander Tangvik,3000000.0,Egil Selvik,1500000.0,Ørjan Nyland,800000.0,1500000.0,0.5,1.0
+Norway,LB,David Møller Wolfe,8000000.0,Fredrik André Bjørkan,3500000.0,,,4500000.0,0.5625,0.8
+Norway,LW,Antonio Nusa,32000000.0,Andreas Schjelderup,30000000.0,Jens Petter Hauge,12000000.0,2000000.0,0.0625,0.7
+Norway,RB,Julian Ryerson,25000000.0,Marcus Holmgren Pedersen,3500000.0,,,21500000.0,0.86,0.8
+Norway,RW,Oscar Bobb,28000000.0,,,,,28000000.0,1.0,0.7
+Panama,CB,José Córdoba,5000000.0,Andrés Andrade,2500000.0,Edgardo Fariña,900000.0,2500000.0,0.5,0.9
+Panama,CF,Tomás Rodríguez,1000000.0,Azarias Londoño,1000000.0,José Fajardo,550000.0,0.0,0.0,0.9
+Panama,CM,Adalberto Carrasquilla,4000000.0,,,,,4000000.0,1.0,0.8
+Panama,DM,Cristian Martínez,800000.0,Carlos Harvey,600000.0,Aníbal Godoy,100000.0,200000.0,0.25,0.9
+Panama,GK,Orlando Mosquera,700000.0,César Samudio,250000.0,Luis Mejía,150000.0,450000.0,0.642857,1.0
+Panama,LB,Jorge Gutiérrez,800000.0,Eric Davis,50000.0,,,750000.0,0.9375,0.8
+Panama,LW,José Luis Rodríguez,2500000.0,Ismael Díaz,1800000.0,,,700000.0,0.28,0.7
+Panama,RB,Michael Amir Murillo,7000000.0,César Blackman,2500000.0,,,4500000.0,0.642857,0.8
+Panama,RW,Yoel Bárcenas,650000.0,César Yanis,400000.0,Alberto Quintero,75000.0,250000.0,0.384615,0.7
+Paraguay,AM,Julio Enciso,25000000.0,Maurício,15000000.0,,,10000000.0,0.4,0.7
+Paraguay,CB,Omar Alderete,13000000.0,Gustavo Gómez,3500000.0,José Canale,2200000.0,9500000.0,0.730769,0.9
+Paraguay,CF,Isidro Pitta,7500000.0,Kaku,6000000.0,Álex Arce,3500000.0,1500000.0,0.2,0.9
+Paraguay,CM,Diego Gómez,25000000.0,Damián Bobadilla,6000000.0,Matías Galarza,3000000.0,19000000.0,0.76,0.8
+Paraguay,DM,Andrés Cubas,4500000.0,Braian Ojeda,3500000.0,,,1000000.0,0.222222,0.9
+Paraguay,GK,Orlando Gill,6000000.0,Gastón Olveira,500000.0,Gatito Fernández,100000.0,5500000.0,0.916667,1.0
+Paraguay,LB,Alexandro Maidana,2500000.0,,,,,2500000.0,1.0,0.8
+Paraguay,LW,Gustavo Caballero,1000000.0,,,,,1000000.0,1.0,0.7
+Paraguay,RB,Juan José Cáceres,5000000.0,,,,,5000000.0,1.0,0.8
+Paraguay,RW,Miguel Almirón,7000000.0,,,,,7000000.0,1.0,0.7
+Paraguay,SS,Ramón Sosa,10000000.0,,,,,10000000.0,1.0,0.7
+Portugal,AM,Francisco Trincão,40000000.0,Bruno Fernandes,35000000.0,Bernardo Silva,22000000.0,5000000.0,0.125,0.7
+Portugal,CB,Rúben Dias,55000000.0,Gonçalo Inácio,40000000.0,Tomás Araújo,30000000.0,15000000.0,0.272727,0.9
+Portugal,CF,Gonçalo Ramos,30000000.0,Cristiano Ronaldo,10000000.0,,,20000000.0,0.666667,0.9
+Portugal,CM,João Neves,140000000.0,,,,,140000000.0,1.0,0.8
+Portugal,DM,Vitinha,140000000.0,Rúben Neves,25000000.0,Samú Costa,15000000.0,115000000.0,0.821429,0.9
+Portugal,GK,Diogo Costa,40000000.0,Rui Silva,7000000.0,José Sá,3500000.0,33000000.0,0.825,1.0
+Portugal,LB,Nuno Mendes,80000000.0,,,,,80000000.0,1.0,0.8
+Portugal,LW,Rafael Leão,50000000.0,Gonçalo Guedes,6000000.0,,,44000000.0,0.88,0.7
+Portugal,RB,Matheus Nunes,50000000.0,Diogo Dalot,30000000.0,João Cancelo,8000000.0,20000000.0,0.4,0.8
+Portugal,RW,Pedro Neto,60000000.0,Francisco Conceição,30000000.0,,,30000000.0,0.5,0.7
+Portugal,SS,João Félix,28000000.0,,,,,28000000.0,1.0,0.7
+Qatar,CB,Lucas Mendes,350000.0,Al-Hashmi Al-Hussain,250000.0,Issa Laye,200000.0,100000.0,0.285714,0.9
+Qatar,CF,Almoez Ali,2500000.0,Ahmed Alaaeldin,300000.0,Mohammed Muntari,200000.0,2200000.0,0.88,0.9
+Qatar,CM,Pedro Miguel,8000000.0,Mohamed Manai,8000000.0,Abdulaziz Hatem,250000.0,0.0,0.0,0.8
+Qatar,DM,Ahmed Fathy,4500000.0,Jassem Gaber,500000.0,Assim Madibo,350000.0,4000000.0,0.888889,0.9
+Qatar,GK,Meshaal Barsham,700000.0,Mahmud Abunada,400000.0,Salah Zakaria,400000.0,300000.0,0.428571,1.0
+Qatar,LB,Homam Ahmed,500000.0,Sultan Al-Brake,300000.0,,,200000.0,0.4,0.8
+Qatar,LW,Akram Afif,8000000.0,Edmilson Junior,1800000.0,Yusuf Abdurisag,275000.0,6200000.0,0.775,0.7
+Qatar,RB,Ayoub Al-Oui,375000.0,,,,,375000.0,1.0,0.8
+Qatar,RW,Ahmed Al-Ganehi,500000.0,,,,,500000.0,1.0,0.7
+Scotland,CB,Scott McKenna,4000000.0,Jack Hendry,2500000.0,John Souttar,2000000.0,1500000.0,0.375,0.9
+Scotland,CF,George Hirst,10000000.0,Ché Adams,5000000.0,Lawrence Shankland,3000000.0,5000000.0,0.5,0.9
+Scotland,CM,Scott McTominay,40000000.0,Lewis Ferguson,14000000.0,John McGinn,13000000.0,26000000.0,0.65,0.8
+Scotland,GK,Angus Gunn,1000000.0,Liam Kelly,800000.0,Craig Gordon,50000.0,200000.0,0.2,1.0
+Scotland,LB,Kieran Tierney,8000000.0,Andy Robertson,7000000.0,,,1000000.0,0.125,0.8
+Scotland,LW,Findlay Curtis,2000000.0,,,,,2000000.0,1.0,0.7
+Scotland,RB,Aaron Hickey,16000000.0,Nathan Patterson,10000000.0,Anthony Ralston,1500000.0,6000000.0,0.375,0.8
+Scotland,RW,Ben Gannon-Doak,15000000.0,,,,,15000000.0,1.0,0.7
+Senegal,CB,Mamadou Sarr,22000000.0,Moussa Niakhaté,15000000.0,Antoine Mendy,10000000.0,7000000.0,0.318182,0.9
+Senegal,CF,Nicolas Jackson,40000000.0,Bamba Dieng,15000000.0,Cherif Ndiaye,5000000.0,25000000.0,0.625,0.9
+Senegal,CM,Lamine Camara,40000000.0,Pape Gueye,40000000.0,Habib Diarra,35000000.0,0.0,0.0,0.8
+Senegal,DM,Idrissa Gueye,500000.0,,,,,500000.0,1.0,0.9
+Senegal,GK,Yehvann Diouf,7000000.0,Édouard Mendy,4000000.0,Mory Diaw,900000.0,3000000.0,0.428571,1.0
+Senegal,LB,El Hadji Malick Diouf,28000000.0,Ismail Jakobs,8000000.0,,,20000000.0,0.714286,0.8
+Senegal,LW,Assane Diao,30000000.0,Sadio Mané,6000000.0,,,24000000.0,0.8,0.7
+Senegal,RM,Krépin Diatta,6000000.0,,,,,6000000.0,1.0,0.6
+Senegal,RW,Iliman Ndiaye,55000000.0,Ismaïla Sarr,40000000.0,Ibrahim Mbaye,30000000.0,15000000.0,0.272727,0.7
+South Africa,AM,Themba Zwane,250000.0,,,,,250000.0,1.0,0.7
+South Africa,CB,Mbekezeli Mbokazi,3500000.0,Ime Okon,2000000.0,Olwethu Makhanya,2000000.0,1500000.0,0.428571,0.9
+South Africa,CF,Lyle Foster,8000000.0,Iqraam Rayners,2800000.0,Evidence Makgopa,1400000.0,5200000.0,0.65,0.9
+South Africa,CM,Thalente Mbatha,2000000.0,Jayden Adams,1800000.0,Sphephelo Sithole,600000.0,200000.0,0.1,0.8
+South Africa,DM,Teboho Mokoena,2800000.0,,,,,2800000.0,1.0,0.9
+South Africa,GK,Sipho Chaine,1600000.0,Ronwen Williams,800000.0,Ricardo Goss,350000.0,800000.0,0.5,1.0
+South Africa,LB,Samukele Kabini,2500000.0,Aubrey Modiba,1800000.0,Bradley Cross,1000000.0,700000.0,0.28,0.8
+South Africa,LW,Relebohile Mofokeng,3000000.0,Oswin Appollis,2500000.0,Tshepang Moremi,1400000.0,500000.0,0.166667,0.7
+South Africa,RB,Thabang Matuludi,1200000.0,Khuliso Mudau,1200000.0,Kamogelo Sebelebele,1200000.0,0.0,0.0,0.8
+South Korea,CB,Kim Min-jae,20000000.0,,,,,20000000.0,1.0,0.9
+South Korea,CM,Jens Castrop,10000000.0,,,,,10000000.0,1.0,0.8
+Spain,AM,Dani Olmo,60000000.0,,,,,60000000.0,1.0,0.7
+Spain,CB,Pau Cubarsí,80000000.0,Eric García,40000000.0,Marc Pubill,35000000.0,40000000.0,0.5,0.9
+Spain,CF,Ferran Torres,50000000.0,Mikel Oyarzabal,25000000.0,Borja Iglesias,2800000.0,25000000.0,0.5,0.9
+Spain,CM,Pedri,150000000.0,Fabián Ruiz,30000000.0,Gavi,30000000.0,120000000.0,0.8,0.8
+Spain,DM,Martín Zubimendi,75000000.0,Rodri,50000000.0,,,25000000.0,0.333333,0.9
+Spain,GK,Joan Garcia,45000000.0,David Raya,30000000.0,Unai Simón,22000000.0,15000000.0,0.333333,1.0
+Spain,LB,Marc Cucurella,50000000.0,Álex Grimaldo,20000000.0,,,30000000.0,0.6,0.8
+Spain,LW,Álex Baena,40000000.0,Nico Williams,40000000.0,Víctor Muñoz,30000000.0,0.0,0.0,0.7
+Spain,RB,Pedro Porro,35000000.0,Marcos Llorente,20000000.0,,,15000000.0,0.428571,0.8
+Spain,RW,Lamine Yamal,200000000.0,Yéremy Pino,30000000.0,,,170000000.0,0.85,0.7
+Sweden,AM,Benjamin Nygren,14000000.0,,,,,14000000.0,1.0,0.7
+Sweden,CB,Isak Hien,22000000.0,Gustaf Lagerbielke,10000000.0,Victor Lindelöf,5000000.0,12000000.0,0.545455,0.9
+Sweden,CF,Alexander Isak,85000000.0,Viktor Gyökeres,65000000.0,Gustaf Nilsson,1800000.0,20000000.0,0.235294,0.9
+Sweden,CM,Lucas Bergvall,35000000.0,Yasin Ayari,35000000.0,Mattias Svanberg,8000000.0,0.0,0.0,0.8
+Sweden,DM,Jesper Karlström,4000000.0,,,,,4000000.0,1.0,0.9
+Sweden,GK,Viktor Johansson,12000000.0,Jacob Widell Zetterström,2500000.0,Kristoffer Nordfeldt,175000.0,9500000.0,0.791667,1.0
+Sweden,LB,Daniel Svensson,22000000.0,Gabriel Gudmundsson,20000000.0,Ken Sema,800000.0,2000000.0,0.090909,0.8
+Sweden,LM,Elliot Stroud,5000000.0,,,,,5000000.0,1.0,0.6
+Sweden,LW,Taha Ali,1500000.0,,,,,1500000.0,1.0,0.7
+Sweden,RM,Herman Johansson,1800000.0,,,,,1800000.0,1.0,0.6
+Sweden,RW,Anthony Elanga,32000000.0,Alexander Bernhardsson,3000000.0,,,29000000.0,0.90625,0.7
+Switzerland,AM,Fabian Rieder,12000000.0,Christian Fassnacht,2000000.0,,,10000000.0,0.833333,0.7
+Switzerland,CB,Manuel Akanji,17000000.0,Aurèle Amenda,10000000.0,Luca Jaquez,10000000.0,7000000.0,0.411765,0.9
+Switzerland,CF,Breel Embolo,15000000.0,Zeki Amdouni,7000000.0,Cedric Itten,1800000.0,8000000.0,0.533333,0.9
+Switzerland,CM,Johan Manzambi,50000000.0,Djibril Sow,7500000.0,Michel Aebischer,4000000.0,42500000.0,0.85,0.8
+Switzerland,DM,Denis Zakaria,25000000.0,Ardon Jashari,25000000.0,Granit Xhaka,8000000.0,0.0,0.0,0.9
+Switzerland,GK,Gregor Kobel,40000000.0,Marvin Keller,6000000.0,Yvon Mvogo,2500000.0,34000000.0,0.85,1.0
+Switzerland,LB,Miro Muheim,5000000.0,Ricardo Rodriguez,1400000.0,,,3600000.0,0.72,0.8
+Switzerland,LW,Noah Okafor,25000000.0,Rubén Vargas,12000000.0,,,13000000.0,0.52,0.7
+Switzerland,RB,Silvan Widmer,800000.0,,,,,800000.0,1.0,0.8
+Switzerland,RW,Dan Ndoye,32000000.0,,,,,32000000.0,1.0,0.7
+Turkey,AM,Arda Güler,90000000.0,Can Uzun,45000000.0,,,45000000.0,0.5,0.7
+Turkey,CB,Ozan Kabak,15000000.0,Merih Demiral,12000000.0,Abdülkerim Bardakcı,6500000.0,3000000.0,0.2,0.9
+Turkey,CF,Deniz Gül,5000000.0,,,,,5000000.0,1.0,0.9
+Turkey,CM,Orkun Kökçü,25000000.0,,,,,25000000.0,1.0,0.8
+Turkey,DM,Hakan Çalhanoğlu,16000000.0,İsmail Yüksek,15000000.0,Salih Özcan,3500000.0,1000000.0,0.0625,0.9
+Turkey,GK,Uğurcan Çakır,15000000.0,Altay Bayındır,5000000.0,Mert Günok,500000.0,10000000.0,0.666667,1.0
+Turkey,LB,Ferdi Kadıoğlu,35000000.0,Eren Elmalı,5000000.0,,,30000000.0,0.857143,0.8
+Turkey,LW,Kenan Yıldız,75000000.0,Barış Alper Yılmaz,30000000.0,Kerem Aktürkoğlu,20000000.0,45000000.0,0.6,0.7
+Turkey,RB,Zeki Çelik,14000000.0,Mert Müldür,7000000.0,,,7000000.0,0.5,0.8
+Turkey,RW,Yunus Akgün,18000000.0,Oğuz Aydın,7000000.0,İrfan Can Kahveci,3000000.0,11000000.0,0.611111,0.7
+United States,AM,Malik Tillman,30000000.0,Brenden Aaronson,22000000.0,Giovanni Reyna,4000000.0,8000000.0,0.266667,0.7
+United States,CB,Chris Richards,28000000.0,Mark McKenzie,7000000.0,Auston Trusty,6000000.0,21000000.0,0.75,0.9
+United States,CF,Folarin Balogun,40000000.0,Ricardo Pepi,30000000.0,Haji Wright,16000000.0,10000000.0,0.25,0.9
+United States,CM,Weston McKennie,30000000.0,Sebastian Berhalter,8000000.0,Cristian Roldan,3500000.0,22000000.0,0.733333,0.8
+United States,DM,Tyler Adams,25000000.0,,,,,25000000.0,1.0,0.9
+United States,GK,Matt Turner,2500000.0,Chris Brady,2500000.0,Matt Freese,2000000.0,0.0,0.0,1.0
+United States,LB,Antonee Robinson,22000000.0,,,,,22000000.0,1.0,0.8
+United States,LW,Maximilian Arfsten,5000000.0,,,,,5000000.0,1.0,0.7
+United States,RB,Sergiño Dest,18000000.0,Joe Scally,7000000.0,Alex Freeman,3500000.0,11000000.0,0.611111,0.8
+United States,RM,Timothy Weah,20000000.0,,,,,20000000.0,1.0,0.6
+United States,RW,Christian Pulisi,40000000.0,Alejandro Zendejas,10000000.0,,,30000000.0,0.75,0.7
+Uruguay,AM,Rodrigo Zalazar,30000000.0,Giorgian de Arrascaeta,14000000.0,,,16000000.0,0.533333,0.7
+Uruguay,CB,Ronald Araújo,20000000.0,Santiago Bueno,10000000.0,José Giménez,9000000.0,10000000.0,0.5,0.9
+Uruguay,CF,Darwin Núñez,20000000.0,Federico Viñas,4000000.0,Rodrigo Aguirre,2300000.0,16000000.0,0.8,0.9
+Uruguay,CM,Federico Valverde,90000000.0,Nicolás de la Cruz,8000000.0,,,82000000.0,0.911111,0.8
+Uruguay,DM,Manuel Ugarte,25000000.0,Rodrigo Bentancur,20000000.0,Emiliano Martínez,6500000.0,5000000.0,0.2,0.9
+Uruguay,GK,Santiago Mele,2000000.0,Sergio Rochet,1800000.0,Fernando Muslera,700000.0,200000.0,0.1,1.0
+Uruguay,LB,Maximiliano Araújo,35000000.0,Mathías Olivera,15000000.0,Joaquín Piquerez,12000000.0,20000000.0,0.571429,0.8
+Uruguay,LW,Agustín Canobbio,8000000.0,Brian Rodríguez,8000000.0,,,0.0,0.0,0.7
+Uruguay,RB,Guillermo Varela,1000000.0,,,,,1000000.0,1.0,0.8
+Uruguay,RW,Facundo Pellistri,5000000.0,,,,,5000000.0,1.0,0.7
+Uzbekistan,AM,Jamshid Iskanderov,1000000.0,,,,,1000000.0,1.0,0.7
+Uzbekistan,CB,Abdukodir Khusanov,50000000.0,Rustam Ashurmatov,750000.0,Jakhongir Urozov,600000.0,49250000.0,0.985,0.9
+Uzbekistan,CF,Eldor Shomurodov,7000000.0,Igor Sergeev,1200000.0,,,5800000.0,0.828571,0.9
+Uzbekistan,CM,Azizjon Ganiev,2000000.0,Otabek Shukurov,1500000.0,Akmal Mozgovoy,1400000.0,500000.0,0.25,0.8
+Uzbekistan,DM,Abdulla Abdullaev,500000.0,,,,,500000.0,1.0,0.9
+Uzbekistan,GK,Utkir Yusupov,500000.0,Botirali Ergashev,500000.0,,,0.0,0.0,1.0
+Uzbekistan,LB,Sherzod Nasrullaev,1200000.0,Farrukh Sayfiev,225000.0,,,975000.0,0.8125,0.8
+Uzbekistan,LW,Oston Urunov,2000000.0,Jaloliddin Masharipov,1000000.0,,,1000000.0,0.5,0.7
+Uzbekistan,RB,Bekhruz Karimov,350000.0,,,,,350000.0,1.0,0.8
+Uzbekistan,RW,Abbosbek Fayzullaev,7000000.0,Dostonbek Khamdamov,900000.0,,,6100000.0,0.871429,0.7
